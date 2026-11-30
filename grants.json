@@ -1,8 +1,8 @@
 {
   "schema_version": "2.2.0",
-  "last_updated": "2026-11-27T06:08:31+01:00",
-  "generated_at": "2026-11-27T06:08:31+01:00",
-  "count": 584,
+  "last_updated": "2026-11-30T06:00:52+01:00",
+  "generated_at": "2026-11-30T06:00:52+01:00",
+  "count": 597,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,390 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_1c27b6a3aa6ee193",
-      "title": "Budowa bazy lokalowej na rzecz osób z niepełnosprawnościami – otwarty konkurs ofert Województwa Dolnośląskiego",
-      "funder": "Województwo Dolnośląskie",
-      "source": "Urząd Marszałkowski Województwa Dolnośląskiego",
-      "source_name": "Urząd Marszałkowski Województwa Dolnośląskiego",
-      "description": "Samorząd Województwa Dolnośląskiego dofinansuje budowę obiektu (z infrastrukturą towarzyszącą) służącego rehabilitacji i samodzielnemu życiu osób ze znacznym lub umiarkowanym stopniem niepełnosprawności. Oferent musi działać statutowo na rzecz tych osób w regionie i być właścicielem nieruchomości. Dotacja 1 000 000 zł przy wkładzie własnym min. 50%; oferty do 27.11.2026.",
-      "voivodeships": [
-        "dolnoslaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "kościelne osoby prawne",
-        "spółdzielnie socjalne",
-        "spółki non-profit"
-      ],
-      "amount_min": 1000000,
-      "amount_max": 1000000,
-      "amount_text": null,
-      "total_budget": 1000000,
-      "currency": "PLN",
-      "own_contribution": "min. 50% sumy kosztów zadania (wkład finansowy)",
-      "deadline": "2026-11-27",
-      "start_date": "2026-11-06",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.dolnyslask.pl/a,146861,ogloszenie-otwartego-konkursu-ofert-ze-srodkow-budzetu-wojewodztwa-dolnoslaskiego-z-zakresu-dzialaln.html",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 07.12.2026 do 31.12.2026",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 50
-      },
-      "extraction_notes": "źródło: ogłoszenie konkursowe (skan PDF, załącznik do uchwały ZWD 5261/VII/26) – OCR tesseract (pol) 2026-11-21; nabór 06.11–27.11.2026; wymagana własność nieruchomości i działalność statutowa na rzecz osób z niepełnosprawnościami",
-      "voivodeship": [
-        "dolnoslaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "od 1 000 000 zł do 1 000 000 zł",
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_05f8a3b229dc6ab4",
-      "title": "Placówka opiekuńczo-wychowawcza typu socjalizacyjnego dla 14 dzieci w Gdyni (2027–2031)",
-      "funder": "Miasto Gdynia",
-      "source": "Prezydent Miasta Gdyni",
-      "source_name": "Prezydent Miasta Gdyni",
-      "description": "Powierzenie prowadzenia przez pięć lat placówki zapewniającej całodobową opiekę i wychowanie 14 dzieciom pozbawionym opieki rodzicielskiej. Dotacja pokrywa 100% kosztów: do 2 153 940 zł rocznie. Oferty do 27.11.2026, godz. 14:00 (wersja papierowa potwierdzenia do 30.11.2026).",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 2 153 940 zł rocznie (2027–2031)",
-      "total_budget": 10769700,
-      "currency": "PLN",
-      "own_contribution": "nie wymagany (powierzenie, 100% kosztów)",
-      "deadline": "2026-11-27",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.gdynia.pl/mieszkaniec/2026-2,9154/ogloszenie-o-konkursie-na-prowadzenie-placowki-opiekunczo-wychowawczej-typu-socjalizacyjnego-dla-14-dzieci,599518",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2031",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "strona ogłoszenia na gdynia.pl (opublikowano 05.11.2026) + DOCX ogłoszenia 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 2 153 940 zł rocznie (2027–2031)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gdynia"
-        }
-      ]
-    },
-    {
-      "id": "g_583595e7f6c52151",
-      "title": "Prezydent Miasta Zielona Góra ogłasza otwarty konkurs ofert na realizację zadania publicznego w zakresie udzielania nieodpłatnej pomocy prawnej lub świadczenia nieodpłatnego poradnictwa obywatelski…",
-      "funder": "Miasto Zielona Góra",
-      "source": "Miasto Zielona Góra",
-      "source_name": "Miasto Zielona Góra",
-      "description": "Miasto Zielona Góra ogłasza otwarty konkurs ofert: Prezydent Miasta Zielona Góra ogłasza otwarty konkurs ofert na realizację zadania publicznego w zakresie udzielania nieodpłatnej pomocy prawnej lub świadczenia nieodpłatnego poradnictwa obywatelski…. Wnioski/oferty można składać do 27.11.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-11-27",
-      "start_date": "2026-11-06",
-      "status": "aktywny",
-      "category": [
-        "edukacja",
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.zielonagora.pl/496/29535/Otwarty_konkurs_ofert_na_realizacje_zadania_publicznego_w_zakresie_udzielania_nieodplatnej_pomocy_prawnej_lub_swiadczenia_nieodplatnego_poradnictwa_obywatelskiego_w_2027_roku/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "nieodpłatna pomoc prawna",
-        "nieodpłatne poradnictwo obywatelskie",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "weryfikacja ręczna 2026-11-21: termin 27.11.2026 potwierdzony w PDF ogłoszenia",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Zielona Góra"
-        }
-      ]
-    },
-    {
-      "id": "g_286b412456cefe81",
-      "title": "Punkty nieodpłatnej pomocy prawnej i nieodpłatnego poradnictwa obywatelskiego w Łodzi w 2027 r.",
-      "funder": "Miasto Łódź",
-      "source": "Urząd Miasta Łodzi",
-      "source_name": "Urząd Miasta Łodzi",
-      "description": "Łódź powierzy organizacjom prowadzenie punktów bezpłatnych porad prawnych (453 052,08 zł) oraz poradnictwa obywatelskiego (528 560,76 zł) w 2027 r.; na jeden punkt przypada 75 508,68 zł wraz z edukacją prawną. Startować mogą organizacje z listy Wojewody Łódzkiego. Oferty w ciągu 21 dni od ogłoszenia z 6.11.2026.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 75508.68,
-      "amount_text": "75 508,68 zł na jeden punkt",
-      "total_budget": 981612.84,
-      "currency": "PLN",
-      "own_contribution": "nie wymagany (forma powierzenia)",
-      "deadline": "2026-11-27",
-      "start_date": "2026-11-06",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.uml.lodz.pl/urzad-miasta/ogloszenia-i-zawiadomienia/ogloszenia-urzedu-miasta-lodzi/ogloszenie/otwarty-konkurs-ofert-w-formie-powierzenia-realizacji-zadania-publicznego-w-zakresie-prowadzenia-punktu-nieodplatnej-pomocy-prawnej-lub-punktu-nieodplatnego-poradnictwa-obywatelskiego-na-terenie-lodzi-w-2027-roku-id184702/2026/11/6/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "nieodpłatna pomoc prawna",
-        "nieodpłatne poradnictwo obywatelskie"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie Prezydenta Miasta Łodzi z 6.11.2026 (PDF z BIP UMŁ, pdftotext) 2026-11-21; termin WYLICZONY: ogłoszenie podaje '21 dni od dnia ukazania się ogłoszenia' – od 6.11.2026 daje 27.11.2026; wymagany wpis na listę Wojewody Łódzkiego (art. 11d ustawy o NPP)",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "75 508,68 zł na jeden punkt",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łódź"
-        }
-      ]
-    },
-    {
-      "id": "g_23ac4f883f1f9518",
-      "title": "Wadowice Górne: usługi opiekuńcze, sąsiedzkie i specjalistyczne w 2027 r.",
-      "funder": "Dyrektor GOPS w Wadowicach Górnych",
-      "source": "Gminny Ośrodek Pomocy Społecznej w Wadowicach Górnych",
-      "source_name": "Gminny Ośrodek Pomocy Społecznej w Wadowicach Górnych",
-      "description": "Świadczenie usług opiekuńczych, specjalistycznych usług opiekuńczych (także dla osób z zaburzeniami psychicznymi) i usług sąsiedzkich dla mieszkańców gminy od stycznia do grudnia 2027 r. Oferty w zamkniętej kopercie do 27.11.2026 r., godz. 15:30.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 50000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-11-27",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://gops.wadowicegorne.pl/n,otwarty-konkurs-ofert-na-rok-2027",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "ogłoszenie GOPS (PDF)",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wadowice Górne"
-        }
-      ]
-    },
-    {
-      "id": "g_a795525c7f6b6621",
-      "title": "Wspieranie samotnych matek i rodzin ubogich w Gdyni oraz pomoc obywatelom Ukrainy",
-      "funder": "Miasto Gdynia",
-      "source": "Urząd Miasta Gdyni",
-      "source_name": "Urząd Miasta Gdyni",
-      "description": "Urząd Miasta Gdyni ogłasza otwarty konkurs ofert: Wspieranie samotnych matek i rodzin ubogich w Gdyni oraz pomoc obywatelom Ukrainy. Wnioski/oferty można składać do 27.11.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 100%",
-      "deadline": "2026-11-27",
-      "start_date": "2026-11-05",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.um.gdynia.pl/konkursy,1098/ogloszenie-o-konkursie-na-wspieranie-samotnych-matek-i-rodzin-ubogich-oraz-pomoc-obywatelom-ukrainy,626915",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "rodzina i prawa dziecka"
-      ],
-      "target_groups": [
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "wersja papierowa potwierdzenia do 30.11.2026 (źródło: https://bip.um.gdynia.pl/konkursy,1098/ogloszenie-o-konkursie-na-wspieranie-samotnych-matek-i-rodzin-ubogich-oraz-pomoc-obywatelom-ukrainy,626915 – gdynia.pl – PDF ogłoszenia MOPS Gdynia); weryfikacja ręczna 2026-11-21: termin 27.11.2026 godz. 14:00 (generator ofert online); wersja papierowa potwierdzenia do 30.11.2026",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gdynia"
-        }
-      ]
-    },
     {
       "id": "g_667eff575b5c4a5b",
       "title": "3.9 Ochrona bioróżnorodności na obszarach objętych formami ochrony przyrody, Fundusze Europejskie dla Lubelskiego",
@@ -6184,7 +5800,7 @@
       "max_project_duration": "2027",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "komunikat na oficjalnej stronie miasta 2026-11-22; BIP Ełku blokuje automatyczne zapytania (403 antybot) – podział kwot na zadania niezweryfikowany; QA 2026-11-27: scalono z duplikatem g_1100d55d5f71217a",
+      "extraction_notes": "komunikat na oficjalnej stronie miasta 2026-11-22; BIP Ełku blokuje automatyczne zapytania (403 antybot) – podział kwot na zadania niezweryfikowany; QA 2026-11-30: scalono z duplikatem g_1100d55d5f71217a",
       "voivodeship": [
         "warminsko-mazurskie"
       ],
@@ -20042,6 +19658,76 @@
       ]
     },
     {
+      "id": "g_2554935d329d05a1",
+      "title": "Kraków: przeciwdziałanie uzależnieniom i patologiom społecznym w latach 2027–2028 (konkurs MCPU)",
+      "funder": "Gmina Miejska Kraków",
+      "source": "Miejskie Centrum Profilaktyki Uzależnień w Krakowie",
+      "source_name": "Miejskie Centrum Profilaktyki Uzależnień w Krakowie",
+      "description": "Konkurs Dyrektora Miejskiego Centrum Profilaktyki Uzależnień w Krakowie na projekty realizowane w latach 2027–2028 (do połowy 2028 r.): kluby abstynenta i inne formy pomocy poza terapią, edukację publiczną, profilaktykę uniwersalną i selektywną (także zagospodarowanie czasu dzieci i młodzieży) oraz profilaktykę wskazującą i redukcję szkód. Wymagany wkład finansowy min. 5% wnioskowanej kwoty.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2027: 2 000 000 zł (kluby abstynenta, edukacja, profilaktyka uniwersalna/selektywna) + 350 000 zł (profilaktyka wskazująca, redukcja szkód); 2028: 1 000 000 zł + 200 000 zł",
+      "total_budget": 3550000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-10",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja"
+      ],
+      "source_url": "https://www.bip.krakow.pl/?news_id=267256",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "ochrona i promocja zdrowia",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "osoby uzależnione i zagrożone uzależnieniem",
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "02.01.2027–30.06.2028",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "BIP Miasta Krakowa (BIP MJO – Miejskie Centrum Profilaktyki Uzależnień); ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/krakow_mcpu_uzaleznienia_2027_2028.txt); forma współfinansowania; wkład finansowy min. 5% kwoty wnioskowanych środków; oferty do 10.12.2026 godz. 12:00",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2027: 2 000 000 zł (kluby abstynenta, edukacja, profilaktyka uniwersalna/selektywna) + 350 000 zł (profilaktyka wskazująca, redukcja szkód); 2028: 1 000 000 zł + 200 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Kraków"
+        }
+      ]
+    },
+    {
       "id": "g_b980b51ed4306a9e",
       "title": "Mieszkania wspomagane dla osób z niepełnosprawnością intelektualną w Sosnowcu – 2027",
       "funder": "Miasto Sosnowiec",
@@ -27002,14 +26688,14 @@
       "own_contribution": "Dofinansowanie 100%",
       "deadline": "2026-12-14",
       "start_date": "2026-11-28",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "ochrona_przeciwpozarowa",
         "edukacja"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/182-gotowosc-cywilna-w-szkolach-i-placowkach-oswiatowych-00126/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-11-30",
       "thematic_areas": [
         "nauka, edukacja, oświata i wychowanie",
         "ratownictwo, ochrona ludności i obrona cywilna"
@@ -27028,7 +26714,7 @@
         "type": "percent",
         "value": 0
       },
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: nabór planowany 28.11–14.12.2026, pula 33 000 000 zł, dofinansowanie 100%; weryfikacja ręczna 2026-11-26: bez zmian: nabór planowany 28.11–14.12.2026, pula 33 000 000 zł, dofinansowanie 100% (źródło: https://www.funduszeunijne.gov.pl/nabory/182-gotowosc-cywilna-w-szkolach-i-placowkach-oswiatowych-00126/)",
+      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: nabór planowany 28.11–14.12.2026, pula 33 000 000 zł, dofinansowanie 100%; weryfikacja ręczna 2026-11-30: nabór oznaczony jako AKTUALNY – wnioski od 28.11.2026 do 14.12.2026 (WOD2021), pula 33 000 000 zł, dofinansowanie 100%; wśród uprawnionych organizacje społeczne (źródło: https://www.funduszeunijne.gov.pl/nabory/182-gotowosc-cywilna-w-szkolach-i-placowkach-oswiatowych-00126/)",
       "voivodeship": [
         "warminsko-mazurskie"
       ],
@@ -33047,7 +32733,7 @@
       "max_project_duration": "1.01.2027–31.12.2029",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-11-27: scalono z duplikatem g_528d62a4dc3339d0",
+      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-11-30: scalono z duplikatem g_528d62a4dc3339d0",
       "voivodeship": [
         "lubuskie"
       ],
@@ -33191,6 +32877,74 @@
         {
           "type": "gmina",
           "name": "Toruń"
+        }
+      ]
+    },
+    {
+      "id": "g_e3412dab05723cb9",
+      "title": "Łódź: środowiskowe domy samopomocy, kluby samopomocy i specjalistyczne usługi opiekuńcze dla osób z zaburzeniami psychicznymi w 2027 r.",
+      "funder": "Miasto Łódź",
+      "source": "Urząd Miasta Łodzi",
+      "source_name": "Urząd Miasta Łodzi",
+      "description": "Konkurs Prezydenta Miasta Łodzi na powierzenie w 2027 r. prowadzenia środowiskowych domów samopomocy (także w lokalach miejskich) i klubów samopomocy oraz świadczenia specjalistycznych usług opiekuńczych w miejscu zamieszkania dla osób z zaburzeniami psychicznymi. Dotacja pokrywa 100% kosztów zadania.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "zad. 1: do 13 881 705 zł; zad. 2: do 2 615 012 zł; zad. 3: do 1 721 040 zł; zad. 4: do 859 200 zł (2027)",
+      "total_budget": 19076957,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-16",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.uml.lodz.pl/urzad-miasta/ogloszenia-i-zawiadomienia/ogloszenia-urzedu-miasta-lodzi/ogloszenie/otwarty-konkurs-ofert-w-formie-powierzenia-realizacji-zadan-publicznych-dotyczacych-pomocy-spolecznej-w-tym-pomocy-rodzinom-i-osobom-w-trudnej-sytuacji-zyciowej-oraz-wyrownywania-szans-tych-rodzin-i-osob-oraz-w-sprawie-przeznaczenia-lokali-z-zasobu-miasta-lodzi-na-realizacje-jednego-z-tych-zadan-id186835/2026/11/25/",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "osoby niepełnosprawne",
+        "ochrona i promocja zdrowia"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "Zarządzenie nr 2555/2026 Prezydenta Miasta Łodzi, ogłoszenie PDF z BIP UMŁ (pdftotext, pdf_extracts/2026-11-30/lodz_mops_2555.txt); forma powierzenia (100% kosztów); termin WYLICZONY: oferty w generatorze w terminie 21 dni od dnia ogłoszenia – ogłoszenie w BIP 25.11.2026 → 16.12.2026; pula = suma 4 zadań; kwoty zależne od środków Wojewody Łódzkiego",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "zad. 1: do 13 881 705 zł; zad. 2: do 2 615 012 zł; zad. 3: do 1 721 040 zł; zad. 4: do 859 200 zł (2027)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Łódź"
         }
       ]
     },
@@ -34030,6 +33784,69 @@
           "name": "Warszawa"
         }
       ]
+    },
+    {
+      "id": "g_edc31799d7352516",
+      "title": "Warmińsko-mazurskie: kultura fizyczna 2027 – sport dzieci i młodzieży szkolnej, sport wiejski, szkolenie młodzików i juniorów, sport osób z niepełnosprawnościami, finały OOM (termin 18.12.2026)",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania z zakresu kultury fizycznej w 2027 r. W tej turze (zadania 1.1, 1.3, 2.1, 2.2, 3.3) wspierane są m.in. współzawodnictwo sportowe dzieci i młodzieży szkolnej, sport w środowisku wiejskim i małych miast, wojewódzkie szkolenie uzdolnionych zawodników, udział reprezentantów województwa we współzawodnictwie oraz organizacja finałów Ogólnopolskiej Olimpiady Młodzieży. Wymagany wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "zad. 1.1: 320 000 zł; 1.3: 540 000 zł; 2.1: 900 000 zł; 2.2: 500 000 zł; 3.3: 500 000 zł (pula całego konkursu 4 530 000 zł)",
+      "total_budget": 2760000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "kultura fizyczna i sport",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "mieszkańcy obszarów wiejskich"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 1 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal1.txt); oferty w generatorze elektronicznym; terminy indywidualne dla zadań (załącznik do ogłoszenia): 18.12.2026 dla zadań 1.1, 1.3, 2.1, 2.2, 3.3; potwierdzenie do 21.12.2026; wkład własny min. 10% całkowitej wartości zadania (warunek formalny)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "zad. 1.1: 320 000 zł; 1.3: 540 000 zł; 2.1: 900 000 zł; 2.2: 500 000 zł; 3.3: 500 000 zł (pula całego konkursu 4 530 000 zł)",
+      "scope": "wojewodzki",
+      "locality": []
     },
     {
       "id": "g_62c4ad63df562c15",
@@ -37125,6 +36942,70 @@
       "locality": []
     },
     {
+      "id": "g_bfd337f1a9b6250c",
+      "title": "Warmińsko-mazurskie: kultura fizyczna 2027 – sport akademicki, osób z niepełnosprawnością i seniorów, ośrodki szkolenia, przygotowania olimpijskie, współpraca międzynarodowa, Senior Games (termin 15.01.2027)",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania z zakresu kultury fizycznej w 2027 r. W tej turze (zadania 1.2, 1.4, 1.5, 2.3, 2.4, 2.5, 3.1, 3.4) wspierane są m.in. sport akademicki, sport osób z niepełnosprawnością, aktywność fizyczna osób starszych, wojewódzkie ośrodki szkolenia sportowego, przygotowania wybitnych zawodników do igrzysk i mistrzostw, międzynarodowa współpraca sportowa oraz Warmia Mazury Senior Games. Wymagany wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "zad. 1.2: 60 000 zł; 1.4: 215 000 zł; 1.5: 100 000 zł; 2.3: 470 000 zł; 2.4: 150 000 zł; 2.5: 25 000 zł; 3.1: 45 000 zł; 3.4: 250 000 zł",
+      "total_budget": 1315000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-15",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "kultura fizyczna i sport",
+        "osoby niepełnosprawne",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "osoby z niepełnosprawnościami",
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 1 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal1.txt); oferty w generatorze elektronicznym; termin 15.01.2027 dla zadań 1.2, 1.4, 1.5, 2.3, 2.4, 2.5, 3.1, 3.4; potwierdzenie do 22.01.2027; wkład własny min. 10% (warunek formalny)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "zad. 1.2: 60 000 zł; 1.4: 215 000 zł; 1.5: 100 000 zł; 2.3: 470 000 zł; 2.4: 150 000 zł; 2.5: 25 000 zł; 3.1: 45 000 zł; 3.4: 250 000 zł",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
       "id": "g_41f77a826c79c2fd",
       "title": "Erasmus+ Sport 2027 – europejskie lokalne imprezy sportowe",
       "funder": "Fundacja Rozwoju Systemu Edukacji (FRSE)",
@@ -37243,6 +37124,744 @@
       "locality": []
     },
     {
+      "id": "g_df99e9dac2d40044",
+      "title": "Warmińsko-mazurskie: aktywizacja społeczności lokalnych na obszarach wiejskich 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na działania aktywizujące mieszkańców obszarów wiejskich w 2027 r. Pula 100 tys. zł, do 15 tys. zł na ofertę, wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 15000,
+      "amount_text": "pula 100 000 zł; do 15 000 zł na ofertę",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "mieszkańcy obszarów wiejskich",
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 9 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal9.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 10% całkowitej wartości zadania",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 100 000 zł; do 15 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_159c8b2b0e3a024c",
+      "title": "Warmińsko-mazurskie: działalność na rzecz mniejszości narodowych i etnicznych oraz języka regionalnego 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania wspierające mniejszości narodowe i etniczne oraz język regionalny w 2027 r. Dotacja do 25 tys. zł na ofertę, wymagany wkład własny zależny od wysokości dotacji.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 25000,
+      "amount_text": "pula 280 000 zł; do 25 000 zł na ofertę",
+      "total_budget": 280000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "mniejszości narodowe i etniczne"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 4 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal4.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 10% wnioskowanej dotacji przy dotacji do 10 000 zł, min. 25% powyżej 10 000 zł",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 280 000 zł; do 25 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_8a63ecfd0ea97f96",
+      "title": "Warmińsko-mazurskie: ekologia, ochrona zwierząt i dziedzictwa przyrodniczego 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na działania poprawiające ochronę przyrody i środowiska w regionie w 2027 r. Pula 300 tys. zł, wymagany wkład własny min. 10% wartości zadania.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "pula 300 000 zł",
+      "total_budget": 300000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "srodowisko"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "ekologia i ochrona zwierząt"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 6 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal6.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 10% całkowitej wartości zadania",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 300 000 zł",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_fa9187aed91795dc",
+      "title": "Warmińsko-mazurskie: integracja europejska i współpraca między społeczeństwami 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na projekty rozwijające współpracę międzyregionalną i międzynarodową oraz popularyzujące problematykę europejską w regionie, zgodnie z priorytetami współpracy zagranicznej województwa. Dotacja do 15 tys. zł na ofertę.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 15000,
+      "amount_text": "pula 130 000 zł; do 15 000 zł na ofertę",
+      "total_budget": 130000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "integracja europejska i współpraca międzynarodowa"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 5 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal5.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wsparcie lub powierzenie (wkład własny nieobowiązkowy)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 130 000 zł; do 15 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_b9d0ed983afe37f0",
+      "title": "Warmińsko-mazurskie: kultura i ochrona dziedzictwa kulturowego 2027 (I termin)",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania z zakresu kultury i ochrony dziedzictwa kulturowego realizowane w 2027 r. W I terminie, dla zadań realizowanych od wiosny do jesieni 2027 r., dostępne jest 520 tys. zł, dotacja do 25 tys. zł na ofertę; wymagany wkład własny zależny od kwoty dotacji.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 25000,
+      "amount_text": "I termin: 520 000 zł; II termin (do 17.05.2027): 220 000 zł; do 25 000 zł na ofertę",
+      "total_budget": 740000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 3 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal3.txt); oferty w generatorze elektronicznym; I termin ofert do 22.01.2027 (zadania 1.04–30.11.2027), II termin do 17.05.2027 (zadania 1.07–31.12.2027); wkład własny min. 10% wnioskowanej dotacji przy dotacji do 10 000 zł, min. 25% powyżej 10 000 zł",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "I termin: 520 000 zł; II termin (do 17.05.2027): 220 000 zł; do 25 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_52fbb3fc74c3734c",
+      "title": "Warmińsko-mazurskie: pomoc społeczna 2027 – usługi dla seniorów, wyrównywanie szans dzieci, wsparcie osób w kryzysie bezdomności",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na usługi środowiskowe dla osób starszych i ich opiekunów, integrację międzypokoleniową i rzecznictwo seniorów, wyrównywanie szans edukacyjnych dzieci oraz wychodzenie z kryzysu bezdomności. Dotacja do 30 tys. zł (seniorzy) lub 20 tys. zł (pozostałe) na ofertę.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 30000,
+      "amount_text": "seniorzy: 140 000 zł; szanse edukacyjne dzieci: 80 000 zł; bezdomność: 60 000 zł; do 30 000 / 20 000 zł na ofertę",
+      "total_budget": 280000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "dzieci i młodzież",
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 11 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal11.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; maks. 2 oferty na organizację; wsparcie lub powierzenie",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "seniorzy: 140 000 zł; szanse edukacyjne dzieci: 80 000 zł; bezdomność: 60 000 zł; do 30 000 / 20 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_6d869813a6af35da",
+      "title": "Warmińsko-mazurskie: przeciwdziałanie przemocy domowej 2027 – programy profilaktyczne przemocy rówieśniczej",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na programy profilaktyczne dla dzieci i młodzieży oraz szkolenia dla rodziców dotyczące przemocy rówieśniczej, realizowane w szkołach i lokalnie w 2027 r. Pula 50 tys. zł, do 25 tys. zł na ofertę.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 25000,
+      "amount_text": "pula 50 000 zł; do 25 000 zł na ofertę",
+      "total_budget": 50000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 10 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal10.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; maks. 2 oferty na organizację; wsparcie lub powierzenie",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 50 000 zł; do 25 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_0765daca2ec92d19",
+      "title": "Warmińsko-mazurskie: rozwój sektora pozarządowego i wolontariatu 2027 – centra NGO, rzecznictwo",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na wsparcie centrów organizacji pozarządowych (doradztwo merytoryczne, księgowe, prawne), rozwój działalności rzeczniczej i innych działań wzmacniających sektor pozarządowy i wolontariat w regionie. Pula 245 tys. zł.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "pula 245 000 zł; do 30 000 zł na ofertę dla zadań 1–2",
+      "total_budget": 245000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "wsparcie organizacji pozarządowych",
+        "wolontariat"
+      ],
+      "target_groups": [
+        "organizacje pozarządowe",
+        "wolontariusze"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 15 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal15.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wsparcie lub powierzenie",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 245 000 zł; do 30 000 zł na ofertę dla zadań 1–2",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_3f072c85b0133177",
+      "title": "Warmińsko-mazurskie: subregionalne ośrodki wolontariatu w Olsztynie, Elblągu i Ełku 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na prowadzenie subregionalnych ośrodków/centrów wolontariatu w Olsztynie, Elblągu i Ełku: wsparcie kół wolontariatu, szkolenia koordynatorów i promocję dobrych praktyk. Do 65 tys. zł na subregion, wkład własny min. 20%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 65000,
+      "amount_text": "pula 195 000 zł; do 65 000 zł na ofertę (jeden subregion)",
+      "total_budget": 195000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "wolontariat",
+        "wsparcie organizacji pozarządowych"
+      ],
+      "target_groups": [
+        "wolontariusze",
+        "organizacje pozarządowe"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 20
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 13 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal13.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 20% wartości zadania",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 195 000 zł; do 65 000 zł na ofertę (jeden subregion)",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_e37e9a9a4340dd6a",
+      "title": "Warmińsko-mazurskie: tradycja narodowa i pielęgnowanie polskości 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na wydarzenia i działalność dokumentacyjną podtrzymujące tradycję narodową, w tym współpracę ze środowiskami kombatantów, weteranów i osób represjonowanych z udziałem młodzieży. Pula 100 tys. zł, do 9 tys. zł na ofertę.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 9000,
+      "amount_text": "pula 100 000 zł; do 9 000 zł na ofertę",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "kultura",
+        "edukacja"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "tradycja narodowa i świadomość obywatelska",
+        "kombatanci i osoby represjonowane"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 12 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal12.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027, potwierdzenie do 29.01.2027; wsparcie (wkład finansowy) lub powierzenie (wkład tylko niefinansowy)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 100 000 zł; do 9 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_962fc10ac420d99b",
+      "title": "Warmińsko-mazurskie: upowszechnianie i ochrona praw konsumentów 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na działania edukacyjne i informacyjne z zakresu praw konsumenta w 2027 r. Pula 20 tys. zł, do 10 tys. zł na ofertę, wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 10000,
+      "amount_text": "pula 20 000 zł; do 10 000 zł na ofertę",
+      "total_budget": 20000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "edukacja"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "prawa konsumentów"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 7 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal7.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 10% całkowitej wartości zadania; do 3 zadań",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 20 000 zł; do 10 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_a686514dfe669450",
+      "title": "Warmińsko-mazurskie: żywność i ochrona dziedzictwa kulinarnego 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania promujące regionalną żywność i dziedzictwo kulinarne w 2027 r. Pula 100 tys. zł, do 10 tys. zł na ofertę, wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 10000,
+      "amount_text": "pula 100 000 zł; do 10 000 zł na ofertę",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe",
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "mieszkańcy obszarów wiejskich",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 8 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal8.txt); oferty w generatorze elektronicznym; oferty do 22.01.2027 godz. 15:30, potwierdzenie do 29.01.2027; wkład własny min. 10% całkowitej wartości zadania; do 13 zadań",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 100 000 zł; do 10 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
       "id": "g_064c3783a39f8652",
       "title": "Rzeźba w przestrzeni publicznej – 2027",
       "funder": "Centrum Rzeźby Polskiej w Orońsku",
@@ -37300,6 +37919,189 @@
       ],
       "amount": "od 30 000 zł do 600 000 zł",
       "scope": "ogolnopolski",
+      "locality": []
+    },
+    {
+      "id": "g_f59133de6b330aef",
+      "title": "Warmińsko-mazurskie: kultura fizyczna 2027 – imprezy sportowe o zasięgu regionalnym i wyższym oraz szkolenia i konferencje promujące sport (termin 1.02.2027)",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania z zakresu kultury fizycznej w 2027 r. W tej turze (zadania 3.2 i 3.5) dofinansowanie obejmuje organizację imprez lub cykli imprez sportowych oraz szkoleń, konferencji i wydarzeń promujących kulturę fizyczną. Wymagany wkład własny min. 10%.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "zad. 3.2: 435 000 zł; zad. 3.5: 20 000 zł",
+      "total_budget": 455000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-02-01",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 1 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal1.txt); oferty w generatorze elektronicznym; termin 01.02.2027 dla zadań 3.2 i 3.5; potwierdzenie do 08.02.2027; wkład własny min. 10% (warunek formalny)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "zad. 3.2: 435 000 zł; zad. 3.5: 20 000 zł",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_2d542eb3ed803774",
+      "title": "Warmińsko-mazurskie: rozwój turystyki 2027 – szlaki i produkty turystyczne o znaczeniu regionalnym",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na tworzenie, rozwój i promocję szlaków oraz produktów turystycznych o znaczeniu regionalnym, w tym promocję dziedzictwa historycznego, kulturowego i przyrodniczego regionu. Dotacja do 25 tys. zł na ofertę; możliwe wsparcie (z wkładem własnym) albo powierzenie.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 25000,
+      "amount_text": "pula 250 000 zł; do 25 000 zł na ofertę",
+      "total_budget": 250000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-02-01",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "kultura",
+        "inne"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "turystyka i krajoznawstwo"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 2 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal2.txt); oferty w generatorze elektronicznym; oferty do 01.02.2027, potwierdzenie do 08.02.2027; wsparcie lub powierzenie (wkład własny nieobowiązkowy)",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 250 000 zł; do 25 000 zł na ofertę",
+      "scope": "wojewodzki",
+      "locality": []
+    },
+    {
+      "id": "g_f7800e22d3f5a25b",
+      "title": "Warmińsko-mazurskie: potencjał twórczy, aktywność obywatelska i kompetencje społeczne młodzieży 2027",
+      "funder": "Województwo Warmińsko-Mazurskie",
+      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
+      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na działania NGO w lokalnych koalicjach na rzecz młodzieży oraz inicjatywy wzmacniające aktywność obywatelską i kompetencje społeczne młodych. Dotacja do 20 tys. zł, a dla wojewódzkich wydarzeń szkoleniowych do 40 tys. zł.",
+      "voivodeships": [
+        "warminsko-mazurskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 40000,
+      "amount_text": "pula 270 000 zł; do 20 000 zł na ofertę (do 40 000 zł dla wydarzenia wojewódzkiego)",
+      "total_budget": 270000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-02-05",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "edukacja"
+      ],
+      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
+      "collected_at": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "thematic_areas": [
+        "dzieci i młodzież",
+        "prawa człowieka i demokracja"
+      ],
+      "target_groups": [
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "w 2027 r. (do 31.12.2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 14 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal14.txt); oferty w generatorze elektronicznym; oferty do 05.02.2027 godz. 15:30, potwierdzenie do 12.02.2027; wsparcie lub powierzenie",
+      "voivodeship": [
+        "warminsko-mazurskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula 270 000 zł; do 20 000 zł na ofertę (do 40 000 zł dla wydarzenia wojewódzkiego)",
+      "scope": "wojewodzki",
       "locality": []
     },
     {
