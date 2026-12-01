@@ -1,8 +1,8 @@
 {
   "schema_version": "2.2.0",
-  "last_updated": "2026-11-30T06:00:52+01:00",
-  "generated_at": "2026-11-30T06:00:52+01:00",
-  "count": 597,
+  "last_updated": "2026-12-01T05:54:10+01:00",
+  "generated_at": "2026-12-01T05:54:10+01:00",
+  "count": 605,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,703 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_667eff575b5c4a5b",
-      "title": "3.9 Ochrona bioróżnorodności na obszarach objętych formami ochrony przyrody, Fundusze Europejskie dla Lubelskiego",
-      "funder": "Województwo Lubelskie",
-      "source": "Zarząd Województwa Lubelskiego",
-      "source_name": "Zarząd Województwa Lubelskiego",
-      "description": "Zarząd Województwa Lubelskiego ogłasza nabór wniosków: 3.9 Ochrona bioróżnorodności na obszarach objętych formami ochrony przyrody, Fundusze Europejskie dla Lubelskiego. Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 4 770 150 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe",
-        "przedsiębiorcy"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "pula naboru: 4 770 150 zł (potwierdzone na stronie oficjalnej)",
-      "total_budget": 4770150,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 95%, wkład własny min. 5%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-09-28",
-      "status": "aktywny",
-      "category": [
-        "srodowisko"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/39-ochrona-bioroznorodnosci-na-obszarach-objetych-formami-ochrony-przyrody-4/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "ekologia i ochrona zwierząt"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); weryfikacja ręczna 2026-11-21: termin 30.11.2026 potwierdzony",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "pula naboru: 4 770 150 zł (potwierdzone na stronie oficjalnej)",
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_e55b28b89554341f",
-      "title": "5.1 Rewitalizacja miejska, Fundusze Europejskie dla Podlaskiego",
-      "funder": "Województwo Podlaskie",
-      "source": "Urząd Marszałkowski Województwa Podlaskiego",
-      "source_name": "Urząd Marszałkowski Województwa Podlaskiego",
-      "description": "Urząd Marszałkowski Województwa Podlaskiego ogłasza nabór wniosków: 5.1 Rewitalizacja miejska, Fundusze Europejskie dla Podlaskiego. Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 13 000 000 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "pula naboru: 13 000 000 zł (potwierdzone na stronie oficjalnej)",
-      "total_budget": 13000000,
-      "currency": "PLN",
-      "own_contribution": "Wkład własny min. 15%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-09-07",
-      "status": "aktywny",
-      "category": [
-        "inne"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/51-rewitalizacja-miejska-1/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "rewitalizacja"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 15
-      },
-      "extraction_notes": "weryfikacja ręczna 2026-11-21: termin 30.11.2026 potwierdzony",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "pula naboru: 13 000 000 zł (potwierdzone na stronie oficjalnej)",
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_a3d82b4ca7b3beec",
-      "title": "5.4 Lokalna kultura i turystyka, Fundusze Europejskie dla Podlaskiego",
-      "funder": "Województwo Podlaskie",
-      "source": "Lokalna Grupa Działania – Fundusz Biebrzański",
-      "source_name": "Lokalna Grupa Działania – Fundusz Biebrzański",
-      "description": "Lokalna Grupa Działania – Fundusz Biebrzański ogłasza nabór wniosków: 5.4 Lokalna kultura i turystyka, Fundusze Europejskie dla Podlaskiego. Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 1 777 500 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 1777500,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie UE 85%, minimalny wkład własny 15%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-10-19",
-      "status": "aktywny",
-      "category": [
-        "kultura",
-        "srodowisko"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/54-lokalna-kultura-i-turystyka-43/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "ekologia i ochrona zwierząt",
-        "turystyka i krajoznawstwo",
-        "rewitalizacja"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 15
-      },
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: termin 19.10–30.11.2026, pula 1 777 500 zł, wkład własny 15%",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_ce4ea1d3f662d662",
-      "title": "6.17 Integracja społeczno-ekonomiczna obywateli państw trzecich w regionie, Fundusze Europejskie dla Pomorza Zachodniego",
-      "funder": "Województwo Zachodniopomorskie",
-      "source": "Zarząd Województwa Zachodniopomorskiego",
-      "source_name": "Zarząd Województwa Zachodniopomorskiego",
-      "description": "Zarząd Województwa Zachodniopomorskiego ogłasza nabór wniosków: 6.17 Integracja społeczno-ekonomiczna obywateli państw trzecich w regionie, Fundusze Europejskie dla Pomorza Zachodniego. Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 13 156 941 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "pula naboru: 13 156 941 zł (potwierdzone na stronie oficjalnej)",
-      "total_budget": 13156941,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 95%, wkład własny min. 5%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-10-21",
-      "status": "aktywny",
-      "category": [
-        "kultura",
-        "edukacja",
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/617-integracja-spoleczno-ekonomiczna-obywateli-panstw-trzecich-w-regionie-2/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "weryfikacja ręczna 2026-11-21: termin 30.11.2026 potwierdzony",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "pula naboru: 13 156 941 zł (potwierdzone na stronie oficjalnej)",
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_3eea37f7f756648d",
-      "title": "7.13 Włączenie społeczne (002/26), Fundusze Europejskie dla Łódzkiego",
-      "funder": "Województwo Łódzkie",
-      "source": "Zarząd Województwa Łódzkiego",
-      "source_name": "Zarząd Województwa Łódzkiego",
-      "description": "Usługi dla osób najbardziej zagrożonych wykluczeniem społecznym (w tym w kryzysie bezdomności), mieszkania treningowe i wspomagane oraz podnoszenie kompetencji kadr usług społecznych. Uprawnione m.in. organizacje pozarządowe.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "przedsiębiorcy",
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 4517315,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 95%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-10-19",
-      "status": "aktywny",
-      "category": [
-        "edukacja",
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/713-wlaczenie-spoleczne-00226/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "integracja osób zagrożonych wykluczeniem",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności",
-        "osoby zagrożone wykluczeniem społecznym"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "Termin potwierdzony na funduszeunijne.gov.pl (nabór WUP w Łodzi FELD.07.13-IP.01-002/26).; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_a693d662ccd8d4e5",
-      "title": "8.4 Zdrowy pracownik, Fundusze Europejskie dla Łódzkiego",
-      "funder": "Województwo Łódzkie",
-      "source": "Województwo Łódzkie",
-      "source_name": "Województwo Łódzkie",
-      "description": "Województwo Łódzkie ogłasza nabór wniosków: 8.4 Zdrowy pracownik, Fundusze Europejskie dla Łódzkiego. Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 18 000 000 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe",
-        "przedsiębiorcy"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 18000000,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 90%, wkład własny min. 10%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-10-12",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/84-zdrowy-pracownik-7/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "weryfikacja ręczna 2026-11-21: termin 30.11.2026 potwierdzony",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": []
-    },
-    {
-      "id": "g_da4b23266d357218",
-      "title": "LGD Wielkopolska z Wyobraźnią – nabór FEWP.08.01-IZ.00-002/26 (projekty kulturalne)",
-      "funder": "Stowarzyszenie „Wielkopolska z Wyobraźnią”",
-      "source": "Stowarzyszenie „Wielkopolska z Wyobraźnią”",
-      "source_name": "Stowarzyszenie „Wielkopolska z Wyobraźnią”",
-      "description": "Stowarzyszenie „Wielkopolska z Wyobraźnią” ogłasza nabór wniosków: LGD Wielkopolska z Wyobraźnią – nabór FEWP.08.01-IZ.00-002/26 (projekty kulturalne). Wnioski/oferty można składać do 30.11.2026 r. Dostępne środki: pula środków 369 365,87 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 369365.87,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 90%, wkład własny min. 10%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-11-16",
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "http://wielkopolskazwyobraznia.pl/news/w-840/ogloszenie-naboru-nr-fewp0801-iz00-00226",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%); min. wartość wydatków kwalifikowalnych 50 000 zł (źródło: http://wielkopolskazwyobraznia.pl/news/w-840/ogloszenie-naboru-nr-fewp0801-iz00-00226); weryfikacja ręczna 2026-11-21: nabór 16–30.11.2026 potwierdzony; min. wartość wydatków kwalifikowalnych 50 000 zł",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Borek Wielkopolski"
-        },
-        {
-          "type": "gmina",
-          "name": "Koźmin Wielkopolski"
-        },
-        {
-          "type": "gmina",
-          "name": "Pogorzela"
-        },
-        {
-          "type": "gmina",
-          "name": "Rozdrażew"
-        }
-      ]
-    },
-    {
-      "id": "g_e8771273adbf435d",
-      "title": "LGD Wrota Wielkopolski – granty 1/2026/G: ochrona dziedzictwa kulturowego lub przyrodniczego wsi",
-      "funder": "Stowarzyszenie Wrota Wielkopolski",
-      "source": "Stowarzyszenie Wrota Wielkopolski",
-      "source_name": "Stowarzyszenie Wrota Wielkopolski",
-      "description": "Stowarzyszenie Wrota Wielkopolski ogłasza nabór wniosków: LGD Wrota Wielkopolski – granty 1/2026/G: ochrona dziedzictwa kulturowego lub przyrodniczego wsi. Wnioski/oferty można składać do 30.11.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 90%",
-      "deadline": "2026-11-30",
-      "start_date": "2026-11-16",
-      "status": "aktywny",
-      "category": [
-        "kultura",
-        "srodowisko"
-      ],
-      "source_url": "https://www.wrota.info.pl/nabory/aktualne-nabory/1379-ogloszenie-o-naborze-nr-1-2026-g",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "ekologia i ochrona zwierząt"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%); termin 2026-11-30 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "kępiński"
-        }
-      ]
-    },
-    {
-      "id": "g_4f486e5297c339a0",
-      "title": "Przedsięwzięcia kulturalno-artystyczne w Wilanowie – grudzień 2026 (Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "source_name": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "description": "Mała dotacja na wydarzenia kulturalne i artystyczne integrujące mieszkańców Wilanowa, realizowane w grudniu 2026 r. Kwota 9 255 zł (jedna oferta). Oferty do 30.11.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 9255,
-      "amount_text": null,
-      "total_budget": 9255,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-11-30",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/uchwala-wilanow-525-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.12.2026–31.12.2026",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; uchwała ZD Wilanów nr 525/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 9 255 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa"
-        }
-      ]
-    },
-    {
-      "id": "g_ec91388f7a04a46c",
-      "title": "Żary: dotacje na rozwój sportu dla klubów sportowych w 2027 r.",
-      "funder": "Burmistrz Miasta Żary",
-      "source": "Urząd Miejski w Żarach",
-      "source_name": "Urząd Miejski w Żarach",
-      "description": "Nabór wniosków od działających non-profit klubów sportowych z siedzibą w Żarach na projekty poprawiające warunki uprawiania sportu: udział w rozgrywkach i organizowanie zajęć ruchowych dla mieszkańców w 2027 r. Pula to 1 600 000 zł; klub może dostać dofinansowanie na kilka projektów, każdy na osobnym wniosku. Wymagany wkład finansowy własny co najmniej 20%. Dotacji nie można przeznaczyć m.in. na wynagrodzenia zawodników i działaczy ani na transfery. Wnioski do 30.11.2026 r. w Biurze Podawczym Urzędu Miejskiego (liczy się data wpływu).",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie"
-      ],
-      "other_recipients": [
-        "kluby sportowe działające non-profit"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 1600000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-11-30",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.zary.pl/238/6793/Dofinansowanie_sportu_na_2027_rok/",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "dzieci i młodzież",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Zarządzenie nr WA.0050.223.2026 z 9.11.2026; tryb uchwały nr XII/125/15 Rady Miejskiej w Żarach.",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Żary"
-        }
-      ]
-    },
-    {
-      "id": "g_4997d0f8c3dc046d",
-      "title": "„Opieka Wytchnieniowa” dla Organizacji Pozarządowych – edycja 2027",
-      "funder": "Minister Rodziny, Pracy i Polityki Społecznej",
-      "source": "Biuro Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych",
-      "source_name": "Biuro Pełnomocnika Rządu do Spraw Osób Niepełnosprawnych",
-      "description": "Dotacje z Funduszu Solidarnościowego na usługi opieki wytchnieniowej w 2027 r., czyli czasowe zastępstwo dla rodzin i opiekunów dzieci do 16 lat z orzeczeniem o niepełnosprawności oraz osób ze znacznym stopniem niepełnosprawności (forma dzienna lub całodobowa). Dla organizacji ze statutowym celem działań na rzecz osób z niepełnosprawnościami, działających na ich rzecz min. 3 lata. Do 3 mln zł na ofertę; finansowanie do 100% kosztów usług, wkład własny dobrowolny. Oferty przez generator wskazany w ogłoszeniu do 30.11.2026 r.",
-      "voivodeships": [
-        "ogolnopolski"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 3000000,
-      "amount_text": null,
-      "total_budget": 85100000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-11-30",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://niepelnosprawni.gov.pl/program-fs/otwarty-konkurs-ofert-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-organizacji-pozarzadowych-edycja-2027/",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "rodzina i prawa dziecka",
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Fundusz Solidarnościowy; oferta realizowana samodzielnie.",
-      "voivodeship": [
-        "ogolnopolski"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 3 000 000 zł",
-      "scope": "ogolnopolski",
-      "locality": []
-    },
     {
       "id": "g_16b6ca125a8cf729",
       "title": "Diagnozy i wsparcie grupowe dla wychowanków pieczy zastępczej i rodzin zastępczych – Poznań 2027",
@@ -5800,7 +5103,7 @@
       "max_project_duration": "2027",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "komunikat na oficjalnej stronie miasta 2026-11-22; BIP Ełku blokuje automatyczne zapytania (403 antybot) – podział kwot na zadania niezweryfikowany; QA 2026-11-30: scalono z duplikatem g_1100d55d5f71217a",
+      "extraction_notes": "komunikat na oficjalnej stronie miasta 2026-11-22; BIP Ełku blokuje automatyczne zapytania (403 antybot) – podział kwot na zadania niezweryfikowany; QA 2026-12-01: scalono z duplikatem g_1100d55d5f71217a",
       "voivodeship": [
         "warminsko-mazurskie"
       ],
@@ -28952,6 +28255,72 @@
       ]
     },
     {
+      "id": "g_8aeee09daa183262",
+      "title": "Nowa Sól: specjalistyczne konsultacje i poradnictwo dla mieszkańców w 2027 r.",
+      "funder": "Gmina Nowa Sól – Miasto",
+      "source": "Urząd Miejski w Nowej Soli",
+      "source_name": "Urząd Miejski w Nowej Soli",
+      "description": "Konkurs Prezydenta Miasta Nowa Sól na powierzenie w 2027 r. świadczenia specjalistycznych konsultacji psychologicznych, terapeutycznych, prawnych i interwencyjnych, m.in. dla osób doznających przemocy, dzieci i młodzieży w kryzysie oraz osób z uzależnieniami behawioralnymi. Oferent musi mieć cele statutowe z zakresu zdrowia publicznego.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "120 000 zł",
+      "total_budget": 120000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-14",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.nowasol.pl/otwarty-konkurs-ofert-2027.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia",
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "rodziny",
+        "osoby pokrzywdzone przestępstwem"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "10.01.2027–16.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Urzędu Miejskiego w Nowej Soli, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/nowasol_konsultacje.txt); forma powierzenia; konkurs z zakresu zdrowia publicznego (art. 3 ust. 2 ustawy o zdrowiu publicznym); oferty do 14.12.2026 do godz. 16:30 (decyduje data wpływu)",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "120 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Nowa Sól"
+        }
+      ]
+    },
+    {
       "id": "g_bdb64147cec2df07",
       "title": "Oleśnica: bezpłatne przedstawienia variete cyrkowego w 2027 r. (Oleśnicki Budżet Obywatelski)",
       "funder": "Burmistrz Miasta Oleśnicy",
@@ -31098,6 +30467,68 @@
       ]
     },
     {
+      "id": "g_19fd9cdf16bd41d8",
+      "title": "Bochnia: udzielenie schronienia osobom bezdomnym w 2027 r.",
+      "funder": "Gmina Miasta Bochnia",
+      "source": "Urząd Miasta Bochnia",
+      "source_name": "Urząd Miasta Bochnia",
+      "description": "Konkurs Burmistrza Miasta Bochnia na realizację w 2027 r. zadania z zakresu pomocy społecznej polegającego na udzielaniu schronienia osobom bezdomnym. Mogą startować organizacje pozarządowe działające statutowo w tej dziedzinie.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 120 000 zł",
+      "total_budget": 120000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-15",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bochnia.eu/mieszkaniec/organizacje-pozarzadowe/konkursy-ofert/konkursy-2026/",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027 r.",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta Bochnia (Konkursy ofert), zarządzenie nr 241/26 Burmistrza Miasta Bochnia z 23.11.2026 i regulamin konkursu (pdftotext, pdf_extracts/2026-12-01/bochnia_zarz.txt, bochnia_zal.txt); oferty papierowe do 15.12.2026 (decyduje data wpływu)",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 120 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Bochnia"
+        }
+      ]
+    },
+    {
       "id": "g_c85a3bbe8c330d5d",
       "title": "Elbląg: dom dla matek z małoletnimi dziećmi i kobiet w ciąży z interwencją kryzysową (2027–2030)",
       "funder": "Miasto Elbląg",
@@ -32733,7 +32164,7 @@
       "max_project_duration": "1.01.2027–31.12.2029",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-11-30: scalono z duplikatem g_528d62a4dc3339d0",
+      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-12-01: scalono z duplikatem g_528d62a4dc3339d0",
       "voivodeship": [
         "lubuskie"
       ],
@@ -33660,6 +33091,73 @@
       "locality": []
     },
     {
+      "id": "g_7d3f4560952e41da",
+      "title": "Pabianice: usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
+      "funder": "Miasto Pabianice",
+      "source": "Miejskie Centrum Pomocy Społecznej w Pabianicach",
+      "source_name": "Miejskie Centrum Pomocy Społecznej w Pabianicach",
+      "description": "Konkurs na powierzenie organizowania i świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania dla mieszkańców Pabianic (bez specjalistycznych usług dla osób z zaburzeniami psychicznymi). Wybrana zostanie jedna oferta.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 2 750 000 zł (2027)",
+      "total_budget": 2750000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.pabianice.pl/otwarty-konkurs-ofert/24977/mcps-kd-4320-1-2026",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "Zarządzenie nr 22/2026 Dyrektora MCPS w Pabianicach z 26.11.2026 (z upoważnienia Prezydenta), ogłoszenie PDF z BIP UM Pabianice (pdftotext, pdf_extracts/2026-12-01/pabianice_pab44754.txt); forma powierzenia; oferty do 18.12.2026 do godz. 15:00; wybór jednej oferty",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 2 750 000 zł (2027)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Pabianice"
+        }
+      ]
+    },
+    {
       "id": "g_005ff78b0245efa3",
       "title": "Przedsięwzięcia kulturalno-artystyczne dla mieszkańców Wilanowa – 2027 (Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -33913,6 +33411,402 @@
       ]
     },
     {
+      "id": "g_706409931400e38b",
+      "title": "Wieliczka: klub samopomocy dla 30 seniorów w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs na powierzenie prowadzenia w 2027 r. ośrodka wsparcia – klubu samopomocy dla 30 osób w podeszłym wieku z gminy Wieliczka, w lokalu oferenta.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "130 000 zł",
+      "total_budget": 130000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975863,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 216/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz216_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "130 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
+      "id": "g_1d92a8308a1ef55d",
+      "title": "Wieliczka: placówka wsparcia dziennego w formie opiekuńczej dla 35 wychowanków w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs na wsparcie uruchomienia i prowadzenia w lokalu oferenta placówki wsparcia dziennego w formie opiekuńczej dla 35 dzieci i młodzieży z gminy Wieliczka w 2027 r.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 290 000 zł",
+      "total_budget": 290000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975876,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 218/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz218_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma wsparcia (wkład własny osobowy lub rzeczowy, możliwy do zastąpienia finansowym; minimalny poziom nieokreślony)",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 290 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
+      "id": "g_f1fa1c33b7d1e1fa",
+      "title": "Wieliczka: prowadzenie Centrum Opiekuńczo-Mieszkalnego w Węgrzcach Wielkich w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs na powierzenie prowadzenia w 2027 r. Centrum Opiekuńczo-Mieszkalnego w Węgrzcach Wielkich – zadanie z zakresu pomocy społecznej i działalności na rzecz osób z niepełnosprawnościami.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "planowana dotacja 1 800 000 zł",
+      "total_budget": 1800000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975882,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 220/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz220_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia; jeden podmiot może złożyć jedną ofertę",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "planowana dotacja 1 800 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
+      "id": "g_d621a2bc449ccb93",
+      "title": "Wieliczka: prowadzenie dwóch mieszkań wspomaganych (6 i 5 miejsc) w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs Burmistrza Miasta i Gminy Wieliczka na powierzenie prowadzenia w 2027 r., w lokalu oferenta, dwóch mieszkań wspomaganych dla 6 i 5 osób z niepełnosprawnościami, w podeszłym wieku lub przewlekle chorych z terenu gminy.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "404 976 zł",
+      "total_budget": 404976,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975857,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-na-po.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 215/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz215_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "404 976 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
+      "id": "g_28202ce94580bb88",
+      "title": "Wieliczka: rehabilitacja i pielęgnacja osób w miejscu zamieszkania i w lokalu oferenta w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs na wsparcie działalności charytatywnej polegającej na pomocy w rehabilitacji i pielęgnacji mieszkańców gminy Wieliczka w ich domach oraz w lokalu oferenta w 2027 r. Forma wsparcia – z wkładem własnym oferenta.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "200 000 zł",
+      "total_budget": 200000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975874,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "działalność charytatywna",
+        "ochrona i promocja zdrowia",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 217/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz217_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma wsparcia (wkład własny rzeczowy/osobowy; minimalny poziom nieokreślony)",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "200 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
+      "id": "g_ce49ac15f90a6730",
+      "title": "Wieliczka: usługi opiekuńcze w miejscu zamieszkania dla klientów MGOPS w 2027 r.",
+      "funder": "Gmina Wieliczka",
+      "source": "Urząd Miasta i Gminy w Wieliczce",
+      "source_name": "Urząd Miasta i Gminy w Wieliczce",
+      "description": "Konkurs na powierzenie organizowania i świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania dla klientów Miejsko-Gminnego Ośrodka Pomocy Społecznej w Wieliczce.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 305 000 zł",
+      "total_budget": 1305000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-18",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975880,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 219/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz219_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 305 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wieliczka"
+        }
+      ]
+    },
+    {
       "id": "g_b683859015f58bef",
       "title": "„Włącznik – instytucje otwarte na młodzież” 2027–2028 (Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -33972,6 +33866,584 @@
         {
           "type": "gmina",
           "name": "Warszawa"
+        }
+      ]
+    },
+    {
+      "id": "g_87c81af9e3568d79",
+      "title": "Nowa Sól: prowadzenie noclegowni dla osób bezdomnych w 2027 r.",
+      "funder": "Gmina Nowa Sól – Miasto",
+      "source": "Urząd Miejski w Nowej Soli",
+      "source_name": "Urząd Miejski w Nowej Soli",
+      "description": "Konkurs Prezydenta Miasta Nowa Sól na prowadzenie w 2027 r. placówki zapewniającej nocleg osobom bezdomnym, w tym osobom z problemem uzależnień, zgodnie z minimalnymi standardami usług noclegowni.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "638 000 zł",
+      "total_budget": 638000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://nowasol.pl/aktualnosci/informacje/konkurs-ofert-na-prowadzenie-noclegowni-w-2027-roku/30-11-2026",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "ochrona i promocja zdrowia"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Ogłoszenie na stronie Urzędu Miejskiego w Nowej Soli z 30.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/nowasol_noclegownia.txt); oferty w Generatorze eNGO oraz w wersji papierowej/elektronicznej od 30.11.2026 do 21.12.2026",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "638 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Nowa Sól"
+        }
+      ]
+    },
+    {
+      "id": "g_eb97ee88f62ecfad",
+      "title": "Nowa Sól: usługi opiekuńcze dla osób zależnych w 2027 r.",
+      "funder": "Gmina Nowa Sól – Miasto",
+      "source": "Urząd Miejski w Nowej Soli",
+      "source_name": "Urząd Miejski w Nowej Soli",
+      "description": "Konkurs Prezydenta Miasta Nowa Sól na zlecenie organizacjom świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania dla osób zależnych z terenu miasta, do 8 godzin dziennie przez 7 dni w tygodniu.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2 950 000 zł",
+      "total_budget": 2950000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://nowasol.pl/aktualnosci/informacje/konkurs-ofert-na-uslugi-opiekuncze-w-2027-roku/30-11-2026",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027 r.",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Ogłoszenie na stronie Urzędu Miejskiego w Nowej Soli z 30.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/nowasol_uslugi_opiek.txt); oferty w Generatorze eNGO oraz w wersji papierowej/elektronicznej od 30.11.2026 do 21.12.2026",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2 950 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Nowa Sól"
+        }
+      ]
+    },
+    {
+      "id": "g_77eec588656a75d3",
+      "title": "Pabianice: prowadzenie schroniska i noclegowni dla osób bezdomnych w 2027 r.",
+      "funder": "Miasto Pabianice",
+      "source": "Urząd Miejski w Pabianicach",
+      "source_name": "Urząd Miejski w Pabianicach",
+      "description": "Konkurs Prezydenta Miasta Pabianic na powierzenie prowadzenia w 2027 r. schroniska i noclegowni dla osób bezdomnych z terenu miasta. Oferta musi obejmować obie formy schronienia z odrębną kalkulacją kosztów.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "schronisko: 600 000 zł; noclegownia: 295 000 zł (2027)",
+      "total_budget": 895000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.pabianice.pl/otwarty-konkurs-ofert/25010/ssg-i-8122-2-2026",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "Zarządzenie nr 454/2026/P Prezydenta Miasta Pabianic z 30.11.2026, ogłoszenie PDF z BIP UM Pabianice (pdftotext, pdf_extracts/2026-12-01/pabianice_pab44815.txt); forma powierzenia; oferty do 21.12.2026 do godz. 16:00; wyniki do 23.12.2026",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "schronisko: 600 000 zł; noclegownia: 295 000 zł (2027)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Pabianice"
+        }
+      ]
+    },
+    {
+      "id": "g_20aa70680afab347",
+      "title": "Tarnów: dożywianie klientów Centrum Usług Społecznych w latach 2027–2028",
+      "funder": "Gmina Miasta Tarnowa",
+      "source": "Urząd Miasta Tarnowa",
+      "source_name": "Urząd Miasta Tarnowa",
+      "description": "Konkurs Prezydenta Miasta Tarnowa na dożywianie osób uprawnionych decyzją CUS w Tarnowie – gorące posiłki jednodaniowe i suchy prowiant – w latach 2027–2028, współfinansowane z programu „Posiłek w szkole i w domu”.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 56 000 zł w 2027 r. i do 56 000 zł w 2028 r.",
+      "total_budget": 56000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.tarnow.pl/Dla-mieszkancow/Urzad-Miasta/Wspolpraca-z-NGO/Konkursy-ofert/Konkursy-2027",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2028",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta Tarnowa (Współpraca z NGO – Konkursy 2027), zarządzenie nr 518/2026 Prezydenta Miasta Tarnowa z 27.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/tarnow_zarz518_2026.txt); zadanie koordynuje Centrum Usług Społecznych w Tarnowie; oferty do 21.12.2026; forma powierzenia lub wsparcia; pula = kwota na 2027 r.",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 56 000 zł w 2027 r. i do 56 000 zł w 2028 r.",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "id": "g_c5eb93a98233c05a",
+      "title": "Tarnów: prowadzenie dwóch placówek wsparcia dziennego w formie specjalistycznej w latach 2027–2029 (CUS-1, CUS-2)",
+      "funder": "Gmina Miasta Tarnowa",
+      "source": "Urząd Miasta Tarnowa",
+      "source_name": "Urząd Miasta Tarnowa",
+      "description": "Dwa konkursy Prezydenta Miasta Tarnowa na prowadzenie w latach 2027–2029 placówek wsparcia dziennego w formie specjalistycznej z zajęciami socjoterapeutycznymi, terapeutycznymi, korekcyjnymi i logopedycznymi. Placówka CUS-1 obejmuje 30 dzieci, CUS-2 – 110 dzieci; forma powierzenia lub wsparcia.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2027: CUS-1 200 232 zł, CUS-2 734 184 zł (556,20 zł na dziecko miesięcznie); analogicznie w 2028 i 2029 r.",
+      "total_budget": 934416,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja"
+      ],
+      "source_url": "https://www.tarnow.pl/Dla-mieszkancow/Urzad-Miasta/Wspolpraca-z-NGO/Konkursy-ofert/Konkursy-2027",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2029",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta Tarnowa (Współpraca z NGO – Konkursy 2027), zarządzenie nr 521/2026 Prezydenta Miasta Tarnowa z 27.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/tarnow_zarz521_2026.txt); zadanie koordynuje Centrum Usług Społecznych w Tarnowie; oferty do 21.12.2026; dwa zadania (CUS-1 dla 30 dzieci, CUS-2 dla 110 dzieci); forma powierzenia lub wsparcia; pula = suma kwot obu zadań na 2027 r.",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2027: CUS-1 200 232 zł, CUS-2 734 184 zł (556,20 zł na dziecko miesięcznie); analogicznie w 2028 i 2029 r.",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "id": "g_7d5e0be927ac8e4a",
+      "title": "Tarnów: usługi opiekuńcze w formie usług sąsiedzkich w latach 2027–2028",
+      "funder": "Gmina Miasta Tarnowa",
+      "source": "Urząd Miasta Tarnowa",
+      "source_name": "Urząd Miasta Tarnowa",
+      "description": "Konkurs Prezydenta Miasta Tarnowa na powierzenie zorganizowania i świadczenia w latach 2027–2028 usług opiekuńczych w formie usług sąsiedzkich dla osób, które z powodu wieku lub choroby wymagają pomocy innych.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 000 000 zł w 2027 r. i 1 000 000 zł w 2028 r.",
+      "total_budget": 1000000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.tarnow.pl/Dla-mieszkancow/Urzad-Miasta/Wspolpraca-z-NGO/Konkursy-ofert/Konkursy-2027",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2028",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "Strona Urzędu Miasta Tarnowa (Współpraca z NGO – Konkursy 2027), zarządzenie nr 520/2026 Prezydenta Miasta Tarnowa z 27.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/tarnow_zarz520_2026.txt); zadanie koordynuje Centrum Usług Społecznych w Tarnowie; oferty do 21.12.2026; forma powierzenia; pula = kwota na 2027 r.",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 000 000 zł w 2027 r. i 1 000 000 zł w 2028 r.",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "id": "g_6651dca3816cd928",
+      "title": "Tarnów: usługi opiekuńcze w miejscu zamieszkania w latach 2027–2028",
+      "funder": "Gmina Miasta Tarnowa",
+      "source": "Urząd Miasta Tarnowa",
+      "source_name": "Urząd Miasta Tarnowa",
+      "description": "Konkurs Prezydenta Miasta Tarnowa na świadczenie w latach 2027–2028 usług opiekuńczych w miejscu zamieszkania dla osób samotnych, które z powodu wieku, choroby lub innych przyczyn nie mogą samodzielnie funkcjonować. Forma powierzenia lub wsparcia.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "3 000 000 zł w 2027 r. i 3 000 000 zł w 2028 r.",
+      "total_budget": 3000000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.tarnow.pl/Dla-mieszkancow/Urzad-Miasta/Wspolpraca-z-NGO/Konkursy-ofert/Konkursy-2027",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2028",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta Tarnowa (Współpraca z NGO – Konkursy 2027), zarządzenie nr 519/2026 Prezydenta Miasta Tarnowa z 27.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/tarnow_zarz519_2026.txt); zadanie koordynuje Centrum Usług Społecznych w Tarnowie; oferty do 21.12.2026; forma powierzenia lub wsparcia; pula = kwota na 2027 r.",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "3 000 000 zł w 2027 r. i 3 000 000 zł w 2028 r.",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "id": "g_5cd9c0d5882d1838",
+      "title": "Tarnów: wszechstronna pomoc osobom bezdomnym – schronisko (60 miejsc) i noclegownia (20 miejsc) w latach 2027–2030",
+      "funder": "Gmina Miasta Tarnowa",
+      "source": "Urząd Miasta Tarnowa",
+      "source_name": "Urząd Miasta Tarnowa",
+      "description": "Konkurs Prezydenta Miasta Tarnowa na prowadzenie w latach 2027–2030 schroniska dla osób bezdomnych na 60 miejsc i noclegowni na 20 miejsc wraz z usługami zgodnymi ze standardami. Zadanie może być realizowane w formie powierzenia lub wsparcia.",
+      "voivodeships": [
+        "malopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2027: schronisko 1 268 800 zł, noclegownia 295 200 zł; kolejne lata wg budżetu",
+      "total_budget": 1564000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-21",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.tarnow.pl/Dla-mieszkancow/Urzad-Miasta/Wspolpraca-z-NGO/Konkursy-ofert/Konkursy-2027",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "1.01.2027–31.12.2030",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta Tarnowa (Współpraca z NGO – Konkursy 2027), zarządzenie nr 522/2026 Prezydenta Miasta Tarnowa z 27.11.2026, ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/tarnow_zarz522_2026.txt); zadanie koordynuje Centrum Usług Społecznych w Tarnowie; oferty do 21.12.2026; forma powierzenia lub wsparcia; pula = kwota na 2027 r.",
+      "voivodeship": [
+        "malopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2027: schronisko 1 268 800 zł, noclegownia 295 200 zł; kolejne lata wg budżetu",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Tarnów"
+        }
+      ]
+    },
+    {
+      "id": "g_54598ae34de54744",
+      "title": "Łódź: organizacja imprez sportowo-rekreacyjnych w okresie styczeń–lipiec 2027 r.",
+      "funder": "Miasto Łódź",
+      "source": "Urząd Miasta Łodzi",
+      "source_name": "Urząd Miasta Łodzi",
+      "description": "Konkurs Prezydenta Miasta Łodzi na wsparcie organizacji w Łodzi imprez sportowo-rekreacyjnych o charakterze lokalnym, krajowym lub międzynarodowym, odbywających się od stycznia do lipca 2027 r. Dotacja może pokryć do 95% kosztów, wymagany wkład własny co najmniej 5%.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "pula do 2 250 000 zł",
+      "total_budget": 2250000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-22",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.uml.lodz.pl/urzad-miasta/ogloszenia-i-zawiadomienia/ogloszenia-urzedu-miasta-lodzi/ogloszenie/otwarty-konkurs-ofert-w-formie-wsparcia-realizacji-zadania-publicznego-wspieranie-i-upowszechnianie-kultury-fizycznej-w-zakresie-organizacji-imprez-sportowo-rekreacyjnych-14-id187084/2026/11/30/",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "styczeń–lipiec 2027 r.",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "Zarządzenie nr 2615/2026 Prezydenta Miasta Łodzi, ogłoszenie PDF z BIP UMŁ (pdftotext, pdf_extracts/2026-12-01/lodz_sport_imprezy_2615.txt); forma wsparcia; oferty w Generatorze Wniosków do 22.12.2026; dotacja max 95% kosztu, wkład własny min. 5% (rzeczowy/osobowy lub finansowy)",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "pula do 2 250 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Łódź"
         }
       ]
     },
@@ -38883,6 +39355,74 @@
       "amount": null,
       "scope": "ogolnopolski",
       "locality": []
+    },
+    {
+      "id": "g_5d7be2db313f862a",
+      "title": "Opole: prowadzenie placówek wsparcia dziennego w latach 2027–2028",
+      "funder": "Miasto Opole",
+      "source": "Urząd Miasta Opola",
+      "source_name": "Urząd Miasta Opola",
+      "description": "Konkurs Prezydenta Miasta Opola na powierzenie prowadzenia w latach 2027–2028 placówek wsparcia dziennego dla dzieci i młodzieży. Oferent musi mieć uprawnienia do prowadzenia danej formy placówki.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 900 000 zł w 2027 r. i 1 900 000 zł w 2028 r.",
+      "total_budget": 3800000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": null,
+      "start_date": null,
+      "status": "do_weryfikacji",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja"
+      ],
+      "source_url": "https://www.opole.pl/dla-mieszkanca/konkursu-ofert-z-zakresu-wspierania-rodziny-i-systemu-pieczy-zastepczej-prowadzenie",
+      "collected_at": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 31.12.2028",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "Strona Miasta Opola (Centrum Dialogu Obywatelskiego), ogłoszenie DOCX (python-docx, pdf_extracts/2026-12-01/opole_placowki_wsparcia_2027_2028.txt); forma powierzenia; termin: 21 dni od ostatniej publikacji ogłoszenia, na stronie zapisany z błędem („21.01.20267”) – termin do potwierdzenia, deadline = null; rozstrzygnięcie do 31.01.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 900 000 zł w 2027 r. i 1 900 000 zł w 2028 r.",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Opole"
+        }
+      ]
     },
     {
       "id": "g_7addd92c6d9eebf1",
