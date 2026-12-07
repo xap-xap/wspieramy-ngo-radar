@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-07T18:59:42+01:00",
+  "generated_at": "2026-12-07T18:59:42+01:00",
+  "count": 5,
+  "typy": [
+    "wykaz",
+    "przepis",
+    "termin",
+    "komunikat_kas",
+    "komunikat_niw"
+  ],
+  "wpisy": [
+    {
+      "id": "2026-12-15-termin-wykaz-opp-1-5-za-2026",
+      "data_publikacji": "2026-11-17",
+      "typ": "termin",
+      "tytul": "Do 15 grudnia 2026 NIW ma opublikować wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027)",
+      "opis": "Dyrektor NIW-CRSO tworzy wykaz organizacji uprawnionych do 1,5% podatku na podstawie danych z KRS według stanu na 30 listopada i publikuje go najpóźniej 15 grudnia. Według strony NIW (stan na 7 grudnia 2026) na stronie jest nadal wykaz za 2025 rok, zaktualizowany 16 listopada 2026, więc nowego wykazu jeszcze nie ma. W 2025 roku wykaz ukazał się 10 grudnia. Do wykazu trafiają OPP, które w terminie zamieściły sprawozdania i nie mają w KRS wpisu o likwidacji ani upadłości.",
+      "termin": "2026-12-15",
+      "kogo_dotyczy": "OPP oraz podatnicy PIT, którzy w 2027 r. będą wybierać organizację do przekazania 1,5% podatku za 2026 rok",
+      "source_url": "https://niw.gov.pl/opp/wykaz-opp/",
+      "ramka": "Wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027) NIW publikuje najpóźniej do 15 grudnia 2026. Na dziś (7.12.2026) na stronie NIW jest jeszcze wykaz za 2025 rok. Sprawdź swoją organizację po publikacji nowego wykazu i po jego miesięcznych aktualizacjach.",
+      "straznik": {
+        "data": "2026-12-15",
+        "tytul": "Ostatni dzień na publikację wykazu OPP 1,5% za 2026 rok",
+        "przypomnienie": "Sprawdź na niw.gov.pl/opp/wykaz-opp/, czy Twoja OPP jest w nowym wykazie (stan KRS z 30 listopada). Jeśli jej brakuje, skontaktuj się z NIW i sprawdź, czy sprawozdania zostały zamieszczone w terminie."
+      },
+      "newsletter": "NGO bez paniki: „Jesteśmy w nowym wykazie OPP na 2027? Jak sprawdzić w 2 minuty i co robić, gdy nas tam nie ma”",
+      "dodano": "2026-12-07T18:59:42+01:00"
+    },
+    {
+      "id": "2026-11-17-wykaz-listopadowa-aktualizacja-za-2025",
+      "data_publikacji": "2026-11-17",
+      "typ": "wykaz",
+      "tytul": "Listopadowa aktualizacja wykazu OPP 1,5% za 2025 rok: z 9 604 do 9 591 organizacji",
+      "opis": "NIW zaktualizował 16 listopada 2026 roku wykaz uprawnionych do 1,5% za 2025 rok (rozliczenie w 2026). Z wykazu według stanu na 13 października usunięto 13 organizacji: siedem w likwidacji, pięć bez statusu OPP w KRS i jedną wykreśloną z KRS. Po zmianie w wykazie jest 9 591 OPP. Podstawą jest art. 27a ust. 5 ustawy o działalności pożytku publicznego i o wolontariacie.",
+      "termin": null,
+      "kogo_dotyczy": "OPP z wykazu za 2025 rok oraz darczyńcy 1,5% sprawdzający organizację",
+      "source_url": "https://niw.gov.pl/listopadowa-aktualizacja-wykazu-opp-15-za-2025-rok/",
+      "ramka": "Listopadowa aktualizacja wykazu OPP za 2025 rok (16.11.2026): NIW usunął 13 organizacji, w wykazie zostało 9 591 OPP. To jeszcze wykaz obowiązujący w rozliczeniach 2026 roku. Wykaz na rozliczenia w 2027 roku NIW opublikuje do 15 grudnia.",
+      "straznik": null,
+      "newsletter": "NGO bez paniki: „Dlaczego OPP znikają z wykazu w trakcie roku? Likwidacja, utrata statusu i wykreślenie z KRS”",
+      "dodano": "2026-12-07T18:59:42+01:00"
+    },
+    {
+      "id": "2026-11-27-przepis-zwolnienie-cit-organizacje-pozarzadowe-od-2027",
+      "data_publikacji": "2026-11-27",
+      "typ": "przepis",
+      "tytul": "Od 1 stycznia 2027 szersze zwolnienie z CIT dla organizacji pozarządowych (dochody na działalność pożytku publicznego)",
+      "opis": "Komitet do spraw Pożytku Publicznego informuje, że od 1 stycznia 2027 r. wchodzi w życie nowelizacja ustaw podatkowych (PIT, CIT, ryczałt) rozszerzająca zwolnienie z CIT dla organizacji pozarządowych. Zwolnione będą dochody przeznaczone na działalność pożytku publicznego, bez wyłączania zadań, których nie wpisano do statutu; działalność gospodarcza zostaje poza zwolnieniem. Liczy się faktycznie prowadzona działalność pożytku publicznego. Zwolnienie można stosować do dochodów w roku podatkowym rozpoczynającym się po 31 grudnia 2026 r.",
+      "termin": "2027-01-01",
+      "kogo_dotyczy": "Organizacje pozarządowe z art. 3 ust. 2 ustawy o działalności pożytku publicznego (w tym OPP), ich księgowi i zarządy",
+      "source_url": "https://www.gov.pl/web/pozytek/nowe-zwolnienie-z-cit-dla-organizacji-pozarzadowych--nowelizacja-wchodzi-w-zycie",
+      "ramka": "Od 1.01.2027 zwolnienie z CIT obejmie dochody organizacji pozarządowych przeznaczone na działalność pożytku publicznego, także gdy dana sfera nie jest wpisana w statucie. Działalność gospodarcza nie jest objęta zwolnieniem. Dotyczy dochodów w roku podatkowym rozpoczynającym się po 31.12.2026.",
+      "straznik": {
+        "data": "2027-01-01",
+        "tytul": "Wchodzi w życie szersze zwolnienie z CIT dla NGO",
+        "przypomnienie": "Z księgową sprawdź, czy ewidencja wyraźnie oddziela dochody z działalności pożytku publicznego od działalności gospodarczej, i czy zakres faktycznie prowadzonej działalności jest udokumentowany."
+      },
+      "newsletter": "NGO bez paniki: „Zwolnienie z CIT od 2027: co się zmienia dla stowarzyszeń i fundacji i jak przygotować księgi”",
+      "dodano": "2026-12-07T18:59:42+01:00"
+    },
+    {
+      "id": "2026-08-04-przepis-nowelizacja-uopp-dz-u-2026-poz-1040",
+      "data_publikacji": "2026-08-04",
+      "typ": "przepis",
+      "tytul": "Nowelizacja ustawy o pożytku publicznym (Dz. U. 2026 poz. 1040): od 1 września 2026 i od 1 stycznia 2027",
+      "opis": "Ustawa z 19 czerwca 2026 r., ogłoszona w Dz. U. 4 sierpnia 2026 r., weszła w życie 1 września 2026 r. Zmienia m.in. limity małych grantów i podnosi próg uproszczonego sprawozdania OPP ze 100 000 zł do 200 000 zł. Od 1 stycznia 2027 r. Fundusz Wspierania Organizacji Pożytku Publicznego zastąpi Fundusz Wspierania Rozwoju Społeczeństwa Obywatelskiego. Do tego funduszu trafią m.in. niewydatkowane środki z 1,5% po organizacjach, które utraciły status OPP, a część kompetencji przejmie Przewodniczący Komitetu do spraw Pożytku Publicznego.",
+      "termin": "2027-01-01",
+      "kogo_dotyczy": "OPP (sprawozdawczość i środki z 1,5%) oraz organizacje starające się o małe granty od samorządów",
+      "source_url": "https://www.dziennikustaw.gov.pl/D2026000104001.pdf",
+      "ramka": "Zmiany w ustawie o pożytku publicznym: od 1.09.2026 próg uproszczonego sprawozdania OPP wynosi 200 000 zł (wcześniej 100 000 zł), a od 1.01.2027 działa nowy Fundusz Wspierania Rozwoju Społeczeństwa Obywatelskiego. Niewydatkowane 1,5% po organizacjach, które straciły status OPP, trafia do tego funduszu.",
+      "straznik": {
+        "data": "2027-01-01",
+        "tytul": "Start Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego",
+        "przypomnienie": "Sprawdź, czy zmiana funduszu i organu (Przewodniczący Komitetu do spraw Pożytku Publicznego) dotyczy Twoich rozliczeń lub kontroli, oraz czy próg 200 000 zł pozwala składać uproszczone sprawozdanie."
+      },
+      "newsletter": "NGO bez paniki: „Nowelizacja ustawy o pożytku 2026: uproszczone sprawozdanie do 200 tys. zł, małe granty do 20 tys. zł i co z 1,5%”",
+      "dodano": "2026-12-07T18:59:42+01:00"
+    },
+    {
+      "id": "2027-04-30-termin-pit-i-pit-op-przekazanie-1-5-za-2026",
+      "data_publikacji": "2026-09-30",
+      "typ": "termin",
+      "tytul": "30 kwietnia 2027: ostatni dzień na zeznanie PIT lub PIT-OP z wnioskiem o przekazanie 1,5% za 2026 rok",
+      "opis": "Według serwisu podatki.gov.pl wniosek o 1,5% podatku trafia do zeznania rocznego albo do oświadczenia PIT-OP, które składa emeryt lub rencista z rozliczeniem PIT-40A. Zeznanie i PIT-OP składa się do 30 kwietnia roku następującego po roku podatkowym, czyli dla rozliczenia za 2026 rok do 30 kwietnia 2027 r. Urząd przekaże środki, jeśli podatek należny zostanie zapłacony w całości najpóźniej w ciągu dwóch miesięcy od terminu na złożenie zeznania. W usłudze Twój e-PIT podpowiada się OPP wskazaną rok wcześniej, jeżeli nadal jest w wykazie.",
+      "termin": "2027-04-30",
+      "kogo_dotyczy": "Podatnicy PIT i emeryci/renciści (PIT-OP) oraz OPP zachęcające do przekazania 1,5%",
+      "source_url": "https://podatki.gov.pl/poradniki-i-informatory/jak-przekazac-1-5-podatku-na-rzecz-opp-pit",
+      "ramka": "Aby przekazać 1,5% podatku za 2026 rok, złóż PIT lub (jako emeryt/rencista z PIT-40A) oświadczenie PIT-OP do 30 kwietnia 2027. Wybierz OPP z nowego wykazu NIW i wpisz jej numer KRS.",
+      "straznik": {
+        "data": "2027-04-30",
+        "tytul": "Koniec terminu na PIT i PIT-OP (1,5% za 2026)",
+        "przypomnienie": "Przypomnij darczyńcom i podopiecznym, że do 30 kwietnia 2027 mogą wskazać Twoją organizację (numer KRS) w zeznaniu albo w PIT-OP. Podaj numer KRS i, jeśli chcesz, cel szczegółowy."
+      },
+      "newsletter": "NGO bez paniki: „Kampania 1,5% bez spamu: harmonogram od wykazu NIW (15 grudnia) do 30 kwietnia i gotowe teksty dla darczyńców”",
+      "dodano": "2026-12-07T18:59:42+01:00"
+    }
+  ]
+}
