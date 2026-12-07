@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.2.0",
-  "last_updated": "2026-12-07T06:05:08+01:00",
-  "generated_at": "2026-12-07T06:05:08+01:00",
+  "schema_version": "2.3.0",
+  "last_updated": "2026-12-07T14:50:19+01:00",
+  "generated_at": "2026-12-07T14:50:19+01:00",
   "count": 643,
   "voivodeships": [
     {
@@ -435,7 +435,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "14"
+      ]
     },
     {
       "id": "g_5a31cbf62d177761",
@@ -496,8 +499,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -567,8 +574,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -635,8 +646,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -702,8 +717,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -769,8 +788,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -836,8 +859,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -903,8 +930,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -973,8 +1004,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1040,8 +1075,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1108,8 +1147,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1173,8 +1216,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -1244,8 +1291,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1313,8 +1364,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1382,8 +1437,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1445,8 +1504,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -1513,8 +1576,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -1580,8 +1647,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -1644,8 +1715,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -1709,8 +1784,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -1775,8 +1854,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -1842,8 +1925,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -1907,8 +1994,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -1973,8 +2064,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -2040,8 +2135,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -2105,8 +2204,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drawsko Pomorskie"
+          "name": "Drawsko Pomorskie",
+          "teryt": "3203023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -2168,8 +2271,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -2235,8 +2342,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2302,8 +2413,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2365,8 +2480,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jaktorów"
+          "name": "Jaktorów",
+          "teryt": "1405052"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -2428,8 +2547,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jaktorów"
+          "name": "Jaktorów",
+          "teryt": "1405052"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -2493,8 +2616,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2560,8 +2687,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2627,8 +2758,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2692,8 +2827,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -2755,8 +2894,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -2818,8 +2961,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -2885,8 +3032,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -2956,8 +3107,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3024,8 +3179,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3093,8 +3252,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3163,8 +3326,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Ełk"
+          "name": "Ełk",
+          "teryt": "2805011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -3230,8 +3397,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3294,8 +3465,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toruń"
+          "name": "Toruń",
+          "teryt": "0463011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -3355,8 +3530,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toruń"
+          "name": "Toruń",
+          "teryt": "0463011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -3419,8 +3598,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toruń"
+          "name": "Toruń",
+          "teryt": "0463011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -3483,8 +3666,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -3548,8 +3735,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3612,8 +3803,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -3676,8 +3871,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -3739,8 +3938,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "chrzanowski"
+          "name": "chrzanowski",
+          "teryt": "1203"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -3804,8 +4007,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "koniński"
+          "name": "koniński",
+          "teryt": "3010"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -3871,8 +4078,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wieruszowski"
+          "name": "wieruszowski",
+          "teryt": "1018"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -3933,8 +4144,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -4003,8 +4218,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4070,8 +4289,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4140,8 +4363,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4210,8 +4437,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4277,8 +4508,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4344,8 +4579,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4408,8 +4647,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -4477,8 +4720,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4547,8 +4794,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4612,8 +4863,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4679,8 +4934,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4744,8 +5003,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4812,8 +5075,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4879,8 +5146,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -4946,8 +5217,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5014,8 +5289,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5076,8 +5355,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -5140,8 +5423,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -5203,8 +5490,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -5271,8 +5562,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5341,8 +5636,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5408,8 +5707,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5475,8 +5778,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5541,8 +5848,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toszek"
+          "name": "Toszek",
+          "teryt": "2405073"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -5608,8 +5919,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toszek"
+          "name": "Toszek",
+          "teryt": "2405073"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -5673,8 +5988,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5738,8 +6057,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -5809,8 +6132,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -5873,8 +6200,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -5946,8 +6277,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6011,8 +6346,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6079,8 +6418,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6146,8 +6489,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -6215,8 +6562,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6279,8 +6630,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -6349,8 +6704,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6414,8 +6773,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6482,8 +6845,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6544,8 +6911,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zbuczyn"
+          "name": "Zbuczyn",
+          "teryt": "1426132"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -6607,8 +6978,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zbuczyn"
+          "name": "Zbuczyn",
+          "teryt": "1426132"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -6671,8 +7046,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zbuczyn"
+          "name": "Zbuczyn",
+          "teryt": "1426132"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -6734,8 +7113,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zbuczyn"
+          "name": "Zbuczyn",
+          "teryt": "1426132"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -6802,8 +7185,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6867,8 +7254,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świętochłowice"
+          "name": "Świętochłowice",
+          "teryt": "2476011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -6930,8 +7321,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świętochłowice"
+          "name": "Świętochłowice",
+          "teryt": "2476011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -6995,8 +7390,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7060,8 +7459,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7125,8 +7528,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzeszcze"
+          "name": "Brzeszcze",
+          "teryt": "1213023"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -7188,8 +7595,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzeszcze"
+          "name": "Brzeszcze",
+          "teryt": "1213023"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -7251,8 +7662,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzeszcze"
+          "name": "Brzeszcze",
+          "teryt": "1213023"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -7315,8 +7730,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzeszcze"
+          "name": "Brzeszcze",
+          "teryt": "1213023"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -7386,8 +7805,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7452,8 +7875,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -7519,8 +7946,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -7586,8 +8017,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7652,8 +8087,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -7717,8 +8156,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jasło"
+          "name": "Jasło",
+          "teryt": "1805042"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -7787,8 +8230,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Siechnice"
+          "name": "Siechnice",
+          "teryt": "0223083"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7856,8 +8303,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Siechnice"
+          "name": "Siechnice",
+          "teryt": "0223083"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7919,8 +8370,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -7985,8 +8440,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Korczyna"
+          "name": "Korczyna",
+          "teryt": "1807052"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -8049,8 +8508,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krobia"
+          "name": "Krobia",
+          "teryt": "3004033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -8111,8 +8574,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -8174,8 +8641,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -8238,8 +8709,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -8303,8 +8778,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -8369,8 +8848,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -8438,8 +8921,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Polkowice"
+          "name": "Polkowice",
+          "teryt": "0216043"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -8500,8 +8987,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Katowice"
+          "name": "Katowice",
+          "teryt": "2469011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -8567,8 +9058,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -8633,8 +9128,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -8696,8 +9195,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -8759,8 +9262,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -8821,8 +9328,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -8883,8 +9394,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -8950,8 +9465,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "buski"
+          "name": "buski",
+          "teryt": "2601"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -9015,8 +9534,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -9082,8 +9605,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9150,8 +9677,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9218,8 +9749,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9281,8 +9816,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Pruszcz Gdański"
+          "name": "Pruszcz Gdański",
+          "teryt": "2204011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -9345,8 +9884,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Pruszcz Gdański"
+          "name": "Pruszcz Gdański",
+          "teryt": "2204011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -9409,8 +9952,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Pruszcz Gdański"
+          "name": "Pruszcz Gdański",
+          "teryt": "2204011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -9473,8 +10020,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Puławy"
+          "name": "Puławy",
+          "teryt": "0614011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -9541,8 +10092,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Puławy"
+          "name": "Puławy",
+          "teryt": "0614011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -9607,8 +10162,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Radlin"
+          "name": "Radlin",
+          "teryt": "2415021"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -9673,8 +10232,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Radlin"
+          "name": "Radlin",
+          "teryt": "2415021"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -9740,8 +10303,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Radlin"
+          "name": "Radlin",
+          "teryt": "2415021"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -9808,8 +10375,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -9875,8 +10446,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9940,8 +10515,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -10007,8 +10586,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10074,8 +10657,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -10141,8 +10728,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -10211,8 +10802,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Siechnice"
+          "name": "Siechnice",
+          "teryt": "0223083"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10277,8 +10872,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -10345,8 +10944,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10407,8 +11010,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -10472,8 +11079,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10539,8 +11150,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10607,8 +11222,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -10670,8 +11289,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -10737,8 +11360,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świętochłowice"
+          "name": "Świętochłowice",
+          "teryt": "2476011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -10804,8 +11431,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świętochłowice"
+          "name": "Świętochłowice",
+          "teryt": "2476011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -10871,8 +11502,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -10933,8 +11568,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -10997,8 +11636,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11063,8 +11706,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -11132,8 +11779,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -11200,8 +11851,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Siechnice"
+          "name": "Siechnice",
+          "teryt": "0223083"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -11265,8 +11920,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11328,8 +11987,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11394,8 +12057,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -11456,8 +12123,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -11519,8 +12190,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Dąbrowa Tarnowska"
+          "name": "Dąbrowa Tarnowska",
+          "teryt": "1204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -11585,8 +12260,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11650,8 +12329,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11716,8 +12399,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11782,8 +12469,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11849,8 +12540,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11916,8 +12611,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11981,8 +12680,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12043,8 +12746,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12109,8 +12816,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12176,8 +12887,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Goleniów"
+          "name": "Goleniów",
+          "teryt": "3204023"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12243,8 +12958,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -12308,8 +13027,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -12374,8 +13097,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -12437,8 +13164,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12503,8 +13234,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -12569,8 +13304,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -12632,8 +13371,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -12697,8 +13440,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kościan"
+          "name": "Kościan",
+          "teryt": "3011011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -12763,8 +13510,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -12828,8 +13579,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krosno"
+          "name": "Krosno",
+          "teryt": "1861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -12895,8 +13650,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -12965,8 +13724,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Siechnice"
+          "name": "Siechnice",
+          "teryt": "0223083"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -13029,8 +13792,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -13092,8 +13859,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -13157,8 +13928,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -13231,8 +14006,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gorlice"
+          "name": "Gorlice",
+          "teryt": "1205011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -13296,8 +14075,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oświęcim"
+          "name": "Oświęcim",
+          "teryt": "1213011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -13359,8 +14142,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oświęcim"
+          "name": "Oświęcim",
+          "teryt": "1213011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -13422,8 +14209,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oświęcim"
+          "name": "Oświęcim",
+          "teryt": "1213011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -13485,8 +14276,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -13548,8 +14343,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -13612,8 +14411,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -13676,8 +14479,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -13740,8 +14547,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -13807,8 +14618,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "czarnkowsko-trzcianecki"
+          "name": "czarnkowsko-trzcianecki",
+          "teryt": "3002"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -13875,8 +14690,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "działdowski"
+          "name": "działdowski",
+          "teryt": "2803"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -13942,8 +14761,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "działdowski"
+          "name": "działdowski",
+          "teryt": "2803"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -14005,8 +14828,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -14073,8 +14900,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kielce"
+          "name": "Kielce",
+          "teryt": "2661011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -14129,8 +14960,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gdańsk"
+          "name": "Gdańsk",
+          "teryt": "2261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -14196,8 +15031,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -14262,8 +15101,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzeg"
+          "name": "Brzeg",
+          "teryt": "1601011"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -14326,8 +15169,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -14391,8 +15238,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14456,8 +15307,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -14519,8 +15374,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14583,8 +15442,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14648,8 +15511,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14716,8 +15583,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -14780,8 +15651,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -14847,8 +15722,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14913,8 +15792,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sosnowiec"
+          "name": "Sosnowiec",
+          "teryt": "2475011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14977,8 +15860,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Starachowice"
+          "name": "Starachowice",
+          "teryt": "2611011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -15039,8 +15926,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szamotuły"
+          "name": "Szamotuły",
+          "teryt": "3024073"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15105,8 +15996,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szamotuły"
+          "name": "Szamotuły",
+          "teryt": "3024073"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15171,8 +16066,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szamotuły"
+          "name": "Szamotuły",
+          "teryt": "3024073"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15236,8 +16135,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szamotuły"
+          "name": "Szamotuły",
+          "teryt": "3024073"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15301,8 +16204,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szamotuły"
+          "name": "Szamotuły",
+          "teryt": "3024073"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15364,8 +16271,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -15431,8 +16342,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15498,8 +16413,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15565,8 +16484,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -15629,8 +16552,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Poznań"
+          "name": "Poznań",
+          "teryt": "3064011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -15696,8 +16623,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -15763,8 +16694,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rybnik"
+          "name": "Rybnik",
+          "teryt": "2473011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -15830,8 +16765,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "bialski"
+          "name": "bialski",
+          "teryt": "0601"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -15890,7 +16829,10 @@
       ],
       "amount": "10 556 000 EUR (ok. 46,08 mln zł)",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "06"
+      ]
     },
     {
       "id": "g_14c3eb8b0e5ff0e0",
@@ -15949,8 +16891,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -16012,8 +16958,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -16079,8 +17029,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Biłgoraj"
+          "name": "Biłgoraj",
+          "teryt": "0602011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -16143,8 +17097,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Biłgoraj"
+          "name": "Biłgoraj",
+          "teryt": "0602011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -16209,8 +17167,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -16276,8 +17238,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Cieszyn"
+          "name": "Cieszyn",
+          "teryt": "2403011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -16341,8 +17307,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Cieszyn"
+          "name": "Cieszyn",
+          "teryt": "2403011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -16408,8 +17378,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Cieszyn"
+          "name": "Cieszyn",
+          "teryt": "2403011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -16474,8 +17448,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -16540,8 +17518,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -16607,8 +17589,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -16674,8 +17660,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kamień Pomorski"
+          "name": "Kamień Pomorski",
+          "teryt": "3207033"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -16737,8 +17727,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -16805,8 +17799,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kobyłka"
+          "name": "Kobyłka",
+          "teryt": "1434011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -16872,8 +17870,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kobyłka"
+          "name": "Kobyłka",
+          "teryt": "1434011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -16937,8 +17939,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -17003,8 +18009,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -17073,8 +18083,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kraków"
+          "name": "Kraków",
+          "teryt": "1261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -17136,8 +18150,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sosnowiec"
+          "name": "Sosnowiec",
+          "teryt": "2475011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -17202,8 +18220,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -17270,8 +18292,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Międzyrzec Podlaski"
+          "name": "Międzyrzec Podlaski",
+          "teryt": "0601011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -17337,8 +18363,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Międzyrzec Podlaski"
+          "name": "Międzyrzec Podlaski",
+          "teryt": "0601011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -17404,8 +18434,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Międzyrzec Podlaski"
+          "name": "Międzyrzec Podlaski",
+          "teryt": "0601011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -17471,8 +18505,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Międzyrzec Podlaski"
+          "name": "Międzyrzec Podlaski",
+          "teryt": "0601011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -17538,8 +18576,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Międzyzdroje"
+          "name": "Międzyzdroje",
+          "teryt": "3207043"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -17596,8 +18638,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "poznański"
+          "name": "poznański",
+          "teryt": "3021"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -17659,8 +18705,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sosnowiec"
+          "name": "Sosnowiec",
+          "teryt": "2475011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -17722,8 +18772,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "poznański"
+          "name": "poznański",
+          "teryt": "3021"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -17783,8 +18837,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "ostrowski"
+          "name": "ostrowski",
+          "teryt": "3017"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -17848,8 +18906,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oświęcim"
+          "name": "Oświęcim",
+          "teryt": "1213011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -17913,8 +18975,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oświęcim"
+          "name": "Oświęcim",
+          "teryt": "1213011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -17980,8 +19046,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -18046,8 +19116,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -18115,8 +19189,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -18181,8 +19259,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -18248,8 +19330,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "raciborski"
+          "name": "raciborski",
+          "teryt": "2411"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -18313,8 +19399,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -18380,8 +19470,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -18445,8 +19539,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -18506,8 +19604,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gdynia"
+          "name": "Gdynia",
+          "teryt": "2262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -18569,8 +19671,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Jastrzębie-Zdrój"
+          "name": "Jastrzębie-Zdrój",
+          "teryt": "2467011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -18632,8 +19738,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -18694,8 +19804,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sosnowiec"
+          "name": "Sosnowiec",
+          "teryt": "2475011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -18761,8 +19875,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -18829,8 +19947,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sopot"
+          "name": "Sopot",
+          "teryt": "2264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -18891,8 +20013,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -18955,8 +20081,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -19022,8 +20152,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zagórz"
+          "name": "Zagórz",
+          "teryt": "1817073"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -19089,8 +20223,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -19156,8 +20294,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zebrzydowice"
+          "name": "Zebrzydowice",
+          "teryt": "2403122"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -19218,8 +20360,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sosnowiec"
+          "name": "Sosnowiec",
+          "teryt": "2475011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -19278,7 +20424,10 @@
       ],
       "amount": "do 1 500 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "32"
+      ]
     },
     {
       "id": "g_7714034477aab177",
@@ -19334,7 +20483,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "08"
+      ]
     },
     {
       "id": "g_08e44987741eb79d",
@@ -19401,8 +20553,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -19467,8 +20623,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bełchatów"
+          "name": "Bełchatów",
+          "teryt": "1001011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -19533,8 +20693,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bełchatów"
+          "name": "Bełchatów",
+          "teryt": "1001011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -19595,8 +20759,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Biłgoraj"
+          "name": "Biłgoraj",
+          "teryt": "0602011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -19659,8 +20827,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Biłgoraj"
+          "name": "Biłgoraj",
+          "teryt": "0602011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -19722,8 +20894,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brodnica"
+          "name": "Brodnica",
+          "teryt": "0402011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -19787,8 +20963,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bytów"
+          "name": "Bytów",
+          "teryt": "2201023"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -19851,8 +21031,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bytów"
+          "name": "Bytów",
+          "teryt": "2201023"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -19919,8 +21103,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Płock"
+          "name": "Płock",
+          "teryt": "1462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -19986,8 +21174,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "koszaliński"
+          "name": "koszaliński",
+          "teryt": "3209"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -20051,8 +21243,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -20115,8 +21311,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20182,8 +21382,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -20247,8 +21451,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -20313,8 +21521,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Augustów"
+          "name": "Augustów",
+          "teryt": "2001022"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20381,8 +21593,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnowiec"
+          "name": "Tarnowiec",
+          "teryt": "1805112"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -20447,8 +21663,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20512,8 +21732,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20579,8 +21803,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20646,8 +21874,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20712,8 +21944,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20778,8 +22014,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20843,8 +22083,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20909,8 +22153,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -20975,8 +22223,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Hajnówka"
+          "name": "Hajnówka",
+          "teryt": "2005011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -21042,8 +22294,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bełchatów"
+          "name": "Bełchatów",
+          "teryt": "1001011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -21109,8 +22365,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Komańcza"
+          "name": "Komańcza",
+          "teryt": "1817042"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -21174,8 +22434,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -21238,8 +22502,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kościerzyna"
+          "name": "Kościerzyna",
+          "teryt": "2206011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -21302,8 +22570,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kościerzyna"
+          "name": "Kościerzyna",
+          "teryt": "2206011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -21365,8 +22637,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -21433,8 +22709,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kłodzko"
+          "name": "Kłodzko",
+          "teryt": "0208021"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -21501,8 +22781,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Leśna"
+          "name": "Leśna",
+          "teryt": "0210033"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -21567,8 +22851,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Leśna"
+          "name": "Leśna",
+          "teryt": "0210033"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -21632,8 +22920,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -21696,8 +22988,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -21760,8 +23056,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "dąbrowski"
+          "name": "dąbrowski",
+          "teryt": "1204"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -21824,8 +23124,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "prudnicki"
+          "name": "prudnicki",
+          "teryt": "1610"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -21888,8 +23192,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "prudnicki"
+          "name": "prudnicki",
+          "teryt": "1610"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -21953,8 +23261,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22018,8 +23330,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22083,8 +23399,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22148,8 +23468,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22214,8 +23538,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22279,8 +23607,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22345,8 +23677,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22411,8 +23747,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22476,8 +23816,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22541,8 +23885,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22606,8 +23954,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22671,8 +24023,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22736,8 +24092,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22801,8 +24161,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22867,8 +24231,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22932,8 +24300,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -22997,8 +24369,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -23062,8 +24438,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "wągrowiecki"
+          "name": "wągrowiecki",
+          "teryt": "3028"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -23126,8 +24506,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -23187,8 +24571,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Starogard Gdański"
+          "name": "Starogard Gdański",
+          "teryt": "2213031"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -23248,7 +24636,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "08"
+      ]
     },
     {
       "id": "g_29ed79998577797b",
@@ -23302,8 +24693,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gdańsk"
+          "name": "Gdańsk",
+          "teryt": "2261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -23365,8 +24760,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -23429,8 +24828,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -23491,8 +24894,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bielsko-Biała"
+          "name": "Bielsko-Biała",
+          "teryt": "2461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -23555,8 +24962,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -23618,8 +25029,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -23682,8 +25097,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -23746,8 +25165,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -23809,8 +25232,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -23873,8 +25300,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -23937,8 +25368,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -24002,8 +25437,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -24066,8 +25505,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Krotoszyn"
+          "name": "Krotoszyn",
+          "teryt": "3012043"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -24132,8 +25575,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -24202,8 +25649,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kielce"
+          "name": "Kielce",
+          "teryt": "2661011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -24269,7 +25720,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_0fc1a3d97e35ba3d",
@@ -24333,8 +25787,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -24402,8 +25860,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -24467,8 +25929,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24533,8 +25999,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24597,8 +26067,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24662,8 +26136,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24727,8 +26205,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24790,8 +26272,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24855,8 +26341,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24920,8 +26410,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -24985,8 +26479,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bydgoszcz"
+          "name": "Bydgoszcz",
+          "teryt": "0461011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -25052,8 +26550,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kraków"
+          "name": "Kraków",
+          "teryt": "1261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -25117,8 +26619,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -25180,8 +26686,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -25248,8 +26758,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -25313,8 +26827,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gorzów Wielkopolski"
+          "name": "Gorzów Wielkopolski",
+          "teryt": "0861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -25378,8 +26896,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gorzów Wielkopolski"
+          "name": "Gorzów Wielkopolski",
+          "teryt": "0861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -25442,8 +26964,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -25506,8 +27032,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -25571,8 +27101,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -25636,8 +27170,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -25701,8 +27239,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -25768,8 +27310,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kraków"
+          "name": "Kraków",
+          "teryt": "1261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -25833,8 +27379,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kluczbork"
+          "name": "Kluczbork",
+          "teryt": "1604023"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -25901,8 +27451,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Knurów"
+          "name": "Knurów",
+          "teryt": "2405011"
         }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -25966,8 +27520,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26031,8 +27589,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26097,8 +27659,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26164,8 +27730,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26231,8 +27801,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26296,8 +27870,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26361,8 +27939,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26427,8 +28009,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26492,8 +28078,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kórnik"
+          "name": "Kórnik",
+          "teryt": "3021093"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -26555,8 +28145,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lewin Brzeski"
+          "name": "Lewin Brzeski",
+          "teryt": "1601043"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -26618,8 +28212,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lewin Brzeski"
+          "name": "Lewin Brzeski",
+          "teryt": "1601043"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -26681,8 +28279,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lewin Brzeski"
+          "name": "Lewin Brzeski",
+          "teryt": "1601043"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -26747,8 +28349,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Liniewo"
+          "name": "Liniewo",
+          "teryt": "2206052"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -26813,8 +28419,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804052"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -26879,8 +28489,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -26945,8 +28559,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804052"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -27011,8 +28629,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804052"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -27074,8 +28696,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27138,8 +28764,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27200,8 +28830,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27264,8 +28898,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27328,8 +28966,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27390,8 +29032,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27454,8 +29100,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27521,8 +29171,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Olsztyn"
+          "name": "Olsztyn",
+          "teryt": "2862011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -27586,8 +29240,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Olsztyn"
+          "name": "Olsztyn",
+          "teryt": "2862011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -27651,8 +29309,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kraków"
+          "name": "Kraków",
+          "teryt": "1261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -27717,8 +29379,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27782,8 +29448,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -27847,8 +29517,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -27914,8 +29588,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wrocław"
+          "name": "Wrocław",
+          "teryt": "0264011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -27979,8 +29657,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Oleśnica"
+          "name": "Oleśnica",
+          "teryt": "0214011"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -28046,8 +29728,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Puławy"
+          "name": "Puławy",
+          "teryt": "0614011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28109,8 +29795,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Puławy"
+          "name": "Puławy",
+          "teryt": "0614011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28176,8 +29866,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28243,8 +29937,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Strzegom"
+          "name": "Strzegom",
+          "teryt": "0219063"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -28308,8 +30006,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28375,8 +30077,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28442,8 +30148,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28507,8 +30217,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -28567,7 +30281,10 @@
       ],
       "amount": "do 15 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "14"
+      ]
     },
     {
       "id": "g_4611478f8bb9ad0f",
@@ -28631,8 +30348,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wolsztyn"
+          "name": "Wolsztyn",
+          "teryt": "3029033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -28698,8 +30419,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wolsztyn"
+          "name": "Wolsztyn",
+          "teryt": "3029033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -28764,8 +30489,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wolsztyn"
+          "name": "Wolsztyn",
+          "teryt": "3029033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -28830,8 +30559,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wolsztyn"
+          "name": "Wolsztyn",
+          "teryt": "3029033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -28897,8 +30630,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wolsztyn"
+          "name": "Wolsztyn",
+          "teryt": "3029033"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -28962,8 +30699,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kraków"
+          "name": "Kraków",
+          "teryt": "1261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -29022,8 +30763,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Szczecin"
+          "name": "Szczecin",
+          "teryt": "3262011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -29090,8 +30835,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Łódź"
+          "name": "Łódź",
+          "teryt": "1061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -29159,8 +30908,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Łódź"
+          "name": "Łódź",
+          "teryt": "1061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -29223,8 +30976,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -29291,8 +31048,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -29356,8 +31117,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -29421,8 +31186,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -29483,8 +31252,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Bochnia"
+          "name": "Bochnia",
+          "teryt": "1201011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -29548,8 +31321,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29614,8 +31391,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29682,8 +31463,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29749,8 +31534,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29815,8 +31604,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29882,8 +31675,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -29949,8 +31746,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -30012,8 +31813,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kościerzyna"
+          "name": "Kościerzyna",
+          "teryt": "2206011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -30078,8 +31883,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Mielec"
+          "name": "Mielec",
+          "teryt": "1811011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -30142,8 +31951,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Mielec"
+          "name": "Mielec",
+          "teryt": "1811011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -30208,8 +32021,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Mielec"
+          "name": "Mielec",
+          "teryt": "1811011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -30276,8 +32093,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Mielec"
+          "name": "Mielec",
+          "teryt": "1811011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -30341,8 +32162,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Mielec"
+          "name": "Mielec",
+          "teryt": "1811011"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -30409,8 +32234,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sieradz"
+          "name": "Sieradz",
+          "teryt": "1014011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -30474,8 +32303,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Sieradz"
+          "name": "Sieradz",
+          "teryt": "1014011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -30541,8 +32374,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Strzegom"
+          "name": "Strzegom",
+          "teryt": "0219063"
         }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -30604,8 +32441,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Zielona Góra"
+          "name": "Zielona Góra",
+          "teryt": "0862011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -30670,8 +32511,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Żagań"
+          "name": "Żagań",
+          "teryt": "0810021"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -30737,8 +32582,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Żagań"
+          "name": "Żagań",
+          "teryt": "0810021"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -30805,8 +32654,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Żagań"
+          "name": "Żagań",
+          "teryt": "0810021"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -30869,8 +32722,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gorzów Wielkopolski"
+          "name": "Gorzów Wielkopolski",
+          "teryt": "0861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -30938,8 +32795,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kluczbork"
+          "name": "Kluczbork",
+          "teryt": "1604023"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -31006,8 +32867,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kluczbork"
+          "name": "Kluczbork",
+          "teryt": "1604023"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -31079,7 +32944,8 @@
       ],
       "amount": "od 100 000 do 300 000 zł na cały projekt (rocznie 50–150 tys. zł)",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_60e48d0294584b5a",
@@ -31142,8 +33008,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Ostrowiec Świętokrzyski"
+          "name": "Ostrowiec Świętokrzyski",
+          "teryt": "2607011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -31205,8 +33075,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Ostrowiec Świętokrzyski"
+          "name": "Ostrowiec Świętokrzyski",
+          "teryt": "2607011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -31269,8 +33143,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gorzów Wielkopolski"
+          "name": "Gorzów Wielkopolski",
+          "teryt": "0861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -31333,7 +33211,8 @@
       ],
       "amount": "od 30 000 zł do 500 000 zł",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_1bc55699a549edc2",
@@ -31399,8 +33278,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Toruń"
+          "name": "Toruń",
+          "teryt": "0463011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -31475,8 +33358,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Ustrzyki Dolne"
+          "name": "Ustrzyki Dolne",
+          "teryt": "1801083"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -31543,8 +33430,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Łódź"
+          "name": "Łódź",
+          "teryt": "1061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -31607,8 +33498,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -31672,8 +33567,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -31734,8 +33633,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -31796,8 +33699,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -31858,8 +33765,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -31925,8 +33836,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brzostek"
+          "name": "Brzostek",
+          "teryt": "1803023"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -31991,8 +33906,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Chojnice"
+          "name": "Chojnice",
+          "teryt": "2202011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -32059,8 +33978,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Elbląg"
+          "name": "Elbląg",
+          "teryt": "2861011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -32126,8 +34049,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -32191,32 +34118,42 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Czarna"
+          "name": "Czarna",
+          "teryt": "1801032"
         },
         {
           "type": "gmina",
-          "name": "Lutowiska"
+          "name": "Lutowiska",
+          "teryt": "1801052"
         },
         {
           "type": "gmina",
-          "name": "Olszanica"
+          "name": "Olszanica",
+          "teryt": "1821042"
         },
         {
           "type": "gmina",
-          "name": "Sanok"
+          "name": "Sanok",
+          "teryt": "1817052"
         },
         {
           "type": "gmina",
-          "name": "Solina"
+          "name": "Solina",
+          "teryt": "1821052"
         },
         {
           "type": "gmina",
-          "name": "Tyrawa Wołoska"
+          "name": "Tyrawa Wołoska",
+          "teryt": "1817062"
         },
         {
           "type": "gmina",
-          "name": "Ustrzyki Dolne"
+          "name": "Ustrzyki Dolne",
+          "teryt": "1801083"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -32279,8 +34216,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Ostrowiec Świętokrzyski"
+          "name": "Ostrowiec Świętokrzyski",
+          "teryt": "2607011"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -32342,8 +34283,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -32409,8 +34354,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -32476,8 +34425,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -32540,7 +34493,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "08"
+      ]
     },
     {
       "id": "g_32d1f051f87df8df",
@@ -32598,7 +34554,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "20"
+      ]
     },
     {
       "id": "g_e67efa60a4ef1a30",
@@ -32660,7 +34619,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "08"
+      ]
     },
     {
       "id": "g_fb8f1908ba170363",
@@ -32722,7 +34684,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "04"
+      ]
     },
     {
       "id": "g_d2e564464808678e",
@@ -32787,8 +34752,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Busko-Zdrój"
+          "name": "Busko-Zdrój",
+          "teryt": "2601013"
         }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -32850,8 +34819,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -32908,7 +34881,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "04"
+      ]
     },
     {
       "id": "g_b6c66f691157cae9",
@@ -32973,8 +34949,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kluczbork"
+          "name": "Kluczbork",
+          "teryt": "1604023"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -33040,7 +35020,8 @@
       ],
       "amount": "do 10 000 zł",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_7d3f4560952e41da",
@@ -33105,8 +35086,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Pabianice"
+          "name": "Pabianice",
+          "teryt": "1008021"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -33167,8 +35152,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -33235,8 +35224,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Radom"
+          "name": "Radom",
+          "teryt": "1463011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -33299,8 +35292,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -33364,7 +35361,10 @@
       ],
       "amount": "zad. 1.1: 320 000 zł; 1.3: 540 000 zł; 2.1: 900 000 zł; 2.2: 500 000 zł; 3.3: 500 000 zł (pula całego konkursu 4 530 000 zł)",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_62c4ad63df562c15",
@@ -33426,8 +35426,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -33494,8 +35498,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wasilków"
+          "name": "Wasilków",
+          "teryt": "2002133"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -33561,8 +35569,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wasilków"
+          "name": "Wasilków",
+          "teryt": "2002133"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -33627,8 +35639,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -33692,8 +35708,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -33758,8 +35778,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -33825,8 +35849,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -33890,8 +35918,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -33957,8 +35989,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Wieliczka"
+          "name": "Wieliczka",
+          "teryt": "1219053"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -34020,8 +36056,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -34087,8 +36127,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Brody"
+          "name": "Brody",
+          "teryt": "0811033"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -34151,8 +36195,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Dukla"
+          "name": "Dukla",
+          "teryt": "1807023"
         }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -34214,8 +36262,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kcynia"
+          "name": "Kcynia",
+          "teryt": "0410013"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -34278,8 +36330,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kcynia"
+          "name": "Kcynia",
+          "teryt": "0410013"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -34344,8 +36400,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -34406,8 +36466,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lębork"
+          "name": "Lębork",
+          "teryt": "2208011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -34473,8 +36537,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lębork"
+          "name": "Lębork",
+          "teryt": "2208011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -34536,8 +36604,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -34600,8 +36672,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Nowa Sól"
+          "name": "Nowa Sól",
+          "teryt": "0804011"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -34665,8 +36741,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Pabianice"
+          "name": "Pabianice",
+          "teryt": "1008021"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -34727,8 +36807,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnów"
+          "name": "Tarnów",
+          "teryt": "1263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -34792,8 +36876,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnów"
+          "name": "Tarnów",
+          "teryt": "1263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -34859,8 +36947,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnów"
+          "name": "Tarnów",
+          "teryt": "1263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -34923,8 +37015,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnów"
+          "name": "Tarnów",
+          "teryt": "1263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -34985,8 +37081,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Tarnów"
+          "name": "Tarnów",
+          "teryt": "1263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "12"
       ]
     },
     {
@@ -35050,8 +37150,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kętrzyn"
+          "name": "Kętrzyn",
+          "teryt": "2808011"
         }
+      ],
+      "voivodeship_teryt": [
+        "28"
       ]
     },
     {
@@ -35117,8 +37221,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -35180,8 +37288,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Michałowo"
+          "name": "Michałowo",
+          "teryt": "2002073"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -35244,8 +37356,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Rzeczyca"
+          "name": "Rzeczyca",
+          "teryt": "1016082"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -35307,7 +37423,10 @@
       ],
       "amount": "do 10 000 / 30 000 / 50 000 zł wg zasięgu zawodów; pula 400 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "10"
+      ]
     },
     {
       "id": "g_54598ae34de54744",
@@ -35371,8 +37490,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Łódź"
+          "name": "Łódź",
+          "teryt": "1061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -35437,8 +37560,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Białystok"
+          "name": "Białystok",
+          "teryt": "2061011"
         }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -35502,8 +37629,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Świnoujście"
+          "name": "Świnoujście",
+          "teryt": "3263011"
         }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -35570,8 +37701,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drzewica"
+          "name": "Drzewica",
+          "teryt": "1007023"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -35638,8 +37773,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Drzewica"
+          "name": "Drzewica",
+          "teryt": "1007023"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -35701,8 +37840,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -35768,8 +37911,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -35832,8 +37979,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Grudziądz"
+          "name": "Grudziądz",
+          "teryt": "0462011"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -35894,8 +38045,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -35963,8 +38118,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -36030,8 +38189,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -36095,7 +38258,8 @@
       ],
       "amount": "od 30 000 zł do 1 000 000 zł",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_7294bd3c9d2e72cf",
@@ -36160,8 +38324,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "tczewski"
+          "name": "tczewski",
+          "teryt": "2214"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -36227,8 +38395,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "tczewski"
+          "name": "tczewski",
+          "teryt": "2214"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -36294,8 +38466,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -36359,8 +38535,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -36424,8 +38604,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -36487,8 +38671,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lubsko"
+          "name": "Lubsko",
+          "teryt": "0811063"
         }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
@@ -36554,8 +38742,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lębork"
+          "name": "Lębork",
+          "teryt": "2208011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -36621,8 +38813,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "tczewski"
+          "name": "tczewski",
+          "teryt": "2214"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -36688,8 +38884,12 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "tczewski"
+          "name": "tczewski",
+          "teryt": "2214"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -36750,8 +38950,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -36813,8 +39017,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -36876,8 +39084,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -36941,8 +39153,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Turawa"
+          "name": "Turawa",
+          "teryt": "1609132"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -37006,8 +39222,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Turawa"
+          "name": "Turawa",
+          "teryt": "1609132"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -37069,8 +39289,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37132,8 +39356,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37195,8 +39423,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37261,8 +39493,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Barcin"
+          "name": "Barcin",
+          "teryt": "0419013"
         }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -37322,7 +39558,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "06"
+      ]
     },
     {
       "id": "g_cf586cf357680f78",
@@ -37383,8 +39622,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37448,8 +39691,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37515,8 +39762,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Izbicko"
+          "name": "Izbicko",
+          "teryt": "1611012"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -37580,8 +39831,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -37645,8 +39900,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -37711,8 +39970,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Kościan"
+          "name": "Kościan",
+          "teryt": "3011011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -37774,8 +40037,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37832,8 +40099,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37896,8 +40167,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -37957,8 +40232,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38020,8 +40299,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38084,8 +40367,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38146,8 +40433,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38210,8 +40501,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38279,7 +40574,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_2d7ff001f764fce5",
@@ -38339,7 +40635,10 @@
       ],
       "amount": "do 100 000 zł na organizację; pula blisko 2 mln zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "20"
+      ]
     },
     {
       "id": "g_82341da5c0060d8b",
@@ -38400,7 +40699,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_3ad8a3f78389e2f6",
@@ -38461,8 +40761,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38526,8 +40830,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38589,8 +40897,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38650,7 +40962,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_8799ea02b7d2e3a0",
@@ -38715,8 +41028,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Konin"
+          "name": "Konin",
+          "teryt": "3062011"
         }
+      ],
+      "voivodeship_teryt": [
+        "30"
       ]
     },
     {
@@ -38780,8 +41097,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38844,8 +41165,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38906,8 +41231,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -38969,8 +41298,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39032,8 +41365,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39095,8 +41432,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39159,8 +41500,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39222,8 +41567,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39284,8 +41633,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39353,7 +41706,12 @@
       ],
       "amount": "do 200 tys. zł (działania adaptacyjne), do 100 tys. zł (pozostałe), łącznie maks. 300 tys. zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "22",
+        "32",
+        "28"
+      ]
     },
     {
       "id": "g_cae53fde07dfd831",
@@ -39409,7 +41767,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_78824f25d6a647db",
@@ -39481,8 +41842,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Głowno"
+          "name": "Głowno",
+          "teryt": "1020011"
         }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -39543,8 +41908,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39606,8 +41975,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Warszawa"
+          "name": "Warszawa",
+          "teryt": "1465011"
         }
+      ],
+      "voivodeship_teryt": [
+        "14"
       ]
     },
     {
@@ -39672,16 +42045,24 @@
       "locality": [
         {
           "type": "powiat",
-          "name": "biłgorajski"
+          "name": "biłgorajski",
+          "teryt": "0602"
         },
         {
           "type": "powiat",
-          "name": "nowodworski"
+          "name": "nowodworski",
+          "teryt": "1414"
         },
         {
           "type": "powiat",
-          "name": "nowosolski"
+          "name": "nowosolski",
+          "teryt": "0804"
         }
+      ],
+      "voivodeship_teryt": [
+        "06",
+        "14",
+        "08"
       ]
     },
     {
@@ -39737,7 +42118,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_5b877da729b4af00",
@@ -39799,7 +42183,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_a31d746dc4e15309",
@@ -39862,8 +42249,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -39927,8 +42318,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Lublin"
+          "name": "Lublin",
+          "teryt": "0663011"
         }
+      ],
+      "voivodeship_teryt": [
+        "06"
       ]
     },
     {
@@ -39993,7 +42388,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "12"
+      ]
     },
     {
       "id": "g_bfd337f1a9b6250c",
@@ -40057,7 +42455,10 @@
       ],
       "amount": "zad. 1.2: 60 000 zł; 1.4: 215 000 zł; 1.5: 100 000 zł; 2.3: 470 000 zł; 2.4: 150 000 zł; 2.5: 25 000 zł; 3.1: 45 000 zł; 3.4: 250 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_41f77a826c79c2fd",
@@ -40116,7 +42517,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_31ef57112041b660",
@@ -40175,7 +42577,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "26"
+      ]
     },
     {
       "id": "g_df99e9dac2d40044",
@@ -40236,7 +42641,10 @@
       ],
       "amount": "pula 100 000 zł; do 15 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_159c8b2b0e3a024c",
@@ -40296,7 +42704,10 @@
       ],
       "amount": "pula 280 000 zł; do 25 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_8a63ecfd0ea97f96",
@@ -40356,7 +42767,10 @@
       ],
       "amount": "pula 300 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_fa9187aed91795dc",
@@ -40416,7 +42830,10 @@
       ],
       "amount": "pula 130 000 zł; do 15 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_b9d0ed983afe37f0",
@@ -40477,7 +42894,10 @@
       ],
       "amount": "I termin: 520 000 zł; II termin (do 17.05.2027): 220 000 zł; do 25 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_52fbb3fc74c3734c",
@@ -40541,7 +42961,10 @@
       ],
       "amount": "seniorzy: 140 000 zł; szanse edukacyjne dzieci: 80 000 zł; bezdomność: 60 000 zł; do 30 000 / 20 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_6d869813a6af35da",
@@ -40604,7 +43027,10 @@
       ],
       "amount": "pula 50 000 zł; do 25 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_0765daca2ec92d19",
@@ -40666,7 +43092,10 @@
       ],
       "amount": "pula 245 000 zł; do 30 000 zł na ofertę dla zadań 1–2",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_3f072c85b0133177",
@@ -40728,7 +43157,10 @@
       ],
       "amount": "pula 195 000 zł; do 65 000 zł na ofertę (jeden subregion)",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_e37e9a9a4340dd6a",
@@ -40791,7 +43223,10 @@
       ],
       "amount": "pula 100 000 zł; do 9 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_962fc10ac420d99b",
@@ -40851,7 +43286,10 @@
       ],
       "amount": "pula 20 000 zł; do 10 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_a686514dfe669450",
@@ -40913,7 +43351,10 @@
       ],
       "amount": "pula 100 000 zł; do 10 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_064c3783a39f8652",
@@ -40973,7 +43414,8 @@
       ],
       "amount": "od 30 000 zł do 600 000 zł",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_f59133de6b330aef",
@@ -41034,7 +43476,10 @@
       ],
       "amount": "zad. 3.2: 435 000 zł; zad. 3.5: 20 000 zł",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_2d542eb3ed803774",
@@ -41095,7 +43540,10 @@
       ],
       "amount": "pula 250 000 zł; do 25 000 zł na ofertę",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_f7800e22d3f5a25b",
@@ -41156,7 +43604,10 @@
       ],
       "amount": "pula 270 000 zł; do 20 000 zł na ofertę (do 40 000 zł dla wydarzenia wojewódzkiego)",
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "28"
+      ]
     },
     {
       "id": "g_a6a2f494ea2478b9",
@@ -41211,7 +43662,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_e8b2eabb96a70b92",
@@ -41272,7 +43724,8 @@
       ],
       "amount": "ryczałty wg Przewodnika Erasmus+ 2027 (EUR)",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_9616a53cafaf36fa",
@@ -41327,7 +43780,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_0fd3df978e0b233c",
@@ -41385,7 +43839,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "04"
+      ]
     },
     {
       "id": "g_e4d9e1b6f9b8ebd8",
@@ -41449,7 +43906,8 @@
       ],
       "amount": "kwoty ryczałtowe w EUR wg Przewodnika Erasmus+ 2027",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_b7761ffa6b51f61f",
@@ -41504,7 +43962,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_5cd06ad3ff89041d",
@@ -41566,7 +44025,8 @@
       ],
       "amount": "od 10 000 zł do 300 000 zł",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_cd874de48895231b",
@@ -41626,7 +44086,8 @@
       ],
       "amount": "do 20 000 zł (Pomoc doraźna, Członkostwo); do 10 000 zł (Życie publiczne)",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_0c008cc4c9219392",
@@ -41684,7 +44145,10 @@
       ],
       "amount": null,
       "scope": "wojewodzki",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": [
+        "18"
+      ]
     },
     {
       "id": "g_fdefa07b525fd937",
@@ -41744,7 +44208,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_6ea057934cf1a767",
@@ -41807,7 +44272,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_614998108d5ffda7",
@@ -41878,7 +44344,8 @@
       ],
       "amount": "powyżej 20 000 zł wymagana opinia Rady Fundacji i umowa darowizny",
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_cc758c086e628fbc",
@@ -41936,7 +44403,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_5d7be2db313f862a",
@@ -42002,8 +44470,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Opole"
+          "name": "Opole",
+          "teryt": "1661011"
         }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -42072,8 +44544,12 @@
       "locality": [
         {
           "type": "gmina",
-          "name": "Gdańsk"
+          "name": "Gdańsk",
+          "teryt": "2261011"
         }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -42135,7 +44611,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     },
     {
       "id": "g_ef18da87d6bd43dd",
@@ -42188,7 +44665,8 @@
       ],
       "amount": null,
       "scope": "ogolnopolski",
-      "locality": []
+      "locality": [],
+      "voivodeship_teryt": []
     }
   ]
 }
