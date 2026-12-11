@@ -1,8 +1,8 @@
 {
   "schema_version": "2.3.0",
-  "last_updated": "2026-12-10T06:02:40+01:00",
-  "generated_at": "2026-12-10T06:02:40+01:00",
-  "count": 468,
+  "last_updated": "2026-12-11T05:56:39+01:00",
+  "generated_at": "2026-12-11T05:56:39+01:00",
+  "count": 423,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,3673 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_d9c46085b557c20c",
-      "title": "8.5 Usługi społeczne, Fundusze Europejskie dla Lubelskiego",
-      "funder": "Województwo Lubelskie",
-      "source": "Zarząd Województwa Lubelskiego",
-      "source_name": "Zarząd Województwa Lubelskiego",
-      "description": "Rozwój usług opiekuńczych świadczonych w społeczności lokalnej w formach dziennych i całodobowych. Uprawnione m.in. organizacje z art. 3 ust. 2 i 3 UoDPPiW statutowo działające w obszarze pomocy i integracji społecznej.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "JST i instytucje publiczne"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "10 556 000 EUR (ok. 46,08 mln zł)",
-      "total_budget": 46080106,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 85%",
-      "deadline": "2026-12-10",
-      "start_date": "2026-11-05",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/85-uslugi-spoleczne-13/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "społeczności lokalne"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Termin i pula potwierdzone na funduszeunijne.gov.pl; termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "10 556 000 EUR (ok. 46,08 mln zł)",
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_14c3eb8b0e5ff0e0",
-      "title": "BWOP/WEA/2027/002 Prowadzenie punktów konsultacyjnych (sąsiedzkich) na podobszarach rewitalizacji w 2027 roku wskazanych Uchwałą nr XLIV/1227/22 Rady Miasta Szczecin z dnia 22 listopada 2022 r. w s…",
-      "funder": "Miasto Szczecin",
-      "source": "Gmina Miasta Szczecin",
-      "source_name": "Gmina Miasta Szczecin",
-      "description": "Gmina Miasta Szczecin ogłasza otwarty konkurs ofert: BWOP/WEA/2027/002 Prowadzenie punktów konsultacyjnych (sąsiedzkich) na podobszarach rewitalizacji w 2027 roku wskazanych Uchwałą nr XLIV/1227/22 Rady Miasta Szczecin z dnia 22 listopada 2022 r. w s…. Wnioski/oferty można składać do 10.12.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": "2026-11-18",
-      "status": "aktywny",
-      "category": [
-        "inne"
-      ],
-      "source_url": "http://bip.um.szczecin.pl/chapter_11257.asp?soid=DE94744EE3E54D7A93A28A18609ADE3D",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "rozwój wspólnot i społeczności lokalnych",
-        "rewitalizacja"
-      ],
-      "target_groups": [
-        "społeczności lokalne"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "weryfikacja ręczna 2026-11-21: termin 10.12.2026 potwierdzony w BIP UM Szczecin",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Szczecin",
-          "teryt": "3262011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "32"
-      ]
-    },
-    {
-      "id": "g_97794ff30eba9287",
-      "title": "Białostocki piknik strzelecki dla mieszkańców – 2027",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Powierzenie organizacji pikniku strzeleckiego dla mieszkańców Białegostoku w 2027 r. Jeden wykonawca, 88 000 zł. Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 88000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-organizacje-bialostockiego-pikniku-strzeleckiego-dla-mieszkancow-bialegostoku-w-2027-roku.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "obronność państwa"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 862/26 (DOC) 2026-11-22",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_2f6f2eb1b332c8f6",
-      "title": "Biłgoraj: placówka wsparcia dziennego i asystent rodziny 2027",
-      "funder": "Burmistrz Miasta Biłgoraja",
-      "source": "Urząd Miasta Biłgoraj",
-      "source_name": "Urząd Miasta Biłgoraj",
-      "description": "Dwa zadania wspierania rodziny w 2027 r.: prowadzenie placówki wsparcia dziennego (105 tys. zł) oraz usługa asystenta rodziny (170 tys. zł). Wymagany wkład rzeczowy lub osobowy min. 10% kosztów. Oferty do 10.12.2026 r.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 275000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bilgoraj.pl/news/5264/konkurs-ofert-na-realizacje-w-2027-r-zadan-publicznych.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "rodziny",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "ogłoszenie PS.2301.4.1.2026.WM z 19.11.2026 na stronie miasta 2026-11-22; oferty do 10.12.2026; wkład min. 10% dla zadań 2 i 3",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Biłgoraj",
-          "teryt": "0602011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_bc6a52e515f5c1b3",
-      "title": "Biłgoraj: usługi opiekuńcze i specjalistyczne usługi opiekuńcze 2027",
-      "funder": "Burmistrz Miasta Biłgoraja",
-      "source": "Urząd Miasta Biłgoraj",
-      "source_name": "Urząd Miasta Biłgoraj",
-      "description": "Powierzenie świadczenia w 2027 r. usług opiekuńczych (ok. 16,9 tys. godzin, 759 960 zł) i specjalistycznych usług opiekuńczych (504 godziny, 23 184 zł) mieszkańcom Biłgoraja. Kwota szacunkowa. Oferty do 10.12.2026 r.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 783144,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bilgoraj.pl/news/5264/konkurs-ofert-na-realizacje-w-2027-r-zadan-publicznych.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "ogłoszenie PS.2301.4.1.2026.WM z 19.11.2026 na stronie miasta 2026-11-22; oferty do 10.12.2026",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Biłgoraj",
-          "teryt": "0602011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_f5df95ee3f1ab45a",
-      "title": "Ciepły posiłek dla osób w trudnej sytuacji, także z dowozem – Sopot 2027",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Powierzenie zapewnienia jednego gorącego posiłku dziennie (w jadłodajni dla ŚDS i z dowozem do domu) osobom w trudnej sytuacji życiowej przez cały 2027 rok. Planowana dotacja 558 754 zł; wkład własny nie jest wymagany. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 558754,
-      "amount_text": null,
-      "total_budget": 558754,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby zagrożone wykluczeniem społecznym",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie nr 1A (DOCX) z BIP MOPS Sopot 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 558 754 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_f2f57295c5b7c77b",
-      "title": "Cieszyn: kultura i sztuka 2027",
-      "funder": "Burmistrz Miasta Cieszyna",
-      "source": "Urząd Miejski w Cieszynie",
-      "source_name": "Urząd Miejski w Cieszynie",
-      "description": "Projekty kulturalne w Cieszynie: tradycja i dziedzictwo Śląska Cieszyńskiego, edukacja kulturalna, wydarzenia i warsztaty artystyczne, prezentacja lokalnych twórców, dialog międzykulturowy i tożsamości narodowe. Pula 80 tys. zł. Wsparcie: dotacja do 90% kosztów, wkład własny niefinansowy min. 10%. Oferty wyłącznie elektronicznie do 10.12.2026 r., 15:30, plus podpisane potwierdzenie.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 80000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://bip.um.cieszyn.pl/zarzadzenie/42895/zarzadzenie-nr-0050-580-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "tradycja narodowa i świadomość obywatelska"
-      ],
-      "target_groups": [
-        "twórcy i artyści",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "zarz. 0050.580.2026 w BIP Cieszyna 2026-11-22; oferty do 10.12.2026 15:30; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Cieszyn",
-          "teryt": "2403011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_83b6ff8b2c9fb971",
-      "title": "Cieszyn: nauka, edukacja i wychowanie 2027",
-      "funder": "Burmistrz Miasta Cieszyna",
-      "source": "Urząd Miejski w Cieszynie",
-      "source_name": "Urząd Miejski w Cieszynie",
-      "description": "Projekty edukacyjne i wychowawcze realizowane w Cieszynie w 2027 r. Pula 10 tys. zł. Wsparcie: dotacja do 90% kosztów, wkład własny niefinansowy min. 10%. Oferty wyłącznie elektronicznie do 10.12.2026 r., 15:30, plus podpisane potwierdzenie.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 10000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://bip.um.cieszyn.pl/zarzadzenie/42896/zarzadzenie-nr-0050-581-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "zarz. 0050.581.2026 w BIP Cieszyna 2026-11-22; oferty do 10.12.2026 15:30; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Cieszyn",
-          "teryt": "2403011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_8de330c5c86df4fe",
-      "title": "Cieszyn: zimowy wypoczynek dzieci z programem profilaktycznym 2027",
-      "funder": "Burmistrz Miasta Cieszyna",
-      "source": "Urząd Miejski w Cieszynie",
-      "source_name": "Urząd Miejski w Cieszynie",
-      "description": "Organizacja wypoczynku zimowego dla dzieci i młodzieży z programem profilaktycznym lub terapeutycznym, realizowanego od stycznia do kwietnia 2027 r. Pula 48 tys. zł. Wsparcie: dotacja do 90% kosztów, wkład własny niefinansowy min. 10%. Oferty wyłącznie elektronicznie do 10.12.2026 r., 15:30, plus podpisane potwierdzenie.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 48000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.um.cieszyn.pl/zarzadzenie/42897/zarzadzenie-nr-0050-582-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "osoby uzależnione i zagrożone uzależnieniem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-04-30",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "zarz. 0050.582.2026 w BIP Cieszyna 2026-11-22; oferty do 10.12.2026 15:30; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Cieszyn",
-          "teryt": "2403011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_658a809980a23717",
-      "title": "Galeria kolekcjonerska przy ul. 1 Maja 61 – Jastrzębie-Zdrój 2027 (konkurs kulturalny)",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Powierzenie zadania z dziedziny kultury w 2027 roku: prowadzenie galerii kolekcjonerskiej z wystawami w plenerze i co najmniej 70 prelekcjami z warsztatami (wymagana własna kolekcja min. 13 000 eksponatów otwarcie w weekendy). Planowana kwota 130 000 zł (cały konkurs kulturalny 600 000 zł). Oferty do 10.12.2026 w Urzędzie Miasta.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 130000,
-      "amount_text": null,
-      "total_budget": 130000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie nr OR-IV.0050.711.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX/PDF) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 130 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_3ff8091e1856a106",
-      "title": "Imprezy kulturalne, teatralne i pikniki rodzinne – Jastrzębie-Zdrój 2027 (konkurs kulturalny)",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Powierzenie zadania z dziedziny kultury w 2027 roku: organizacja imprez kulturalnych i teatralnych pikników rodzinnych i pokazów tanecznych uświetniających lokalne wydarzenia. Planowana kwota 230 000 zł (cały konkurs kulturalny 600 000 zł). Oferty do 10.12.2026 w Urzędzie Miasta.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 230000,
-      "amount_text": null,
-      "total_budget": 230000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie nr OR-IV.0050.711.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX/PDF) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 230 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_bec24dc7bbf4b591",
-      "title": "Imprezy sportowe o zasięgu ogólnopolskim w Białymstoku w 2027 r.",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Wsparcie organizacji w Białymstoku zawodów i imprez sportowych z udziałem zawodników lub drużyn spoza województwa, z elementem profilaktyki uzależnień. Pula 700 000 zł, wkład własny min. 15% wartości zadania (rzeczowy, osobowy lub finansowy). Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 700000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-organizacja-imprez-sportowych-w-2027-r.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "przeciwdziałanie uzależnieniom i patologiom"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 15
-      },
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 866/26 (DOC) 2026-11-22; KPS-III.524.5.2026",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_23c5cb9e6d76a301",
-      "title": "Kamień Pomorski: prowadzenie Środowiskowego Domu Samopomocy w latach 2027–2029",
-      "funder": "Burmistrz Kamienia Pomorskiego",
-      "source": "Urząd Miejski w Kamieniu Pomorskim",
-      "source_name": "Urząd Miejski w Kamieniu Pomorskim",
-      "description": "Powierzenie prowadzenia ŚDS (typ B i O) dla osób z zaburzeniami psychicznymi i niepełnosprawnością intelektualną w latach 2027–2029. Co roku 897 153 zł (dotacja 2 929 zł miesięcznie na uczestnika). Oferty w zamkniętej kopercie do 10.12.2026 r.",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 2691459,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://kamienpomorski.pl/strona/otwarty-konkurs-ofert-na-powierzenie-realizacji-zadania-publicznego-1",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-2029",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Zarządzenie 170/2026 z 18.11.2026; powierzenie",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kamień Pomorski",
-          "teryt": "3207033"
-        }
-      ],
-      "voivodeship_teryt": [
-        "32"
-      ]
-    },
-    {
-      "id": "g_0db4b6dd953f19b5",
-      "title": "Klub samopomocy dla dorosłych z zaburzeniami psychicznymi na Bielanach (2027–2028, Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd Dzielnicy Bielany m.st. Warszawy",
-      "source_name": "Urząd Dzielnicy Bielany m.st. Warszawy",
-      "description": "Powierzenie prowadzenia przez dwa lata klubu samopomocy dla dorosłych osób z zaburzeniami zdrowia psychicznego. Środki 484 800 zł (242 400 zł rocznie, ze środków wojewody). Oferty elektronicznie do 10.12.2026, godz. 12:00; potwierdzenie do 11.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 484800,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/uchwala-bielany-1120-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027–2028",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; uchwała ZD Bielany nr 1120/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_cbe0afae395aae64",
-      "title": "Kobyłka: prowadzenie świetlicy profilaktycznej dla dzieci 2027–2028 (powierzenie)",
-      "funder": "Burmistrz Miasta Kobyłka",
-      "source": "Urząd Miasta Kobyłka",
-      "source_name": "Urząd Miasta Kobyłka",
-      "description": "Powierzenie prowadzenia świetlicy dla dzieci i młodzieży w ramach przeciwdziałania uzależnieniom i patologiom, wraz z wypoczynkiem wyjazdowym i współpracą z rodzinami. 210 tys. zł na 2027 r. i 215 tys. zł na 2028 r. Oferta w generatorze wskazanym w ogłoszeniu i papierowo do 10.12.2026 r.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 425000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://kobylka.bipgmina.pl/wiadomosci/4951/wiadomosc/914328/zarzadzenie_nr_2532026_burmistrza_miasta_kobylka_z_dnia_19_listo",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny",
-        "osoby zagrożone wykluczeniem społecznym"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-2028",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Zarządzenie 253/2026; powierzenie",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kobyłka",
-          "teryt": "1434011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_b6e99bef045351ab",
-      "title": "Kobyłka: wspieranie i upowszechnianie kultury fizycznej w 2027 r.",
-      "funder": "Burmistrz Miasta Kobyłka",
-      "source": "Urząd Miasta Kobyłka",
-      "source_name": "Urząd Miasta Kobyłka",
-      "description": "Dotacje na szkolenie sportowe, zajęcia i udział w zawodach dla mieszkańców Kobyłki, w tym dzieci i młodzieży szkolnej. Dotacja do 80% kosztów zadania, wymagany wkład własny (finansowy lub niefinansowy). Oferta w generatorze wskazanym w ogłoszeniu oraz w wersji papierowej do 10.12.2026 r.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 1120000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://kobylka.bipgmina.pl/wiadomosci/4951/wiadomosc/914326/zarzadzenie_nr_2512026_burmistrza_miasta_kobylka_z_dnia_19_listo",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Zarządzenie 251/2026 z 19.11.2026; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (80%)",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kobyłka",
-          "teryt": "1434011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_5a7ad6e4b243e945",
-      "title": "Koncerty orkiestr dętych – Jastrzębie-Zdrój 2027 (konkurs kulturalny)",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Powierzenie zadania z dziedziny kultury w 2027 roku: organizacja bezpłatnych koncertów i przemarszów orkiestr dętych uświetniających miejskie wydarzenia. Planowana kwota 140 000 zł (cały konkurs kulturalny 600 000 zł). Oferty do 10.12.2026 w Urzędzie Miasta.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 140000,
-      "amount_text": null,
-      "total_budget": 140000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie nr OR-IV.0050.711.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX/PDF) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 140 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_3382892277f90ba6",
-      "title": "Konin: prowadzenie Środowiskowego Domu Samopomocy typu B dla 21 osób w 2027 r.",
-      "funder": "Prezydent Miasta Konina",
-      "source": "Urząd Miejski w Koninie",
-      "source_name": "Urząd Miejski w Koninie",
-      "description": "Konkurs na powierzenie prowadzenia w 2027 r. środowiskowego domu samopomocy typu B dla 21 osób z niepełnosprawnością intelektualną, w obiekcie spełniającym wymagania sanitarne, architektoniczne i bezpieczeństwa. Planowana dotacja to 906 819 zł, w tym 168 711 zł na podwyższoną stawkę dla uczestników z niepełnosprawnościami sprzężonymi. Oferent musi opisać, jak zapewni dostępność. Oferty do 10.12.2026 r., godz. 15:30 (liczy się data wpływu); wybór oferty do 31.12.2026 r.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 906819,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.konin.pl/index.php/jeden-news-1432/otwarty-konkurs-ofert-na-powierzenie-realizacji-zadania-publicznego-w-2027-r-z-zakresu-pomocy-spolecznej-prowadzenie-sds-typu-b.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Ogłoszenie konkursowe w formie skanu PDF (odczytane OCR).",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Konin",
-          "teryt": "3062011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_2554935d329d05a1",
-      "title": "Kraków: przeciwdziałanie uzależnieniom i patologiom społecznym w latach 2027–2028 (konkurs MCPU)",
-      "funder": "Gmina Miejska Kraków",
-      "source": "Miejskie Centrum Profilaktyki Uzależnień w Krakowie",
-      "source_name": "Miejskie Centrum Profilaktyki Uzależnień w Krakowie",
-      "description": "Konkurs Dyrektora Miejskiego Centrum Profilaktyki Uzależnień w Krakowie na projekty realizowane w latach 2027–2028 (do połowy 2028 r.): kluby abstynenta i inne formy pomocy poza terapią, edukację publiczną, profilaktykę uniwersalną i selektywną (także zagospodarowanie czasu dzieci i młodzieży) oraz profilaktykę wskazującą i redukcję szkód. Wymagany wkład finansowy min. 5% wnioskowanej kwoty.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "2027: 2 000 000 zł (kluby abstynenta, edukacja, profilaktyka uniwersalna/selektywna) + 350 000 zł (profilaktyka wskazująca, redukcja szkód); 2028: 1 000 000 zł + 200 000 zł",
-      "total_budget": 3550000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna",
-        "edukacja"
-      ],
-      "source_url": "https://www.bip.krakow.pl/?news_id=267256",
-      "collected_at": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "ochrona i promocja zdrowia",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "02.01.2027–30.06.2028",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "BIP Miasta Krakowa (BIP MJO – Miejskie Centrum Profilaktyki Uzależnień); ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/krakow_mcpu_uzaleznienia_2027_2028.txt); forma współfinansowania; wkład finansowy min. 5% kwoty wnioskowanych środków; oferty do 10.12.2026 godz. 12:00",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "2027: 2 000 000 zł (kluby abstynenta, edukacja, profilaktyka uniwersalna/selektywna) + 350 000 zł (profilaktyka wskazująca, redukcja szkód); 2028: 1 000 000 zł + 200 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kraków",
-          "teryt": "1261011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_b980b51ed4306a9e",
-      "title": "Mieszkania wspomagane dla osób z niepełnosprawnością intelektualną w Sosnowcu – 2027",
-      "funder": "Miasto Sosnowiec",
-      "source": "Urząd Miejski w Sosnowcu",
-      "source_name": "Urząd Miejski w Sosnowcu",
-      "description": "Cztery zadania: prowadzenie mieszkań wspomaganych (ul. Niwecka 22, Żelazna 3, Przejazd 1/1 i 1/2) dla dorosłych z niepełnosprawnością intelektualną wymagających specjalistycznego wsparcia. Po 227 500 zł na każde mieszkanie, łącznie 910 000 zł; osobna oferta na każde zadanie. Oferty do 10.12.2026, godz. 9:00.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 227500,
-      "amount_text": null,
-      "total_budget": 910000,
-      "currency": "PLN",
-      "own_contribution": "wkład rzeczowy lub osobowy",
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.um.sosnowiec.pl/a,565476,otwarty-konkurs-ofert-na-realizacje-zadania-publicznego-pn-prowadzenie-na-terenie-gminy-sosnowiec-mi.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "potrzeby mieszkaniowe"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "04.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Sosnowiec, ogłoszenie do zarządzenia nr 608 (DOC) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 227 500 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sosnowiec",
-          "teryt": "2475011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_686a4fefd37b19a6",
-      "title": "Mieszkanie treningowe dla mężczyzn w kryzysie bezdomności – Sopot 2027",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Powierzenie prowadzenia mieszkania treningowego dla maksymalnie 6 mężczyzn w kryzysie bezdomności które uczy samodzielnego funkcjonowania przez cały 2027 rok. Planowana dotacja 133 900 zł; wkład własny nie jest wymagany. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 133900,
-      "amount_text": null,
-      "total_budget": 133900,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "integracja osób zagrożonych wykluczeniem"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie nr 1A (DOCX) z BIP MOPS Sopot 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 133 900 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_ff20ec2e9c596445",
-      "title": "Międzyrzec Podlaski: czas wolny dzieci i działania z osobami z niepełnosprawnością 2027",
-      "funder": "Burmistrz Miasta Międzyrzec Podlaski",
-      "source": "Urząd Miasta Międzyrzec Podlaski",
-      "source_name": "Urząd Miasta Międzyrzec Podlaski",
-      "description": "Zajęcia pozalekcyjne, obozy, kolonie, warsztaty i wycieczki dla dzieci i młodzieży, integracyjne działania z udziałem osób z niepełnosprawnością oraz zajęcia z pierwszej pomocy i obrony cywilnej. Pula 22 tys. zł. Realizacja 2.01–31.12.2027 r. Oferty papierowo w urzędzie do 10.12.2026 r. do 16:00; wymagany wkład własny co najmniej 5% kosztów.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 22000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://bip.miedzyrzec.pl/index.php?Itemid=135&catid=40&id=8206&option=com_govarticle&view=article",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "dzieci i młodzież",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-02 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "ogłoszenie (zał. do zarz. 460/26) w BIP 2026-11-22; oferty do 10.12.2026 16:00, wkład własny min. 5% (rzeczowy/osobowy/finansowy)",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Międzyrzec Podlaski",
-          "teryt": "0601011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_184a525e9421e335",
-      "title": "Międzyrzec Podlaski: kultura, historia miasta i tradycja 2027",
-      "funder": "Burmistrz Miasta Międzyrzec Podlaski",
-      "source": "Urząd Miasta Międzyrzec Podlaski",
-      "source_name": "Urząd Miasta Międzyrzec Podlaski",
-      "description": "Edukacja kulturalna, popularyzacja historii miasta, uroczystości patriotyczne i tradycje regionalne, działania przy ochronie zabytków oraz wydarzenia kulturalne integrujące mieszkańców. Pula 18 tys. zł. Realizacja 2.01–31.12.2027 r. Oferty papierowo w urzędzie do 10.12.2026 r. do 16:00; wymagany wkład własny co najmniej 5% kosztów.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 18000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://bip.miedzyrzec.pl/index.php?Itemid=135&catid=40&id=8206&option=com_govarticle&view=article",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "tradycja narodowa i świadomość obywatelska"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "twórcy i artyści"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-02 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "ogłoszenie (zał. do zarz. 460/26) w BIP 2026-11-22; oferty do 10.12.2026 16:00, wkład własny min. 5% (rzeczowy/osobowy/finansowy)",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Międzyrzec Podlaski",
-          "teryt": "0601011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_f157fdc715fb6ce9",
-      "title": "Międzyrzec Podlaski: profilaktyka i terapia uzależnień 2027",
-      "funder": "Burmistrz Miasta Międzyrzec Podlaski",
-      "source": "Urząd Miasta Międzyrzec Podlaski",
-      "source_name": "Urząd Miasta Międzyrzec Podlaski",
-      "description": "Pomoc psychologiczna i terapeutyczna dla osób uzależnionych i współuzależnionych, programy profilaktyczne dla dzieci z trudnościami emocjonalnymi, zajęcia pozalekcyjne dla młodzieży zagrożonej uzależnieniami i promocja zdrowego stylu życia. Pula 120 tys. zł. Realizacja 2.01–31.12.2027 r. Oferty papierowo w urzędzie do 10.12.2026 r. do 16:00; wymagany wkład własny co najmniej 5% kosztów.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 120000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.miedzyrzec.pl/index.php?Itemid=135&catid=40&id=8206&option=com_govarticle&view=article",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-02 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "ogłoszenie (zał. do zarz. 460/26) w BIP 2026-11-22; oferty do 10.12.2026 16:00, wkład własny min. 5% (rzeczowy/osobowy/finansowy)",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Międzyrzec Podlaski",
-          "teryt": "0601011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_84cb105ce66578c6",
-      "title": "Międzyrzec Podlaski: sport dzieci, młodzieży i seniorów 2027",
-      "funder": "Burmistrz Miasta Międzyrzec Podlaski",
-      "source": "Urząd Miasta Międzyrzec Podlaski",
-      "source_name": "Urząd Miasta Międzyrzec Podlaski",
-      "description": "Wsparcie szkolenia sportowego i współzawodnictwa dzieci i młodzieży, szkolenia i rywalizacji seniorów oraz imprez sportowo-rekreacyjnych dla seniorów i osób z niepełnosprawnością w mieście. Pula 655 tys. zł. Realizacja 2.01–31.12.2027 r. Oferty papierowo w urzędzie do 10.12.2026 r. do 16:00; wymagany wkład własny co najmniej 5% kosztów.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 655000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.miedzyrzec.pl/index.php?Itemid=135&catid=40&id=8206&option=com_govarticle&view=article",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "dzieci i młodzież",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-02 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "ogłoszenie (zał. do zarz. 460/26) w BIP 2026-11-22; oferty do 10.12.2026 16:00, wkład własny min. 5% (rzeczowy/osobowy/finansowy)",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Międzyrzec Podlaski",
-          "teryt": "0601011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_a36ac58fd0cd1206",
-      "title": "Międzyzdroje: dowóz uczniów z niepełnosprawnościami do OREW w Ostromicach 2027",
-      "funder": "Burmistrz Międzyzdrojów",
-      "source": "Urząd Miejski w Międzyzdrojach",
-      "source_name": "Urząd Miejski w Międzyzdrojach",
-      "description": "Powierzenie dowozu uczniów z niepełnosprawnościami z gminy Międzyzdroje do Ośrodka Rewalidacyjno-Edukacyjno-Wychowawczego w Ostromicach w 2027 r. Pula do 200 tys. zł. Oferty w Urzędzie Miejskim do 10.12.2026 r.",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 200000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.miedzyzdroje.pl/artykul/zarzadzenie-nr-252-ozs-2026-burmistrza-miedzyzdrojow-z-dnia-18-listopada-2026-r-w-sprawie-oglos",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie 252/OZS/2026; BIP 2026-11-22",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Międzyzdroje",
-          "teryt": "3207043"
-        }
-      ],
-      "voivodeship_teryt": [
-        "32"
-      ]
-    },
-    {
-      "id": "g_bc6cfa01398fc011",
-      "title": "Nabór ofert w trybie art. 19a (tzw. małych grantów) w obszarze kultury i sztuki z pominięciem otwartego konkursu ofert w trybie małych grantów w roku 2026",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Starostwo Powiatowe w Poznaniu ogłasza otwarty konkurs ofert: Nabór ofert w trybie art. 19a (tzw. małych grantów) w obszarze kultury i sztuki z pominięciem otwartego konkursu ofert w trybie małych grantów w roku 2026. Wnioski/oferty można składać do 10.12.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": "2026-09-16",
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/2653,otwarte-konkursy-ofert",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "do 10 grudnia 2026",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "termin 2026-12-10 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_f9b15209a6320740",
-      "title": "Noclegownia dla bezdomnych mężczyzn w Sosnowcu – 2027",
-      "funder": "Miasto Sosnowiec",
-      "source": "Urząd Miejski w Sosnowcu",
-      "source_name": "Urząd Miejski w Sosnowcu",
-      "description": "Dotacja na prowadzenie przez cały 2027 r. noclegowni dla bezdomnych mężczyzn z Sosnowca, czynnej codziennie w porze nocnej, z pomocą interwencyjną (posiłek, odzież, podstawowe leki). Kwota 330 000 zł; wymagany wkład rzeczowy lub osobowy. Oferty do 10.12.2026, godz. 9:00.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 330000,
-      "currency": "PLN",
-      "own_contribution": "wkład rzeczowy lub osobowy",
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.um.sosnowiec.pl/a,565477,otwarty-konkurs-ofert-na-realizacje-w-2027-r-zadania-publicznego-pn-prowadzenie-na-terenie-gminy-sos.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "integracja osób zagrożonych wykluczeniem"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "04.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Sosnowiec, ogłoszenie do zarządzenia nr 609 (DOCX) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sosnowiec",
-          "teryt": "2475011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_a5d0058a8a417be2",
-      "title": "Otwarte konkursy ofert Powiatu Poznańskiego na 2027 r. – izba wytrzeźwień i ŚDS typu A i B",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Starostwo Powiatowe w Poznaniu ogłasza otwarty konkurs ofert: Otwarte konkursy ofert Powiatu Poznańskiego na 2027 r. – izba wytrzeźwień i ŚDS typu A i B. Wnioski/oferty można składać do 10.12.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": "2026-11-18",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/2653,otwarte-konkursy-ofert",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "ochrona i promocja zdrowia",
-        "przeciwdziałanie uzależnieniom i patologiom"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "do 31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": null,
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_ac91f98b4cd205fc",
-      "title": "Otwarty konkurs ofert na realizację zadań publicznych Powiatu Ostrowskiego w sferze kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego w 2027 roku.",
-      "funder": "Powiat Ostrowski",
-      "source": "Starostwo Powiatowe w Ostrowie Wielkopolskim",
-      "source_name": "Starostwo Powiatowe w Ostrowie Wielkopolskim",
-      "description": "Starostwo Powiatowe w Ostrowie Wielkopolskim ogłasza otwarty konkurs ofert: Otwarty konkurs ofert na realizację zadań publicznych Powiatu Ostrowskiego w sferze kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego w 2027 roku. Wnioski/oferty można składać do 10.12.2026 r. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 80%",
-      "deadline": "2026-12-10",
-      "start_date": "2026-11-17",
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://bip.powiat-ostrowski.pl/artykul-11102.html",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "do 31 grudnia 2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (80%); termin 2026-12-10 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "ostrowski",
-          "teryt": "3017"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_26219827b833e537",
-      "title": "Oświęcim: ochrona zdrowia, rehabilitacja i ratownictwo wodne 2027",
-      "funder": "Prezydent Miasta Oświęcim",
-      "source": "Urząd Miasta Oświęcim",
-      "source_name": "Urząd Miasta Oświęcim",
-      "description": "Zadania zdrowotne: rehabilitacja osób z niepełnosprawnością i ze spektrum autyzmu, zdrowie psychiczne, opieka nad chorymi, honorowe krwiodawstwo (339 tys. zł) oraz dyżury ratowników na akwenach miasta (5 tys. zł). Wsparcie realizacji zadania; wymagany wkład rzeczowy lub osobowy. Oferty przez generator wskazany w ogłoszeniu do 10.12.2026 r.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 344000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.oswiecim.um.gov.pl/5952/dokument/56670",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia",
-        "osoby niepełnosprawne",
-        "ratownictwo, ochrona ludności i obrona cywilna"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "ogłoszenie II konkursu 2027 w BIP 2026-11-22; oferty elektronicznie do 10.12.2026; wymagany wkład rzeczowy lub osobowy (bez progu %)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Oświęcim",
-          "teryt": "1213011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_2fcca38dc9a8c3c4",
-      "title": "Oświęcim: placówki wsparcia dziennego i pomoc osobom uzależnionym 2027",
-      "funder": "Prezydent Miasta Oświęcim",
-      "source": "Urząd Miasta Oświęcim",
-      "source_name": "Urząd Miasta Oświęcim",
-      "description": "Dofinansowanie placówek wsparcia dziennego (opiekuńczych, specjalistycznych, podwórkowych) dla dzieci, także z rodzin z Ukrainy, oraz działań wspierających trzeźwienie osób uzależnionych od alkoholu i ich rodzin. Pula 580 tys. zł. Wsparcie realizacji zadania; wymagany wkład rzeczowy lub osobowy. Oferty przez generator wskazany w ogłoszeniu do 10.12.2026 r.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 580000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.oswiecim.um.gov.pl/5952/dokument/56670",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "wspieranie rodziny i piecza zastępcza"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny",
-        "osoby uzależnione i zagrożone uzależnieniem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "ogłoszenie II konkursu 2027 w BIP 2026-11-22; oferty elektronicznie do 10.12.2026; wymagany wkład rzeczowy lub osobowy (bez progu %)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Oświęcim",
-          "teryt": "1213011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_524b37647fcf17cf",
-      "title": "Placówka wsparcia dziennego dla dzieci z rodzin w kryzysie – Sopot 2027",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Powierzenie prowadzenia placówki wsparcia dziennego dla dzieci z rodzin z problemami opiekuńczo-wychowawczymi przez cały 2027 rok. Planowana dotacja 384 300 zł; wkład własny nie jest wymagany. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 384300,
-      "amount_text": null,
-      "total_budget": 384300,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie nr 1A (DOCX) z BIP MOPS Sopot 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 384 300 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_6ea842490d2c8752",
-      "title": "Pokazy upamiętniające wydarzenia i postaci historyczne – Jastrzębie-Zdrój 2027 (konkurs kulturalny)",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Powierzenie zadania z dziedziny kultury w 2027 roku: organizacja pokazów łączących różne dziedziny kultury które przypominają ważne wydarzenia i postaci historyczne. Planowana kwota 40 000 zł (cały konkurs kulturalny 600 000 zł). Oferty do 10.12.2026 w Urzędzie Miasta.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 40000,
-      "amount_text": null,
-      "total_budget": 40000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "tradycja narodowa i świadomość obywatelska"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie nr OR-IV.0050.711.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX/PDF) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 40 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_fb398fbe36caa363",
-      "title": "Pomoc żywnościowa, informacja dla seniorów i mentoring wychowanków pieczy – Sopot 2027",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Wsparcie projektów w trzech obszarach: pomoc rzeczowa i żywnościowa dla najuboższych, działania informacyjno-edukacyjne dla seniorów, osób niesamodzielnych i ich opiekunów oraz mentoring usamodzielniających się wychowanków pieczy zastępczej. Pula 84 000 zł; dotacja do 90% kosztów, wymagany wkład rzeczowy lub osobowy. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 84000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "wspieranie rodziny i piecza zastępcza"
-      ],
-      "target_groups": [
-        "rodziny",
-        "seniorzy",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "ogłoszenie nr 1C (DOCX) z BIP MOPS Sopot 2026-11-22; min. wkład 10% wynika z limitu dotacji 90%; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_a65d4877cc99abeb",
-      "title": "Powiat biłgorajski: specjalistyczne poradnictwo dla rodzin zastępczych 2027",
-      "funder": "Zarząd Powiatu w Biłgoraju",
-      "source": "Starostwo Powiatowe w Biłgoraju",
-      "source_name": "Starostwo Powiatowe w Biłgoraju",
-      "description": "Wsparcie rodzinnej pieczy zastępczej przez specjalistyczne poradnictwo (np. psychologiczne, pedagogiczne) w 2027 r. Pula 50 tys. zł; dotacja do 90% kosztów, wkład własny min. 10%. Oferty do 10.12.2026 r., 15:30.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 50000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://spbilgoraj.bip.lubelskie.pl/index.php?id=536&p1=szczegoly&p2=103569",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza"
-      ],
-      "target_groups": [
-        "rodziny",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "ogłoszenie w BIP Starostwa 2026-11-22; oferty do 10.12.2026 15:30; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "biłgorajski",
-          "teryt": "0602"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_cd66fdac5a4dbc4c",
-      "title": "Powiat raciborski: prowadzenie 6 placówek opiekuńczo-wychowawczych w latach 2027–2029",
-      "funder": "Zarząd Powiatu Raciborskiego",
-      "source": "Starostwo Powiatowe w Raciborzu",
-      "source_name": "Starostwo Powiatowe w Raciborzu",
-      "description": "Powierzenie prowadzenia sześciu placówek opiekuńczo-wychowawczych dla dzieci do 18 lat (m.in. w Kuźni Raciborskiej, Raciborzu, Cyprzanowie i Samborowicach) od 1.01.2027 do 31.12.2029 r. Na 2027 r. przewidziano do 6 018 768 zł; kwoty na kolejne lata liczone według średnich kosztów utrzymania dziecka. Oferty w Biurze Obsługi Klienta starostwa do 10.12.2026 r.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 6018768,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.powiatraciborski.pl/uchwala-plik/14246",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2029-12-31",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "uchwała 122/797/2026 Zarządu Powiatu z 17.11.2026 (PDF w BIP) 2026-11-22; kwota dotyczy 2027 r.",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "raciborski",
-          "teryt": "2411"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_93441b82761764c6",
-      "title": "Program wsparcia psychologicznego dla uczniów, rodziców i nauczycieli – Szczecin 2027",
-      "funder": "Miasto Szczecin",
-      "source": "Urząd Miasta Szczecin",
-      "source_name": "Urząd Miasta Szczecin",
-      "description": "Dotacja na indywidualne konsultacje psychologiczne dla uczniów szkół podstawowych i ponadpodstawowych, konsultacje dla rodziców oraz grupy wsparcia. Pula 500 000 zł. Oferty do 10.12.2026.",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 500000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=E68167F5D97448599A9F204675B99BA8",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny",
-        "nauczyciele i kadra oświaty"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "04.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona ogłoszenia w BIP UM Szczecin + załącznik RTF/DOCX z treścią ogłoszenia (LibreOffice/python-docx) 2026-11-22; nr konkursu BWOP/…/2027/004",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Szczecin",
-          "teryt": "3262011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "32"
-      ]
-    },
-    {
-      "id": "g_5eb44f4e49dac309",
-      "title": "Programy szkolenia sportowego klubów w Białymstoku – I półrocze 2027",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Dotacje dla klubów i organizacji sportowych na szkolenie w dyscyplinach indywidualnych i zespołowych (treningi, zawody, rozgrywki związków sportowych) od stycznia do czerwca 2027 r. Pula 6 000 000 zł, wkład własny min. 15% wartości zadania. Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 6000000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-realizacje-programow-szkolenia-sportowego-w-i-polroczu-2027-r.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–30.06.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 15
-      },
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 863/26 (DOC) 2026-11-22",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_1d54acabe3528676",
-      "title": "Projekt fotograficzny „Jastrzębie-Zdrój w kadrze” – Jastrzębie-Zdrój 2027 (konkurs kulturalny)",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Powierzenie zadania z dziedziny kultury w 2027 roku: około 120 fotografii miasta wystawa album (ok. 500 egz.) i dwa krótkie filmy promocyjne. Planowana kwota 60 000 zł (cały konkurs kulturalny 600 000 zł). Oferty do 10.12.2026 w Urzędzie Miasta.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 60000,
-      "amount_text": null,
-      "total_budget": 60000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "zarządzenie nr OR-IV.0050.711.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX/PDF) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 60 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_b79481b3ad1101ba",
-      "title": "Prowadzenie Środowiskowego Domu Samopomocy Typu B dla 30 osób (w latach 2027-2031)",
-      "funder": "Miasto Gdynia",
-      "source": "Urząd Miasta Gdyni",
-      "source_name": "Urząd Miasta Gdyni",
-      "description": "Urząd Miasta Gdyni ogłasza otwarty konkurs ofert: Prowadzenie Środowiskowego Domu Samopomocy Typu B dla 30 osób (w latach 2027-2031). Wnioski/oferty można składać do 10.12.2026 r. Dostępne środki: pula środków 7 229 748 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 7229748,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 100%",
-      "deadline": "2026-12-10",
-      "start_date": "2026-11-18",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.gdynia.pl/mieszkaniec/2026-2,9154/ogloszenie-otwartego-konkursu-ofert-na-powierzenie-realizacji-zadania-z-zakresu-pomocy-spolecznej-pod-nazwa-prowadzenie-srodowiskowego-domu-samopomocy-typu-b-dla-30-osob,599784",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "ekologia i ochrona zwierząt"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "do 31 grudnia 2031",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: termin 10.12.2026 godz. 14:00, środki do 7 229 748 zł (2027–2031)",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gdynia",
-          "teryt": "2262011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_8caa2ca2280dcfb4",
-      "title": "Sport i kultura fizyczna – wsparcie projektów w Jastrzębiu-Zdroju 2027",
-      "funder": "Miasto Jastrzębie-Zdrój",
-      "source": "Urząd Miasta Jastrzębie-Zdrój",
-      "source_name": "Urząd Miasta Jastrzębie-Zdrój",
-      "description": "Wsparcie projektów upowszechniających kulturę fizyczną i sport w Jastrzębiu-Zdroju w 2027 roku. Planowana pula 2 500 000 zł (w 2026 r. 1,4 mln zł). Wymagany wkład rzeczowy lub osobowy, który można zastąpić środkami finansowymi. Oferty do 10.12.2026, godz. 17:00, w kancelarii urzędu lub przez ePUAP.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 2500000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://www.jastrzebie.pl/dla-mieszkanca/aktualnosci/aktualnosc/ponad-3-miliony-zlotych-na-kulture-i-sport-konkursy-ofert-na-2027-rok-ogloszone",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "zarządzenie nr OR-IV.0050.712.2026 Prezydenta Miasta Jastrzębie-Zdrój z 18.11.2026 + ogłoszenie (DOCX) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Jastrzębie-Zdrój",
-          "teryt": "2467011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_2795f350f414d2d8",
-      "title": "Susiec: dowóz dzieci niepełnosprawnych do placówek w 2027 r.",
-      "funder": "Wójt Gminy Susiec",
-      "source": "Urząd Gminy Susiec",
-      "source_name": "Urząd Gminy Susiec",
-      "description": "Gmina powierza organizacji dowóz sześciorga dzieci z niepełnosprawnościami z gminy Susiec do placówek edukacyjnych przez cały 2027 rok.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "75 000 zł",
-      "total_budget": 75000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja",
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.susiec.pl/index.php/ogloszenia/1488-ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadania-gminy-pn-dowoz-dzieci-niepelnosprawnych-zamieszkalych-na-terenie-gminy-susiec-w-roku-2027",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Gminy Susiec; zarządzenie nr 164/2026 Wójta Gminy Susiec z 18.11.2026, zał. nr 1 – ogłoszenie (PDF, pdf_extracts/2026-12-08/sus1.txt); powierzenie; oferty do 10.12.2026 godz. 15:30",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "75 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Susiec",
-          "teryt": "0618082"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_78c04a56e0b92fd9",
-      "title": "Szkolenie strzeleckie dla dorosłych mieszkańców Białegostoku – 2027",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Powierzenie przeprowadzenia w 2027 r. czterogodzinnych szkoleń strzeleckich dla 320 dorosłych białostoczan. Jeden wykonawca, kwota 100 000 zł. Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 100000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-organizacje-szkolenia-strzeleckiego-dla-doroslych-mieszkancow-bialegostoku-w-2027-roku.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "obronność państwa"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 864/26 (DOC) 2026-11-22; forma powierzenia",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_d0d4ea6f10824fef",
-      "title": "Transport dla osób z niepełnosprawnościami w Sosnowcu – 2027",
-      "funder": "Miasto Sosnowiec",
-      "source": "Urząd Miejski w Sosnowcu",
-      "source_name": "Urząd Miejski w Sosnowcu",
-      "description": "Dotacja na usługi przewozowe dla mieszkańców Sosnowca z niepełnosprawnościami, ułatwiające im codzienne funkcjonowanie i udział w życiu społecznym. Kwota 120 000 zł; wymagany wkład rzeczowy lub osobowy. Oferty do 10.12.2026, godz. 9:00.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 120000,
-      "currency": "PLN",
-      "own_contribution": "wkład rzeczowy lub osobowy",
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.um.sosnowiec.pl/a,565478,otwarty-konkurs-ofert-na-realizacje-w-2027-r-zadania-publicznego-pn-wsparcie-integracji-oraz-codzien.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Sosnowiec, ogłoszenie do zarządzenia nr 610 (DOC, antiword) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sosnowiec",
-          "teryt": "2475011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_cbeb66f543b6dda1",
-      "title": "Usługi opiekuńcze w miejscu zamieszkania – Sopot 2027–2029",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Powierzenie świadczenia usług opiekuńczych w domach samotnych i niesamodzielnych mieszkańców Sopotu przez trzy lata (ok. 168 000 godzin rocznie). Planowane 29 232 000 zł, w tym 9 744 000 zł rocznie; dopuszczalne oferty częściowe. Wkład własny nie jest wymagany. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 29232000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2029",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie 1B (DOCX) z BIP MOPS Sopot 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_47e9e629dfea0985",
-      "title": "Wolontariat sąsiedzki – wsparcie osób niesamodzielnych – Sopot 2027",
-      "funder": "Miasto Sopot",
-      "source": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "source_name": "Miejski Ośrodek Pomocy Społecznej w Sopocie",
-      "description": "Powierzenie organizacji pomocy wolontariuszy w codziennym funkcjonowaniu osób niesamodzielnych zwłaszcza seniorów 60+ przez cały 2027 rok. Planowana dotacja 81 500 zł; wkład własny nie jest wymagany. Oferty w generatorze wniosków do 10.12.2026 (23:59), potwierdzenie do MOPS Sopot do 11.12.2026, 15:30.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 81500,
-      "amount_text": null,
-      "total_budget": 81500,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.mopssopot.pl/170.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wolontariat",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "wolontariusze"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie nr 1A (DOCX) z BIP MOPS Sopot 2026-11-22",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 81 500 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sopot",
-          "teryt": "2264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_fc6466b30b5c7113",
-      "title": "Wsparcie szczecińskiej młodzieży – mentoring, tutoring i działania środowiskowe 2027",
-      "funder": "Miasto Szczecin",
-      "source": "Urząd Miasta Szczecin",
-      "source_name": "Urząd Miasta Szczecin",
-      "description": "Dotacja na stworzenie przestrzeni wsparcia i aktywności młodzieży: praca środowiskowa, działania stacjonarne i akcyjne z wykorzystaniem mentoringu i tutoringu. Kwota 130 000 zł; wkład min. 10% dotacji. Oferty do 10.12.2026.",
-      "voivodeships": [
-        "zachodniopomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 130000,
-      "currency": "PLN",
-      "own_contribution": "wkład osobowy lub rzeczowy min. 10% kwoty przyznanej dotacji",
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=B95AAA1C967E446F96ABAB7222C2320A",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "strona ogłoszenia w BIP UM Szczecin + załącznik RTF/DOCX z treścią ogłoszenia (LibreOffice/python-docx) 2026-11-22; nr konkursu BWOP/…/2027/003",
-      "voivodeship": [
-        "zachodniopomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Szczecin",
-          "teryt": "3262011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "32"
-      ]
-    },
-    {
-      "id": "g_57c648820c0b44e1",
-      "title": "Współzawodnictwo sportowe szkół i program „Kibice Razem” w Białymstoku – 2027",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Dwa zadania dla jednego wykonawcy każde: organizacja całorocznej rywalizacji sportowej białostockich szkół (min. 10 dyscyplin, 180 000 zł) oraz prowadzenie programu „Kibice Razem” poprawiającego bezpieczeństwo imprez piłkarskich (120 000 zł). Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "zadanie 1: 180 000 zł; zadanie 2: 120 000 zł",
-      "total_budget": 300000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-organizacje-wspolzawodnictwa-sportowego-szkol-oraz-realizacje-programu-kibice-razem-w-2027-roku.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 865/26 (DOC) 2026-11-22",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "zadanie 1: 180 000 zł; zadanie 2: 120 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_e59c630cb0d9133f",
-      "title": "Zagórz: usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
-      "funder": "Dyrektor Miejsko-Gminnego Ośrodka Pomocy Społecznej w Zagórzu",
-      "source": "MGOPS w Zagórzu",
-      "source_name": "MGOPS w Zagórzu",
-      "description": "Powierzenie świadczenia usług opiekuńczych w domach mieszkańców gminy przez cały 2027 r. (szacunkowo ok. 5 150 godzin). Oferty pisemnie w zamkniętej kopercie do 10.12.2026 r.; liczy się data złożenia w urzędzie.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 233000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.zagorz.pl/artykul/ogloszenie-o-otwartym-konkursie-ofert-na-realizacje-uslug-opiekunczych-w-roku-2027",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie z 19.11.2026 (PDF attachments/1044); powierzenie",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Zagórz",
-          "teryt": "1817073"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_d96999378c48f04a",
-      "title": "Zajęcia sportowe dla mieszkańców Białegostoku w 2027 r.",
-      "funder": "Miasto Białystok",
-      "source": "Urząd Miejski w Białymstoku",
-      "source_name": "Urząd Miejski w Białymstoku",
-      "description": "Dotacje na całoroczne zajęcia ruchowe i sportowe dla białostoczan połączone z profilaktyką przeciwalkoholową (zadanie wpisane w miejski program profilaktyki). Pula 800 000 zł; oferent wnosi co najmniej 15% wartości zadania jako wkład rzeczowy lub osobowy (można go zastąpić pieniędzmi). Oferty do 10.12.2026, godz. 15:30.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 800000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-organizacja-zajec-sportowych-dla-mieszkancow-bialegostoku-w-2027-r.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "przeciwdziałanie uzależnieniom i patologiom"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 15
-      },
-      "extraction_notes": "BIP UM Białystok, zarządzenie nr 867/26 (DOC, antiword) 2026-11-22; KPS-III.524.6.2026",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białystok",
-          "teryt": "2061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_009b15024843aca3",
-      "title": "Zebrzydowice: dowóz uczniów z niepełnosprawnościami na zajęcia edukacyjne 2027",
-      "funder": "Wójt Gminy Zebrzydowice",
-      "source": "Urząd Gminy Zebrzydowice",
-      "source_name": "Urząd Gminy Zebrzydowice",
-      "description": "Powierzenie dowozu uczniów z niepełnosprawnościami z gminy Zebrzydowice na zajęcia w placówce rehabilitacyjno-oświatowej w Bażanowicach przez cały rok szkolny 2027. Pula 77 tys. zł. Oferty papierowo (poczta lub urna przed urzędem) do 10.12.2026 r.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 77000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://www.zebrzydowice.pl/strona-3956-ogloszenie.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-04 – 2027-12-23",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "strona gminy 2026-11-22; tryb powierzenia",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Zebrzydowice",
-          "teryt": "2403122"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_60ed68332f3c83e3",
-      "title": "„Złota Rączka dla Seniora” w Sosnowcu – 2027",
-      "funder": "Miasto Sosnowiec",
-      "source": "Urząd Miejski w Sosnowcu",
-      "source_name": "Urząd Miejski w Sosnowcu",
-      "description": "Dotacja na prowadzenie usługi drobnych napraw domowych dla starszych mieszkańców Sosnowca przez cały 2027 r. Kwota 60 000 zł. Oferty do 10.12.2026, godz. 9:00.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 60000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-10",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.um.sosnowiec.pl/a,565475,otwarty-konkurs-ofert-na-realizacje-zadania-pn-zlota-raczka-dla-seniora-w-miescie-sosnowiec.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "04.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP UM Sosnowiec, ogłoszenie do zarządzenia nr 606 (DOC) 2026-11-22",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sosnowiec",
-          "teryt": "2475011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
     {
       "id": "g_09df13f35f70a536",
       "title": "2.24 Zrównoważone korzystanie ze środowiska, Fundusze Europejskie dla Pomorza Zachodniego",
@@ -6698,13 +3031,13 @@
       "own_contribution": null,
       "deadline": "2026-12-11",
       "start_date": null,
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "pomoc_spoleczna"
       ],
       "source_url": "https://samorzad.gov.pl/web/powiat-dabrowski/ogloszenie---otwarty-konkurs-ofert",
       "collected_at": "2026-11-22",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-11",
       "thematic_areas": [
         "wspieranie rodziny i piecza zastępcza",
         "dzieci i młodzież"
@@ -6720,7 +3053,7 @@
       "max_project_duration": "2027",
       "own_contribution_required": true,
       "min_own_contribution": null,
-      "extraction_notes": "Uchwała 671/2026 z 19.11.2026; wsparcie; weryfikacja ręczna 2026-12-10: 2026-12-10: link do ogłoszenia przekierowuje (302) na stronę główną samorzad.gov.pl; na stronie Powiatu Dąbrowskiego (Współpraca z organizacjami) brak ogłoszenia – nie można potwierdzić naboru automatycznie; termin 11.12.2026 do ręcznego sprawdzenia (źródło: https://samorzad.gov.pl/web/powiat-dabrowski/wspolprace-z-organizacjami)",
+      "extraction_notes": "Uchwała 671/2026 z 19.11.2026; wsparcie; weryfikacja ręczna 2026-12-11: 2026-12-11: strona ogłoszenia ponownie dostępna (HTTP 200, bez przekierowania); ogłoszenie z 19.11.2026 (PDF, pdf_extracts/2026-12-11/dabrowski_ogl.txt): „Termin składania ofert upływa 11 grudnia 2026 r. o godz. 15.00” – status aktywny (źródło: https://samorzad.gov.pl/web/powiat-dabrowski/ogloszenie---otwarty-konkurs-ofert)",
       "voivodeship": [
         "malopolskie"
       ],
@@ -16949,7 +13282,7 @@
       "max_project_duration": "1.01.2027–31.12.2029",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-12-10: scalono z duplikatem g_528d62a4dc3339d0",
+      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-12-11: scalono z duplikatem g_528d62a4dc3339d0",
       "voivodeship": [
         "lubuskie"
       ],
@@ -22503,6 +18836,143 @@
       ]
     },
     {
+      "id": "g_25103c581ca71ab5",
+      "title": "Jasło: usługi opiekuńcze i specjalistyczne usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
+      "funder": "Burmistrz Miasta Jasła",
+      "source": "Urząd Miasta w Jaśle",
+      "source_name": "Urząd Miasta w Jaśle",
+      "description": "Konkurs Burmistrza Miasta Jasła na powierzenie w 2027 r. świadczenia usług opiekuńczych, w tym specjalistycznych, oraz specjalistycznych usług opiekuńczych dla dorosłych i dzieci z zaburzeniami psychicznymi w miejscu zamieszkania. Łącznie 2 327 600 zł (1 550 000, 747 600 i 30 000 zł na poszczególne rodzaje usług).",
+      "voivodeships": [
+        "podkarpackie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 1550000,
+      "amount_text": "2 327 600 zł łącznie (1 550 000 zł, 747 600 zł i 30 000 zł)",
+      "total_budget": 2327600,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-23",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://um.jaslo.pl/pl/ogloszenie-o-otwartym-konkursie-ofert-30/",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "osoby niepełnosprawne",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "01.01.2027–31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta w Jaśle, ogłoszenie ZPS.432.1.2026 z 2.12.2026 (PDF: pdf_extracts/2026-12-11/jaslo_e.txt); powierzenie; zadanie realizowane przez Centrum Usług Społecznych Miasta Jasła; oferty elektronicznie do 23.12.2026; rozstrzygnięcie do 30.12.2026",
+      "voivodeship": [
+        "podkarpackie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2 327 600 zł łącznie (1 550 000 zł, 747 600 zł i 30 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jasło",
+          "teryt": "1805011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "18"
+      ]
+    },
+    {
+      "id": "g_59fdf71fbfd8d82e",
+      "title": "Rzepin: wspieranie i upowszechnianie sportu w 2027 r. (9 zadań)",
+      "funder": "Burmistrz Rzepina",
+      "source": "Urząd Miejski w Rzepinie",
+      "source_name": "Urząd Miejski w Rzepinie",
+      "description": "Konkurs Burmistrza Rzepina (zarządzenie nr RO.0050.84.2026) na wsparcie w 2027 r. szkolenia i rozgrywek sportowych w mieście Rzepin i miejscowościach gminy: piłka nożna, piłka ręczna, podnoszenie ciężarów, sporty wrotkarskie i piłka siatkowa. Łącznie 717 000 zł na 9 zadań; przy ocenie brane są pod uwagę środki pozabudżetowe w wysokości min. 5% dotacji.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe działające na terenie Gminy Rzepin (uchwała Rady Miejskiej w Rzepinie nr VI/46/2011 o finansowaniu sportu)"
+      ],
+      "amount_min": null,
+      "amount_max": 416000,
+      "amount_text": "717 000 zł łącznie (416 000, 18 000, 61 000, 50 000, 50 000, 40 000, 18 000, 25 000 i 39 000 zł na poszczególne zadania)",
+      "total_budget": 717000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-23",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.rzepin.pl/PL/3006/3316/Zarzadzenie_Burmistrza_Rzepina_w_sprawie_ogloszenia_konkursu_ofert_na_realizacje_w_formie_wsparcia_zadan_z_zakresu_sportu_na_rok_2027/k/",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027 (nie dłużej niż do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "BIP Rzepina, aktualność z 10.12.2026 z zarządzeniem nr RO.0050.84.2026 Burmistrza Rzepina z 10.12.2026 (PDF, pdf_extracts/2026-12-11/rzepin_sport_zarz.txt); tryb uchwały o finansowaniu rozwoju sportu (wsparcie); kryterium: środki pozabudżetowe min. 5% uzyskanej dotacji; oferty w sekretariacie Urzędu Miejskiego do 23.12.2026 (data wpływu); rozstrzygnięcie w ciągu 5 dni roboczych",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "717 000 zł łącznie (416 000, 18 000, 61 000, 50 000, 50 000, 40 000, 18 000, 25 000 i 39 000 zł na poszczególne zadania)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Rzepin",
+          "teryt": "0805043"
+        }
+      ],
+      "voivodeship_teryt": [
+        "08"
+      ]
+    },
+    {
       "id": "g_bb06e3a47ff15e60",
       "title": "Sopot: koty wolno żyjące oraz punkt użyczania sprzętu rehabilitacyjnego – konkurs 2027",
       "funder": "Prezydent Miasta Sopotu",
@@ -23329,6 +19799,139 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_d249b3df9738ecdb",
+      "title": "Jasło: jeden gorący posiłek dziennie dla osób potrzebujących w 2027 r.",
+      "funder": "Burmistrz Miasta Jasła",
+      "source": "Urząd Miasta w Jaśle",
+      "source_name": "Urząd Miasta w Jaśle",
+      "description": "Konkurs Burmistrza Miasta Jasła na zapewnienie w 2027 r. jednego gorącego posiłku dziennie osobom, które nie mogą go sobie zapewnić, w szczególności wskazanym przez Centrum Usług Społecznych Miasta Jasła oraz bezdomnym ze schroniska. Na zadanie przeznaczono 215 000 zł.",
+      "voivodeships": [
+        "podkarpackie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "215 000 zł",
+      "total_budget": 215000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-28",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://um.jaslo.pl/pl/ogloszenia-burmistrza-miasta-jasla-o-otwartym-konkursie-ofert-na-realizacje-zadania-publicznego-dotowanego-z-budzetu-miasta-jasla-w-2027-roku/",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym",
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta w Jaśle, ogłoszenie z 7.12.2026 (WP.8122.4.2026, PDF: pdf_extracts/2026-12-11/jaslo_posilek.txt); oferty wyłącznie elektronicznie do 28.12.2026 godz. 23:59",
+      "voivodeship": [
+        "podkarpackie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "215 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jasło",
+          "teryt": "1805011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "18"
+      ]
+    },
+    {
+      "id": "g_1e89f0db611164d1",
+      "title": "Jasło: schronienie w schronisku dla bezdomnych mężczyzn i ogrzewalni w latach 2027–2029",
+      "funder": "Burmistrz Miasta Jasła",
+      "source": "Urząd Miasta w Jaśle",
+      "source_name": "Urząd Miasta w Jaśle",
+      "description": "Konkurs Burmistrza Miasta Jasła na udzielanie w latach 2027–2029 schronienia osobom bezdomnym poprzez tymczasowe miejsca w schronisku dla bezdomnych mężczyzn oraz w ogrzewalni. Na zadanie przeznaczono po 450 000 zł rocznie (łącznie 1 350 000 zł), w formie powierzenia lub wsparcia.",
+      "voivodeships": [
+        "podkarpackie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 350 000 zł łącznie (450 000 zł w każdym roku 2027–2029)",
+      "total_budget": 1350000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-28",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://um.jaslo.pl/pl/ogloszenia-burmistrza-miasta-jasla-o-otwartym-konkursie-ofert-na-realizacje-zadania-publicznego-dotowanego-z-budzetu-miasta-jasla-w-latach-2027-2029/",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "01.01.2027–31.12.2029",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta w Jaśle, ogłoszenie z 7.12.2026 (WP.8122.5.2026, PDF: pdf_extracts/2026-12-11/jaslo_schr.txt); powierzenie lub wsparcie; oferty wyłącznie elektronicznie do 28.12.2026 godz. 23:59",
+      "voivodeship": [
+        "podkarpackie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 350 000 zł łącznie (450 000 zł w każdym roku 2027–2029)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jasło",
+          "teryt": "1805011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -26698,6 +23301,75 @@
       ]
     },
     {
+      "id": "g_06cef549a134dd1c",
+      "title": "Jasło: placówka wsparcia dziennego w formie opiekuńczej w latach 2027–2029",
+      "funder": "Burmistrz Miasta Jasła",
+      "source": "Urząd Miasta w Jaśle",
+      "source_name": "Urząd Miasta w Jaśle",
+      "description": "Konkurs Burmistrza Miasta Jasła na prowadzenie w latach 2027–2029 placówki wsparcia dziennego w formie opiekuńczej dla dzieci z Jasła, w ramach miejskiego programu profilaktyki i rozwiązywania problemów alkoholowych. Łącznie 780 000 zł (po 260 000 zł rocznie), zlecenie w formie wsparcia.",
+      "voivodeships": [
+        "podkarpackie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "780 000 zł łącznie (260 000 zł w każdym roku 2027–2029)",
+      "total_budget": 780000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy (możliwe zastąpienie środkami finansowymi)",
+      "deadline": "2026-12-30",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://um.jaslo.pl/pl/ogloszenie-o-otwartym-konkursie-ofert-na-realizacje-zadania-z-zakresu-wspierania-rodziny-i-systemu-pieczy-zastepczej-w-latach-2027-2029/",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież",
+        "przeciwdziałanie uzależnieniom i patologiom"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "01.01.2027–31.12.2029",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miasta w Jaśle, ogłoszenie z 8.12.2026 (WP.524.5.10.2026 z 7.12.2026, PDF: pdf_extracts/2026-12-11/jaslo_piecza_pdf.txt); wsparcie; oferty wyłącznie elektronicznie do 30.12.2026 godz. 23:59; wybór realizatorów do 7.01.2027",
+      "voivodeship": [
+        "podkarpackie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "780 000 zł łącznie (260 000 zł w każdym roku 2027–2029)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jasło",
+          "teryt": "1805011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "18"
+      ]
+    },
+    {
       "id": "g_fa9431b51c991072",
       "title": "Konin: organizacja imprez kulturalnych dla mieszkańców w 2027 r.",
       "funder": "Prezydent Miasta Konina",
@@ -27842,6 +24514,149 @@
       "locality": [],
       "voivodeship_teryt": [
         "20"
+      ]
+    },
+    {
+      "id": "g_51750d80d320a9a3",
+      "title": "Jędrzejów: wspieranie kultury fizycznej i sportu w 2027 r.",
+      "funder": "Burmistrz Miasta Jędrzejowa",
+      "source": "Urząd Miejski w Jędrzejowie",
+      "source_name": "Urząd Miejski w Jędrzejowie",
+      "description": "Konkurs Burmistrza Miasta Jędrzejowa na wsparcie w 2027 r. szkolenia i zajęć sportowych, udziału w zawodach i rozgrywkach oraz organizacji wydarzeń sportowych i rekreacyjnych dla mieszkańców Gminy Jędrzejów. Na dotacje przeznaczono 930 000 zł; wymagany jest wkład osobowy lub rzeczowy (bez minimalnego progu procentowego).",
+      "voivodeships": [
+        "swietokrzyskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "930 000 zł łącznie",
+      "total_budget": 930000,
+      "currency": "PLN",
+      "own_contribution": "wkład osobowy lub rzeczowy, który można zastąpić środkami finansowymi; brak minimalnego procentu",
+      "deadline": "2026-12-31",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://jedrzejow.eu/aktualnosci/konkurs-ofert-na-rok-2027-sport.html",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027 (od zawarcia umowy, nie później niż do 31.12.2027)",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu Miejskiego w Jędrzejowie, ogłoszenie z 8.12.2026 (pdf_extracts/2026-12-11/jedrzejow_sport.txt); wsparcie; oferty w zamkniętej kopercie w sekretariacie lub pocztą do 31.12.2026 godz. 12:00 (data wpływu); wybór ofert do 15.01.2027; nie obejmuje zadań inwestycyjnych",
+      "voivodeship": [
+        "swietokrzyskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "930 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jędrzejów",
+          "teryt": "2602023"
+        }
+      ],
+      "voivodeship_teryt": [
+        "26"
+      ]
+    },
+    {
+      "id": "g_a38abab2f63b6d0c",
+      "title": "Kosakowo: otwarty konkurs ofert dla organizacji pozarządowych na 2027 r. (edukacja, zdrowie, kultura, sport)",
+      "funder": "Wójt Gminy Kosakowo",
+      "source": "Urząd Gminy Kosakowo",
+      "source_name": "Urząd Gminy Kosakowo",
+      "description": "Konkurs Wójta Gminy Kosakowo (zarządzenie nr 132/2026) na realizację w 2027 r. lokalnych zadań z zakresu edukacji i wychowania, wspierania rodziny, ochrony i promocji zdrowia, kultury i dziedzictwa narodowego oraz kultury fizycznej. Na zadania przeznaczono łącznie 850 000 zł.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "850 000 zł łącznie",
+      "total_budget": 850000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-31",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "edukacja",
+        "kultura",
+        "sport",
+        "inne"
+      ],
+      "source_url": "https://gminakosakowo.pl/aktualnosci/otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-przez-organizacje-pozarzadowe-w-2027-roku",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "nauka, edukacja, oświata i wychowanie",
+        "wspieranie rodziny i piecza zastępcza",
+        "ochrona i promocja zdrowia",
+        "kultura, sztuka, dziedzictwo narodowe",
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Kosakowo, aktualność z 10.12.2026 o zarządzeniu nr 132/2026 Wójta Gminy Kosakowo (pdf_extracts/2026-12-11/kosakowo.txt); szczegóły i formularze w BIP Gminy Kosakowo (zakładka Stowarzyszenia); oferty do 31.12.2026 przez elektroniczny generator ofert albo w Biurze Obsługi Interesanta Urzędu Gminy; rozstrzygnięcie do 29.01.2027",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "850 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Kosakowo",
+          "teryt": "2211052"
+        }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
@@ -32462,6 +29277,75 @@
       ],
       "voivodeship_teryt": [
         "22"
+      ]
+    },
+    {
+      "id": "g_6819fcd5c65e3ac3",
+      "title": "Pawłowiczki: rehabilitacja społeczna i zawodowa mieszkańców gminy w 2027 r.",
+      "funder": "Wójt Gminy Pawłowiczki",
+      "source": "Urząd Gminy Pawłowiczki",
+      "source_name": "Urząd Gminy Pawłowiczki",
+      "description": "Konkurs Wójta Gminy Pawłowiczki na powierzenie w 2027 r. zadania z ochrony i promocji zdrowia: rehabilitacji osób starszych, z niepełnosprawnościami i przewlekle chorych z gminy, w tym zabiegów i wypożyczania sprzętu rehabilitacyjnego. Na zadanie przeznaczono 250 000 zł; gmina użyczy lokal w Pawłowiczkach.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "250 000 zł",
+      "total_budget": 250000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": null,
+      "start_date": null,
+      "status": "do_weryfikacji",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://bip.pawlowiczki.pl/1555/ogloszenie-wojta-gminy-pawlowiczki-o-otwartym-konkursie-ofert-na-realizacje-zadania-publicznego-w-2027-roku.html",
+      "collected_at": "2026-12-11",
+      "last_checked": "2026-12-11",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia",
+        "osoby niepełnosprawne",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Gminy Pawłowiczki, ogłoszenie z 10.12.2026 (PDF „OGŁOSZENIE o konkursie REHABILITACJA 2027”, pdf_extracts/2026-12-11/pawlowiczki_pdf.txt); powierzenie; w ogłoszeniu termin składania ofert podano jako „31 grudnia 2027 r. godz. 15,00”, co jest niespójne z okresem realizacji zadania (do 31.12.2027) – termin do potwierdzenia w Urzędzie Gminy, pole deadline puste",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "250 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Pawłowiczki",
+          "teryt": "1603042"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
