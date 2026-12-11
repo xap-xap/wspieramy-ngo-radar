@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-07T18:59:42+01:00",
-  "generated_at": "2026-12-07T18:59:42+01:00",
-  "count": 5,
+  "last_updated": "2026-12-11T06:15:00+01:00",
+  "generated_at": "2026-12-11T06:15:00+01:00",
+  "count": 6,
   "typy": [
     "wykaz",
     "przepis",
@@ -96,6 +96,20 @@
       },
       "newsletter": "NGO bez paniki: „Kampania 1,5% bez spamu: harmonogram od wykazu NIW (15 grudnia) do 30 kwietnia i gotowe teksty dla darczyńców”",
       "dodano": "2026-12-07T18:59:42+01:00"
+    },
+    {
+      "id": "2026-12-10-wykaz-grudniowa-aktualizacja-za-2025",
+      "data_publikacji": "2026-12-10",
+      "typ": "wykaz",
+      "tytul": "Grudniowa aktualizacja wykazu OPP 1,5% za 2025 rok: z 9 591 do 9 580 organizacji",
+      "opis": "NIW zaktualizował 8 grudnia 2026 roku wykaz uprawnionych do 1,5% za 2025 rok (rozliczenie w 2026), a komunikat ukazał się 10 grudnia. Z wykazu według stanu na 16 listopada usunięto 11 organizacji: sześć postawionych w stan likwidacji, cztery bez statusu OPP w KRS i jedną wykreśloną z KRS. Po zmianie w wykazie jest 9 580 OPP. Nowy wykaz na rozliczenia w 2027 roku NIW ma opublikować do 15 grudnia 2026.",
+      "termin": null,
+      "kogo_dotyczy": "OPP z wykazu za 2025 rok oraz darczyńcy 1,5% sprawdzający organizację",
+      "source_url": "https://niw.gov.pl/grudniowa-aktualizacja-wykazu-opp-15-za-2025-rok/",
+      "ramka": "Grudniowa aktualizacja wykazu OPP za 2025 rok (8.12.2026): NIW usunął 11 organizacji, w wykazie zostało 9 580 OPP. To nadal wykaz obowiązujący w rozliczeniach 2026 roku. Wykaz na rozliczenia w 2027 roku NIW opublikuje do 15 grudnia 2026.",
+      "straznik": null,
+      "newsletter": "NGO bez paniki: „Wykaz OPP na 2027 tuż-tuż: jak sprawdzić, czy Twoja organizacja w nim będzie”",
+      "dodano": "2026-12-11T06:15:00+01:00"
     }
   ]
 }
