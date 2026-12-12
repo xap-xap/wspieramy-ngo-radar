@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-11T06:15:00+01:00",
-  "generated_at": "2026-12-11T06:15:00+01:00",
-  "count": 6,
+  "last_updated": "2026-12-12T06:20:00+01:00",
+  "generated_at": "2026-12-12T06:20:00+01:00",
+  "count": 7,
   "typy": [
     "wykaz",
     "przepis",
@@ -16,11 +16,11 @@
       "data_publikacji": "2026-11-17",
       "typ": "termin",
       "tytul": "Do 15 grudnia 2026 NIW ma opublikować wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027)",
-      "opis": "Dyrektor NIW-CRSO tworzy wykaz organizacji uprawnionych do 1,5% podatku na podstawie danych z KRS według stanu na 30 listopada i publikuje go najpóźniej 15 grudnia. Według strony NIW (stan na 7 grudnia 2026) na stronie jest nadal wykaz za 2025 rok, zaktualizowany 16 listopada 2026, więc nowego wykazu jeszcze nie ma. W 2025 roku wykaz ukazał się 10 grudnia. Do wykazu trafiają OPP, które w terminie zamieściły sprawozdania i nie mają w KRS wpisu o likwidacji ani upadłości.",
+      "opis": "Dyrektor NIW-CRSO tworzy wykaz organizacji uprawnionych do 1,5% podatku na podstawie danych z KRS według stanu na 30 listopada i publikuje go najpóźniej 15 grudnia. Termin został dotrzymany: NIW opublikował wykaz za 2026 rok 11 grudnia 2026 roku. Do wykazu trafiają OPP, które w terminie zamieściły sprawozdania i nie mają w KRS wpisu o likwidacji ani upadłości.",
       "termin": "2026-12-15",
       "kogo_dotyczy": "OPP oraz podatnicy PIT, którzy w 2027 r. będą wybierać organizację do przekazania 1,5% podatku za 2026 rok",
       "source_url": "https://niw.gov.pl/opp/wykaz-opp/",
-      "ramka": "Wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027) NIW publikuje najpóźniej do 15 grudnia 2026. Na dziś (7.12.2026) na stronie NIW jest jeszcze wykaz za 2025 rok. Sprawdź swoją organizację po publikacji nowego wykazu i po jego miesięcznych aktualizacjach.",
+      "ramka": "Wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027) NIW opublikował 11 grudnia 2026, przed ustawowym terminem 15 grudnia. Sprawdź swoją organizację na niw.gov.pl/opp/wykaz-opp/.",
       "straznik": {
         "data": "2026-12-15",
         "tytul": "Ostatni dzień na publikację wykazu OPP 1,5% za 2026 rok",
@@ -110,6 +110,20 @@
       "straznik": null,
       "newsletter": "NGO bez paniki: „Wykaz OPP na 2027 tuż-tuż: jak sprawdzić, czy Twoja organizacja w nim będzie”",
       "dodano": "2026-12-11T06:15:00+01:00"
+    },
+    {
+      "id": "2026-12-11-wykaz-wykaz-opp-za-2026-w-2027",
+      "data_publikacji": "2026-12-11",
+      "typ": "wykaz",
+      "tytul": "NIW opublikował wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027): 9 827 organizacji",
+      "opis": "Dyrektor NIW-CRSO opublikował 11 grudnia 2026 roku nowy wykaz organizacji pożytku publicznego, którym w 2027 roku można przekazać 1,5% podatku za 2026 rok. W wykazie jest 9 827 organizacji ze statusem OPP na 30 listopada 2026, bez wpisu w KRS o likwidacji lub upadłości, które zamieściły sprawozdania za 2025 rok w terminie albo wykazały, że spóźnienie nastąpiło bez ich winy. NIW będzie wykaz aktualizował raz w miesiącu.",
+      "termin": null,
+      "kogo_dotyczy": "OPP oraz podatnicy PIT, którzy w 2027 r. będą przekazywać 1,5% podatku za 2026 rok",
+      "source_url": "https://niw.gov.pl/wykaz-opp-15-za-2026-rok-w-2027-roku/",
+      "ramka": "Od 11 grudnia 2026 obowiązuje nowy wykaz OPP uprawnionych do 1,5% za 2026 rok (rozliczenie w 2027): NIW wpisał do niego 9 827 organizacji. Sprawdź swoją organizację po numerze KRS na niw.gov.pl/opp/wykaz-opp/. Wykaz jest aktualizowany raz w miesiącu.",
+      "straznik": null,
+      "newsletter": "NGO bez paniki: „Nowy wykaz OPP na 2027 już jest: sprawdź w 2 minuty, czy Twoja organizacja może liczyć na 1,5%”",
+      "dodano": "2026-12-12T06:20:00+01:00"
     }
   ]
 }
