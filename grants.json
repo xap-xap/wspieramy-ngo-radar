@@ -1,8 +1,8 @@
 {
   "schema_version": "2.3.0",
-  "last_updated": "2026-12-15T05:58:19+01:00",
-  "generated_at": "2026-12-15T05:58:19+01:00",
-  "count": 292,
+  "last_updated": "2026-12-16T06:11:13+01:00",
+  "generated_at": "2026-12-16T06:11:13+01:00",
+  "count": 305,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,1612 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_1ab7104fcfce0cee",
-      "title": "Akademia rodziców nastolatka 2027–2028 (Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd m.st. Warszawy",
-      "source_name": "Urząd m.st. Warszawy",
-      "description": "Dotacja na program rozwijający kompetencje rodziców i opiekunów nastolatków w budowaniu relacji z dziećmi, wynikający z warszawskiej polityki młodzieżowej. Kwota 320 000 zł; realizacja 1.02.2027–31.12.2028. Oferty do 15.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 320000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/zarzadzenie-1802-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "rodzina i prawa dziecka",
-        "nauka, edukacja, oświata i wychowanie",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "rodziny",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.02.2027–31.12.2028",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; zarządzenie Prezydenta m.st. Warszawy nr 1802/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_19fd9cdf16bd41d8",
-      "title": "Bochnia: udzielenie schronienia osobom bezdomnym w 2027 r.",
-      "funder": "Gmina Miasta Bochnia",
-      "source": "Urząd Miasta Bochnia",
-      "source_name": "Urząd Miasta Bochnia",
-      "description": "Konkurs Burmistrza Miasta Bochnia na realizację w 2027 r. zadania z zakresu pomocy społecznej polegającego na udzielaniu schronienia osobom bezdomnym. Mogą startować organizacje pozarządowe działające statutowo w tej dziedzinie.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 120 000 zł",
-      "total_budget": 120000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bochnia.eu/mieszkaniec/organizacje-pozarzadowe/konkursy-ofert/konkursy-2026/",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027 r.",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Strona Urzędu Miasta Bochnia (Konkursy ofert), zarządzenie nr 241/26 Burmistrza Miasta Bochnia z 23.11.2026 i regulamin konkursu (pdftotext, pdf_extracts/2026-12-01/bochnia_zarz.txt, bochnia_zal.txt); oferty papierowe do 15.12.2026 (decyduje data wpływu)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 120 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Bochnia",
-          "teryt": "1201011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_c85a3bbe8c330d5d",
-      "title": "Elbląg: dom dla matek z małoletnimi dziećmi i kobiet w ciąży z interwencją kryzysową (2027–2030)",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Czteroletni konkurs Miasta Elbląga na prowadzenie ośrodka wsparcia – domu dla matek z małoletnimi dziećmi i kobiet w ciąży, realizującego też zadania interwencji kryzysowej. Zadanie może być powierzone lub wsparte; budżet to 340 tys. zł rocznie.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "1 360 000 zł w latach 2027–2030 (340 000 zł rocznie)",
-      "total_budget": 1360000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11525/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-powierzenie-lub-wsparcie-realizacji-zadania-z-zakresu-pomocy-spolecznej-pn-prowadzenie-osrodka-wsparcia-domu-dla-matek-z-maloletnimi-dziecmi-i-kobiet-w-ciazy-realizujacego-rowniez-zadania-z-zakresu-interwencji-kryzysowej",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "rodzina i prawa dziecka"
-      ],
-      "target_groups": [
-        "kobiety",
-        "rodziny",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2030",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11525.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); forma powierzenia lub wsparcia; ogłoszenie nie określa minimalnego wkładu własnego; uprawnieni: organizacje z działalnością statutową w dziedzinie pomocy społecznej",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "1 360 000 zł w latach 2027–2030 (340 000 zł rocznie)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_5f4deecbf74d6288",
-      "title": "Elbląg: działania profilaktyczne i wspierające dla osób utrzymujących abstynencję w 2027 r.",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Konkurs Miasta Elbląga na wsparcie w 2027 r. działań profilaktycznych i wspierających dla osób utrzymujących abstynencję. Mogą startować organizacje działające statutowo w obszarze przeciwdziałania uzależnieniom.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "50 000 zł (2027)",
-      "total_budget": 50000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11521/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-przeciwdzialania-uzaleznieniom-i-patologiom-spolecznym-pn-dzialania-profilaktyczne-i-wspierajace-dla-osob-utrzymujacych-abstynencje",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11521.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje z działalnością statutową w dziedzinie przeciwdziałania uzależnieniom i patologiom społecznym",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "50 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_0138204859299c57",
-      "title": "Elbląg: posiłki dla osób bezdomnych, w tym z problemem alkoholowym (I–IV 2027)",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Miasto Elbląg dofinansuje wydawanie posiłków osobom bezdomnym, w tym z problemem alkoholowym, w okresie od stycznia do połowy kwietnia 2027 r. Wymagany wkład własny min. 20%.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "78 000 zł (2027)",
-      "total_budget": 78000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11526/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-przeciwdzialania-uzaleznieniom-i-patologiom-spolecznym-pn-posilki-dla-osob-bezdomnych-w-tym-dla-osob-z-problemem-alkoholowym",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "pomoc społeczna",
-        "działalność charytatywna"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności",
-        "osoby uzależnione i zagrożone uzależnieniem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–15.04.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11526.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje z działalnością statutową w dziedzinie przeciwdziałania uzależnieniom i patologiom społecznym",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "78 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_6af787c541846d75",
-      "title": "Elbląg: punkt konsultacyjno-informacyjny i programy dla osób uzależnionych i ich rodzin w 2027 r.",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Miasto Elbląg wesprze prowadzenie punktu konsultacyjno-informacyjnego (wsparcie psychologiczno-pedagogiczne i edukacyjne) oraz programy profilaktyczne, terapeutyczne i rehabilitacyjne dla osób uzależnionych, współuzależnionych i ich rodzin.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "150 000 zł (2027)",
-      "total_budget": 150000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11530/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-przeciwdzialania-uzaleznieniom-i-patologiom-spolecznym-pn-prowadzenie-punktu-konsultacyjno-informacyjnego-jako-wsparcia-psychologiczno-pedagogicznego-i-edukacyjnego-oraz-realizacja-programow-profilaktycznych-terapeutycznych-i-rehabilitacyjnych-dla-osob-uzaleznionych-wspoluzaleznionych-i-ich-rodzin",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11530.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje pozarządowe z działalnością statutową w dziedzinie przeciwdziałania uzależnieniom",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "150 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_ef8e1888af5aa513",
-      "title": "Elbląg: reintegracja społeczno-zawodowa osób zagrożonych wykluczeniem w 2027 r.",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Miasto Elbląg wesprze w 2027 r. działania na rzecz reintegracji społecznej i zawodowej osób zagrożonych wykluczeniem społecznym. Konkurs skierowany do organizacji działających statutowo w tym obszarze.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "100 000 zł (2027)",
-      "total_budget": 100000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11523/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-dzialalnosci-na-rzecz-integracji-i-reintegracji-zawodowej-i-spolecznej-osob-zagrozonych-wykluczeniem-spolecznym-pn-dzialania-z-zakresu-reintegracji-spoleczno-zawodowej-osob-zagrozonych-wykluczeniem-spolecznym",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "integracja osób zagrożonych wykluczeniem",
-        "aktywizacja zawodowa"
-      ],
-      "target_groups": [
-        "osoby zagrożone wykluczeniem społecznym"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11523.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje z działalnością statutową w dziedzinie integracji i reintegracji zawodowej i społecznej",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "100 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_0e86f2e8515f737c",
-      "title": "Elbląg: wsparcie specjalistyczne dla rodzin w kryzysie w 2027 r.",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Konkurs Miasta Elbląga na specjalistyczne wsparcie rodzin w kryzysie w 2027 r., realizowane w ramach przeciwdziałania uzależnieniom i patologiom społecznym. Wymagany wkład własny min. 20%.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "50 000 zł (2027)",
-      "total_budget": 50000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11527/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-przeciwdzialania-uzaleznieniom-i-patologiom-spolecznym-pn-wsparcie-specjalistyczne-dla-rodzin-w-kryzysie",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "rodzina i prawa dziecka"
-      ],
-      "target_groups": [
-        "rodziny",
-        "osoby uzależnione i zagrożone uzależnieniem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11527.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje pozarządowe z działalnością statutową w dziedzinie przeciwdziałania uzależnieniom",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "50 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_14aacb78f619d54b",
-      "title": "Elbląg: zapobieganie ubóstwu i wsparcie dystrybucji żywności w 2027 r.",
-      "funder": "Miasto Elbląg",
-      "source": "Urząd Miejski w Elblągu",
-      "source_name": "Urząd Miejski w Elblągu",
-      "description": "Miasto Elbląg dofinansuje w 2027 r. działania organizacji związane z dystrybucją żywności dla najuboższych mieszkańców. Przewidziano jednego realizatora; wymagany wkład własny co najmniej 20%.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "80 000 zł (2027)",
-      "total_budget": 80000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny min. 20% całkowitej kwoty zadania (wkład rzeczowy/osobowy może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.elblag.eu/artykul/98/11520/prezydent-miasta-elblaga-oglasza-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-pomocy-spolecznej-w-tym-pomocy-rodzinom-i-osobom-w-trudnej-sytuacji-zyciowej-oraz-wyrownywania-szans-tych-rodzin-i-osob-pn-zapobieganie-zjawisku-ubostwa-i-wsparcie-dystrybucji-zywnosci",
-      "collected_at": "2026-11-25",
-      "last_checked": "2026-11-25",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "działalność charytatywna"
-      ],
-      "target_groups": [
-        "osoby zagrożone wykluczeniem społecznym",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "Ogłoszenie Prezydenta Miasta Elbląga w BIP (strona + PDF ogłoszenia, pdftotext → pdf_extracts/2026-11-25/elblag_11520.txt); forma wsparcia; termin składania ofert 15.12.2026 (generator ofert lub papierowo w Urzędzie Miejskim); uprawnieni: organizacje prowadzące działalność statutową w zakresie pomocy społecznej",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "80 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Elbląg",
-          "teryt": "2861011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_a0bc44d1f5e10d84",
-      "title": "Gliwice: prowadzenie placówek wsparcia dziennego dla dzieci i młodzieży w latach 2027–2029",
-      "funder": "Prezydent Miasta Gliwice",
-      "source": "Urząd Miejski w Gliwicach",
-      "source_name": "Urząd Miejski w Gliwicach",
-      "description": "Konkurs Prezydenta Miasta Gliwice na prowadzenie w latach 2027–2029 placówek wsparcia dziennego (opiekuńczych lub specjalistycznych) dla dzieci i młodzieży, w tym w dwóch lokalach miejskich. Na zadanie przeznaczono 1 170 000 zł w 2027 r., 1 287 000 zł w 2028 r. i 1 415 700 zł w 2029 r.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "3 872 700 zł łącznie (1 170 000 zł w 2027, 1 287 000 zł w 2028, 1 415 700 zł w 2029)",
-      "total_budget": 3872700,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.gliwice.eu/otwarty-konkurs-ofert-na-realizacje-w-latach-2027-2029-zadan-publicznych-w-dziedzinie-przeciwdzialania-uzaleznieniom-i-patologiom-spolecznym-prowadzenie-placowek-wsparcia-dziennego-dla-dzieci-i-mlodziezy",
-      "collected_at": "2026-12-14",
-      "last_checked": "2026-12-14",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027–2029",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Urzędu Miejskiego w Gliwicach, PDF ogłoszenia (pdf_extracts/2026-12-14/gl_pwd_pdf.txt); oferty do 15.12.2026 przez generator eNGO; zajęcia min. 3 razy w tygodniu po 3 godziny; lokale miejskie na podstawie umowy użyczenia",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "3 872 700 zł łącznie (1 170 000 zł w 2027, 1 287 000 zł w 2028, 1 415 700 zł w 2029)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gliwice",
-          "teryt": "2466011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_ec91158c997a4e45",
-      "title": "Kościerzyna: schronienie dla osób bezdomnych, w tym schronisko z usługami opiekuńczymi (2027)",
-      "funder": "Burmistrz Miasta Kościerzyna",
-      "source": "Urząd Miasta Kościerzyna",
-      "source_name": "Urząd Miasta Kościerzyna",
-      "description": "Konkurs na zapewnienie w 2027 r. schronienia z wyżywieniem osobom bezdomnym (kobietom i mężczyznom) z Kościerzyny – w schronisku dla osób bezdomnych oraz w schronisku z usługami opiekuńczymi. Zadanie podzielono na dwie części; można złożyć ofertę na jedną lub obie. Łączna kwota na 2027 r. to 580 350 zł, a płatność zależy od faktycznej liczby osób korzystających ze schroniska. Oferty w formie papierowej składa się w MOPS w Kościerzynie (ul. Brzechwy 5) osobiście lub pocztą – liczy się data wpływu; termin: 15.12.2026, godz. 9:00.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 580350,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.koscierzyna.gda.pl/?bip=2&cid=534&id=1974",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "integracja osób zagrożonych wykluczeniem"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Zarządzenie nr 0050.194.2026 z 18.11.2026; schroniska muszą spełniać standardy z rozporządzenia z 27.04.2018.",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kościerzyna",
-          "teryt": "2206011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_b4a7e32d8d517ecb",
-      "title": "Mielec: dom dziennego pobytu dla 40 osób starszych przy ul. Sitki 5 w 2027 r.",
-      "funder": "Gmina Miejska Mielec",
-      "source": "Urząd Miejski w Mielcu",
-      "source_name": "Urząd Miejski w Mielcu",
-      "description": "Miasto Mielec wesprze w 2027 r. prowadzenie domu dziennego pobytu dla 40 seniorów (emerytów i rencistów) przy ul. Sitki 5. Organizacja musi mieć doświadczenie w podobnych zadaniach i wnieść co najmniej 10% wkładu własnego.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "300 000 zł (2027, planowane)",
-      "total_budget": 300000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny osobowy lub rzeczowy min. 10% kosztu zadania (może być zastąpiony finansowym); dotacja do 90% kosztu",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://mielec.bip.gov.pl/ogloszenia-konkursow-ofert/1432632_og-oszenie-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-11-26",
-      "last_checked": "2026-11-26",
-      "thematic_areas": [
-        "seniorzy (osoby w wieku emerytalnym)",
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "Zarządzenie nr 1185/2026 Prezydenta Miasta Mielca z 24.11.2026 (strona BIP + PDF, pdftotext → pdf_extracts/2026-11-26/mielec_fobj2388701.txt); forma wsparcia; termin składania ofert 15.12.2026; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "300 000 zł (2027, planowane)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Mielec",
-          "teryt": "1811011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_21a72a107bed7f66",
-      "title": "Mielec: jeden gorący posiłek dziennie dla potrzebujących mieszkańców w 2027 r. (2 punkty)",
-      "funder": "Gmina Miejska Mielec",
-      "source": "Urząd Miejski w Mielcu",
-      "source_name": "Urząd Miejski w Mielcu",
-      "description": "Konkurs Prezydenta Miasta Mielca na powierzenie w 2027 r. wydawania jednego gorącego posiłku dziennie osobom, które nie mogą go sobie zapewnić. Przewidziano dwa punkty wydawania posiłków obsługujące różne osiedla miasta.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "punkt 1: 40 560 zł; punkt 2: 60 840 zł (2027)",
-      "total_budget": 101400,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://mielec.bip.gov.pl/ogloszenia-konkursow-ofert/og-oszenie-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-11-26",
-      "last_checked": "2026-11-26",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "działalność charytatywna"
-      ],
-      "target_groups": [
-        "osoby zagrożone wykluczeniem społecznym",
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Zarządzenie nr 1182/2026 Prezydenta Miasta Mielca z 23.11.2026 (strona BIP + PDF, pdftotext → pdf_extracts/2026-11-26/mielec_fobj2388682.txt); forma powierzenia; termin składania ofert 15.12.2026; dotacja rozliczana wg liczby wydanych posiłków",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "punkt 1: 40 560 zł; punkt 2: 60 840 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Mielec",
-          "teryt": "1811011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_8fae049a76947c2c",
-      "title": "Mielec: schronisko, schronisko z usługami opiekuńczymi, noclegownia i ogrzewalnia dla osób bezdomnych (I–VI 2027)",
-      "funder": "Gmina Miejska Mielec",
-      "source": "Urząd Miejski w Mielcu",
-      "source_name": "Urząd Miejski w Mielcu",
-      "description": "Konkurs Miasta Mielca na wsparcie w pierwszym półroczu 2027 r. schronienia dla bezdomnych mieszkańców w lokalu przy ul. Sandomierskiej 19 (schronisko, schronisko z usługami opiekuńczymi, noclegownia, ogrzewalnia). Placówka musi być wpisana do rejestru wojewody i spełniać standardy z rozporządzenia; wymagany wkład własny min. 10%.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "350 000 zł (I–VI 2027)",
-      "total_budget": 350000,
-      "currency": "PLN",
-      "own_contribution": "wkład własny osobowy lub rzeczowy min. 10% kosztu zadania (może być zastąpiony finansowym); dotacja do 90% kosztu",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://mielec.bip.gov.pl/ogloszenia-konkursow-ofert/1432634_og-oszenie-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-11-26",
-      "last_checked": "2026-11-26",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "potrzeby mieszkaniowe"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–30.06.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "Zarządzenie nr 1186/2026 Prezydenta Miasta Mielca z 24.11.2026 (strona BIP + PDF, pdftotext → pdf_extracts/2026-11-26/mielec_fobj2388706.txt); forma wsparcia; termin składania ofert 15.12.2026; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "350 000 zł (I–VI 2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Mielec",
-          "teryt": "1811011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_9262b208c8b9a67e",
-      "title": "Mielec: trzy placówki wsparcia dziennego dla dzieci i młodzieży (I–VI 2027)",
-      "funder": "Gmina Miejska Mielec",
-      "source": "Urząd Miejski w Mielcu",
-      "source_name": "Urząd Miejski w Mielcu",
-      "description": "Miasto Mielec wesprze w pierwszym półroczu 2027 r. prowadzenie trzech placówek wsparcia dziennego: dwóch w formie opiekuńczej (os. Lotników, ul. Inwestorów) i jednej opiekuńczo-specjalistycznej przy ul. Chopina 8. Wymagany wkład własny min. 10% kosztu zadania.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "zadanie 1: 70 000 zł; zadanie 2: 91 500 zł; zadanie 3: 450 000 zł",
-      "total_budget": 611500,
-      "currency": "PLN",
-      "own_contribution": "wkład własny osobowy lub rzeczowy min. 10% kosztu zadania (może być zastąpiony finansowym); dotacja do 90% kosztu",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna",
-        "edukacja"
-      ],
-      "source_url": "https://mielec.bip.gov.pl/ogloszenia-konkursow-ofert/1432635_og-oszenie-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-11-26",
-      "last_checked": "2026-11-26",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–30.06.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "Zarządzenie nr 1187/2026 Prezydenta Miasta Mielca z 24.11.2026 (strona BIP + PDF, pdftotext → pdf_extracts/2026-11-26/mielec_fobj2388708.txt); forma wsparcia; termin składania ofert 15.12.2026; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "zadanie 1: 70 000 zł; zadanie 2: 91 500 zł; zadanie 3: 450 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Mielec",
-          "teryt": "1811011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_cbd4457ecccb0195",
-      "title": "Mielec: usługi opiekuńcze i specjalistyczne usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
-      "funder": "Gmina Miejska Mielec",
-      "source": "Urząd Miejski w Mielcu",
-      "source_name": "Urząd Miejski w Mielcu",
-      "description": "Miasto Mielec powierzy organizacjom w 2027 r. świadczenie usług opiekuńczych (w tym specjalistycznych) oraz – jako drugie zadanie – specjalistycznych usług opiekuńczych dla osób z zaburzeniami psychicznymi. Wymagane jest co najmniej 2-letnie doświadczenie w podobnej działalności.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "zadanie 1: 1 500 000 zł (48 zł/godz.); zadanie 2: 567 000 zł (75 zł/godz.)",
-      "total_budget": 2067000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://mielec.bip.gov.pl/ogloszenia-konkursow-ofert/1432626_og-oszenie-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-11-26",
-      "last_checked": "2026-11-26",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": 2,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Zarządzenie nr 1183/2026 Prezydenta Miasta Mielca z 23.11.2026 (strona BIP + PDF, pdftotext → pdf_extracts/2026-11-26/mielec_fobj2388687.txt); forma powierzenia; termin składania ofert 15.12.2026; kwoty mogą się zmienić po uchwaleniu budżetu 2027",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "zadanie 1: 1 500 000 zł (48 zł/godz.); zadanie 2: 567 000 zł (75 zł/godz.)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Mielec",
-          "teryt": "1811011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_83134e7536fd0bd7",
-      "title": "Sieradz 2027: ok. 20 000 godzin usług opiekuńczych dla ok. 130 mieszkańców miasta",
-      "funder": "Miasto Sieradz",
-      "source": "Urząd Miasta Sieradza",
-      "source_name": "Urząd Miasta Sieradza",
-      "description": "Konkurs na powierzenie świadczenia w 2027 r. usług opiekuńczych i specjalistycznych usług opiekuńczych (bez usług dla osób z zaburzeniami psychicznymi) dla ok. 130 mieszkańców Sieradza, szacunkowo 20 000 godzin. Usługi świadczone są 7 dni w tygodniu w godz. 6–21.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "1 100 000 zł",
-      "total_budget": 1100000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.sieradz.eu/bipkod/45139502",
-      "collected_at": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta Sieradza, Konkursy ofert na 2027 rok; Zarządzenie nr 329.2026 Prezydenta Miasta Sieradza (PDF, pdf_extracts/2026-12-04/sieradz_45139571.txt); powierzenie; termin 15.12.2026 godz. 10:00",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "1 100 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sieradz",
-          "teryt": "1014011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
-    {
-      "id": "g_a9d01472b13981e8",
-      "title": "Sieradz: udzielanie schronienia osobom bezdomnym w schronisku w 2027 r.",
-      "funder": "Miasto Sieradz",
-      "source": "Urząd Miasta Sieradza",
-      "source_name": "Urząd Miasta Sieradza",
-      "description": "Konkurs na powierzenie udzielania w 2027 r. schronienia bezdomnym mężczyznom, kobietom oraz rodzicom z dziećmi z Sieradza w schronisku spełniającym standardy rozporządzenia. Oferty składa się w formie papierowej.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "164 000 zł (mężczyźni 119 000 zł, kobiety 42 000 zł, rodzice z dziećmi 3 000 zł)",
-      "total_budget": 164000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.sieradz.eu/bipkod/45139502",
-      "collected_at": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "thematic_areas": [
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta Sieradza, Konkursy ofert na 2027 rok; Zarządzenie nr 330.2026 Prezydenta Miasta Sieradza (PDF, pdf_extracts/2026-12-04/sieradz_45139632.txt); powierzenie; termin 15.12.2026 godz. 10:00",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "164 000 zł (mężczyźni 119 000 zł, kobiety 42 000 zł, rodzice z dziećmi 3 000 zł)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sieradz",
-          "teryt": "1014011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
-    {
-      "id": "g_32a6e36d01c8ddae",
-      "title": "Strzegom: gorące posiłki dla osób i rodzin w trudnej sytuacji materialnej w 2027 r.",
-      "funder": "Gmina Strzegom",
-      "source": "Urząd Miejski w Strzegomiu",
-      "source_name": "Urząd Miejski w Strzegomiu",
-      "description": "Konkurs z obszaru pomocy społecznej na przygotowanie i wydawanie gorących posiłków dla rodzin i osób w trudnej sytuacji materialnej z gminy Strzegom w 2027 r. Pula wynosi 250 tys. zł, wymagany jest wkład własny co najmniej 5% kosztów, a oferty papierowe przyjmowane są do 15 grudnia 2026 r. do godz. 10:00.",
-      "voivodeships": [
-        "dolnoslaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o działalności pożytku publicznego i o wolontariacie"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 250000,
-      "currency": "PLN",
-      "own_contribution": "wkład rzeczowy lub osobowy min. 5% całkowitych kosztów (może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://cdn02.sulimo.pl/media/userfiles/strzegom.pl.2/Zarzadzenie_nr_317_B_2026.pdf",
-      "collected_at": "2026-11-23",
-      "last_checked": "2026-11-23",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "działalność charytatywna"
-      ],
-      "target_groups": [
-        "osoby zagrożone wykluczeniem społecznym",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 2.01.2027 do 31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "Zarządzenie nr 317/B/2026 Burmistrza Strzegomia z 20.11.2026 r. (PDF opublikowany przez Urząd Miejski w Strzegomiu, pdftotext); zadanie 4.1.1; forma wsparcia",
-      "voivodeship": [
-        "dolnoslaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Strzegom",
-          "teryt": "0219063"
-        }
-      ],
-      "voivodeship_teryt": [
-        "02"
-      ]
-    },
-    {
-      "id": "g_098e17c249708975",
-      "title": "Zielona Góra: wypoczynek zimowy dzieci i młodzieży – Akcja Zima 2027",
-      "funder": "Miasto Zielona Góra",
-      "source": "Miasto Zielona Góra",
-      "source_name": "Miasto Zielona Góra",
-      "description": "Dotacje na kolonie, obozy, zimowiska, półkolonie, biwaki i rajdy oraz inne formy zagospodarowania czasu wolnego dzieci i młodzieży w ferie zimowe 2027 (realizacja 1.02–31.03.2027). Jedna oferta maks. 15 tys. zł, co najmniej 10 uczestników, do 2 ofert na oferenta; oferty papierowe (wydruk z generatora) do 15.12.2026 r., godz. 15:30.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 15000,
-      "amount_text": "pula 100 000 zł; maks. 15 000 zł na ofertę",
-      "total_budget": 100000,
-      "currency": "PLN",
-      "own_contribution": "w formie wsparcia oferent zapewnia wkład rzeczowy lub osobowy (może być zastąpiony środkami finansowymi)",
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://bip.zielonagora.pl/496/29629/Otwarty_konkurs_ofert_na_realizacje_zadan_publicznych_Miasta_Zielona_Gora_w_2027_roku_w_zakresie_dzialalnosci_na_rzecz_dzieci_i_mlodziezy_2C_w_tym_pracy_z_mlodzieza_oraz_wypoczynku_dzieci_i_mlodziezy/",
-      "collected_at": "2026-11-24",
-      "last_checked": "2026-11-24",
-      "thematic_areas": [
-        "dzieci i młodzież",
-        "nauka, edukacja, oświata i wychowanie"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.02.2027–31.03.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "Zarządzenie nr 1213.2026 Prezydenta Miasta Zielona Góra z 20.11.2026 (PDF z BIP, pdftotext, pdf_extracts/2026-11-24/zielonagora_zg_dm.txt); opublikowane 23.11.2026; forma wsparcia lub powierzenia; wkład własny (rzeczowy/osobowy) wymagany przy wsparciu, bez minimalnego %",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "pula 100 000 zł; maks. 15 000 zł na ofertę",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Zielona Góra",
-          "teryt": "0862011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_2c8ac562f633ac12",
-      "title": "Żagań: prowadzenie Klubu Abstynenta w 2027 r.",
-      "funder": "Burmistrz Miasta Żagań",
-      "source": "Urząd Miasta Żagań",
-      "source_name": "Urząd Miasta Żagań",
-      "description": "Powierzenie prowadzenia Klubu Abstynenta w Żaganiu – wsparcie osób uzależnionych i ich rodzin, spotkania i działania trzeźwościowe przez cały 2027 r. Pula 42 tys. zł. Oferty do 15.12.2026 r.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 42000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.zagan.pl/155/5559/Otwarty_konkurs_ofert_na_realizacje_w_2027_r__zadania_publicznego_w_zakresie_przeciwdzialania_uzaleznieniom_i_patologiom_spolecznym_pn___22Prowadzenie_Klubu_Abstynenta_na_terenie_miasta_Zagan_22/",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie w BIP Żagania 2026-11-22 (zarz. 360–362/2026 z 18.11.2026); powierzenie – bez wymogu wkładu własnego; oferty do 15.12.2026",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Żagań",
-          "teryt": "0810021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_aa84fb48fb5f5f00",
-      "title": "Żagań: usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
-      "funder": "Burmistrz Miasta Żagań",
-      "source": "Urząd Miasta Żagań",
-      "source_name": "Urząd Miasta Żagań",
-      "description": "Powierzenie świadczenia usług opiekuńczych w domach osób uprawnionych w Żaganiu od 1.01 do 31.12.2027 r., w wymiarze co najmniej ok. 10,4 tys. godzin. Pula 519 100 zł. Oferty do 15.12.2026 r., papierowo lub przez generator wskazany w ogłoszeniu.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 519100,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.zagan.pl/155/5562/Otwarty_konkurs_ofert_na_realizacje_zadania_publicznego_w_zakresie_pomocy_spolecznej_2C_w_tym_pomocy_rodzinom_i_osobom_w_trudnej_sytuacji_zyciowej_oraz_wyrownywania_szans_tych_rodzin_i_osob_pod_nazwa__E2_80_9ESwiadczenie_uslug_opiekunczych_w_miejscu_zamieszkania_osob_uprawnionych_do_swiadczen_na_terenie_miasta_Zagan_2C_w_okresie_od_01_01_2027_r__do_31_12_2027_r__E2_80_9D/",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie w BIP Żagania 2026-11-22 (zarz. 360–362/2026 z 18.11.2026); powierzenie – bez wymogu wkładu własnego; oferty do 15.12.2026",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Żagań",
-          "teryt": "0810021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_ed16b08f9c9e71aa",
-      "title": "Żagań: świetlice opiekuńczo-wychowawcze z profilaktyką uzależnień 2027",
-      "funder": "Burmistrz Miasta Żagań",
-      "source": "Urząd Miasta Żagań",
-      "source_name": "Urząd Miasta Żagań",
-      "description": "Powierzenie prowadzenia świetlic dla dzieci i młodzieży szkolnej w Żaganiu, zwłaszcza z rodzin z problemem alkoholowym, z programami profilaktycznymi, przez cały 2027 r. Pula 110 tys. zł. Oferty do 15.12.2026 r.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 110000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-15",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.zagan.pl/155/5560/Otwarty_konkurs_ofert_na_realizacje_w_2027_r__zadania_publicznego_w_zakresie_przeciwdzialania_uzaleznieniom_i_patologiom_spolecznym_oraz_wspierania_rodziny_i_systemu_pieczy_zastepczej_2C_pn___E2_80_9EProwadzenie_swietlic_opiekunczo-wychowawczych_na_terenie_miasta_Zagan_2C_dla_dzieci_i_mlodziezy_szkolnej_2C_w_szczegolnosci_z_rodzin_dotknietych_i_zagrozonych_problemem_alkoholowym_2C__0D_0Az_uwzglednieniem_programow_i_dzialan_profilaktycznych_2C_w_zakresie_przeciwdzialania_uzaleznieniom_E2_80_9D/",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027-01-01 – 2027-12-31",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "ogłoszenie w BIP Żagania 2026-11-22 (zarz. 360–362/2026 z 18.11.2026); powierzenie – bez wymogu wkładu własnego; oferty do 15.12.2026",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Żagań",
-          "teryt": "0810021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
     {
       "id": "g_5db69a6ce175b2ce",
       "title": "Gorzów Wielkopolski: całodobowa placówka dla osób nietrzeźwych oraz ogrzewalnia 2027–2028",
@@ -2523,7 +917,7 @@
       "max_project_duration": "1.01.2027–31.12.2029",
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-12-15: scalono z duplikatem g_528d62a4dc3339d0",
+      "extraction_notes": "105 000 zł rocznie (2027, 2028, 2029); kwota na 2027 r. z prowizorium budżetowego. Ogłoszenie opublikowane w BIP 20.11.2026. Wkład własny nieobowiązkowy, punktowany.; QA 2026-12-16: scalono z duplikatem g_528d62a4dc3339d0",
       "voivodeship": [
         "lubuskie"
       ],
@@ -2606,6 +1000,217 @@
       "scope": "ogolnopolski",
       "locality": [],
       "voivodeship_teryt": []
+    },
+    {
+      "id": "g_3cf152685c92016c",
+      "title": "Szczecin: prowadzenie Centrum Integracji Społecznej (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie Centrum Integracji Społecznej (ustawa o zatrudnieniu socjalnym) z zajęciami reintegracji społecznej i zawodowej, zwłaszcza dla osób uzależnionych od alkoholu, narkotyków i innych substancji. Na zadanie przeznaczono 108 000 zł; wymagany wkład rzeczowy lub osobowy co najmniej 10% dotacji.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "108 000 zł łącznie",
+      "total_budget": 108000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy o wartości min. 10% kwoty przyznanej dotacji (może być zastąpiony środkami finansowymi)",
+      "deadline": "2026-12-16",
+      "start_date": "2026-11-24",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=816377C3A48846F89C1EC0E27FC65A9B",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "integracja osób zagrożonych wykluczeniem",
+        "przeciwdziałanie uzależnieniom i patologiom"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym",
+        "osoby uzależnione i zagrożone uzależnieniem"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/SP/2027/032 (pdf_extracts/2026-12-16/szczecin_sz15_15.txt); forma: wsparcie; oferty do 16.12.2026; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "108 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_c73f01e016a6ef70",
+      "title": "Szczecin: punkty socjalne – bezpłatna kąpiel, pranie i odzież dla potrzebujących (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie punktów socjalnych dla osób ubogich i zagrożonych wykluczeniem, umożliwiających m.in. bezpłatną kąpiel, pranie oraz wymianę odzieży i obuwia. Na zadanie przeznaczono 200 000 zł; wymagany wkład rzeczowy lub osobowy co najmniej 10% dotacji.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "200 000 zł łącznie",
+      "total_budget": 200000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy o wartości min. 10% kwoty przyznanej dotacji (może być zastąpiony środkami finansowymi)",
+      "deadline": "2026-12-16",
+      "start_date": "2026-11-24",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=9616CDC0A8274BA89BCEC75099790CD4",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym",
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 4.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/SP/2027/034 (pdf_extracts/2026-12-16/szczecin_sz13_13.txt); forma: wsparcie; oferty do 16.12.2026; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "200 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_e6d09a042e70a21d",
+      "title": "Szczecin: redystrybucja żywności i prowadzenie jadłodzielni (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na pozyskiwanie, gromadzenie i nieodpłatne przekazywanie żywności osobom potrzebującym (bank żywności) oraz prowadzenie jadłodzielni w Szczecinie. Na zadanie przeznaczono 100 000 zł; wymagany wkład rzeczowy lub osobowy co najmniej 10% dotacji.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "100 000 zł łącznie",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy o wartości min. 10% kwoty przyznanej dotacji (może być zastąpiony środkami finansowymi)",
+      "deadline": "2026-12-16",
+      "start_date": "2026-11-24",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=1D46DB6571A04CB09681704636397052",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "działalność charytatywna"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 4.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/SP/2027/033 (pdf_extracts/2026-12-16/szczecin_sz14_14.txt); forma: wsparcie; oferty do 16.12.2026; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "100 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
     },
     {
       "id": "g_1bc55699a549edc2",
@@ -2827,6 +1432,147 @@
       ],
       "voivodeship_teryt": [
         "18"
+      ]
+    },
+    {
+      "id": "g_d6895bfeb710ff64",
+      "title": "Wrocław: kontynuacja usługi transportu door-to-door dla osób z niepełnosprawnościami (I kwartał 2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na zapewnienie ciągłości indywidualnego transportu door-to-door dla wrocławian z niepełnosprawnościami, którzy mają trudności z korzystaniem z komunikacji zbiorowej, połączone ze zbieraniem danych do rozwiązania docelowego. Planowana dotacja do 300 000 zł; forma wsparcia (dotacja do 98% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 300 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 300000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98% kosztu całkowitego zadania (min. 2% wkładu)",
+      "deadline": "2026-12-16",
+      "start_date": "2026-11-24",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-kontynuacja-i-rozwoj-uslugi-indywidualnego-transportu-door-to-door-dla-osob-z-niepelnosprawnosciami-mieszkajacych-we-wroclawiu",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.03.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 24.11.2026/4500 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_wp3_183120.txt); oferty do 16.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (98%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 300 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_cb62c8dffd83bf5d",
+      "title": "Wrocław: międzynarodowy projekt artystyczno-edukacyjny aktywizujący mieszkańców (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na kolejną edycję międzynarodowego przedsięwzięcia z edukacji kulturalnej i animacji kulturowej we Wrocławiu, realizowanego metodą edukacji rówieśniczej („dzieci uczą dzieci”). Planowana dotacja do 800 000 zł; forma wsparcia, dotacja do 90% kosztów.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 800 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 800000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 90% kosztu całkowitego zadania (min. 10% wkładu)",
+      "deadline": "2026-12-16",
+      "start_date": "2026-11-24",
+      "status": "aktywny",
+      "category": [
+        "kultura",
+        "edukacja"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-aktywizacja-spoleczno-kulturalna-mieszkancow-wroclawia-poprzez-prowadzenie-miedzynarodowego-projektu-artystyczno-edukacyjnego-w-2027-roku",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe",
+        "dzieci i młodzież",
+        "integracja europejska i współpraca międzynarodowa"
+      ],
+      "target_groups": [
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 4.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_wp4_183126.txt); oferty do 16.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 800 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -3820,6 +2566,288 @@
       ],
       "voivodeship_teryt": [
         "26"
+      ]
+    },
+    {
+      "id": "g_733d367a20de14a4",
+      "title": "Szczecin: pomoc w usterkach domowych dla seniorów i osób z niepełnosprawnościami (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na świadczenie w miejscu zamieszkania drobnych napraw (m.in. elektrycznych, hydraulicznych, montażowych) dla mieszkańców Szczecina, którzy ze względu na wiek, zdrowie lub niepełnosprawność nie mogą ich wykonać samodzielnie. Na zadanie przeznaczono 82 800 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "82 800 zł łącznie",
+      "total_budget": 82800,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-17",
+      "start_date": "2026-11-25",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=8AC65052C71A49BE9A543E9AC2900518",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "seniorzy (osoby w wieku emerytalnym)",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/036 (pdf_extracts/2026-12-16/szczecin_sz03_3.txt); forma: powierzenie; oferty do 17.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "82 800 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_193ac14022118218",
+      "title": "Szczecin: prowadzenie Centrum Aktywności Lokalnej (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie w 2027 r. Centrum Aktywności Lokalnej wspierającego samopomoc i aktywność mieszkańców, dialog międzypokoleniowy, inicjatywy lokalne i stowarzyszenia sąsiedzkie. Pula to 180 000 zł (maks. 100 000 zł dla jednej organizacji); dotacja do 95% kosztów.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": 100000,
+      "amount_text": "180 000 zł łącznie; maks. 100 000 zł dla jednej organizacji",
+      "total_budget": 180000,
+      "currency": "PLN",
+      "own_contribution": "dotacja maks. 95% kosztów zadania (wkład finansowy lub osobowy min. 5%)",
+      "deadline": "2026-12-17",
+      "start_date": "2026-11-25",
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=05EA5FF19223448A857A7BDC82F87A3C",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/SP/2027/011 (pdf_extracts/2026-12-16/szczecin_sz16_16.txt); forma: wsparcie; oferty do 17.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%)",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "180 000 zł łącznie; maks. 100 000 zł dla jednej organizacji",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_5ccef22118150035",
+      "title": "Szczecin: reintegracja społeczna osób w kryzysie bezdomności – schronienie i wsparcie (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na zapewnienie osobom w kryzysie bezdomności bezpiecznego schronienia, podstawowych warunków bytowych i wsparcia, w powiązaniu z profilaktyką uzależnień (edukacja, motywowanie do terapii). Na zadanie przeznaczono 7 710 960 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "7 710 960 zł łącznie",
+      "total_budget": 7710960,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-17",
+      "start_date": "2026-11-25",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=3A751E9AFD6D422AAB4EA30AB9865A86",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "przeciwdziałanie uzależnieniom i patologiom"
+      ],
+      "target_groups": [
+        "osoby w kryzysie bezdomności"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/SP/2027/037 (pdf_extracts/2026-12-16/szczecin_sz12_12.txt); forma: powierzenie; oferty do 17.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "7 710 960 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_12343d3bf06e0048",
+      "title": "Wrocław: Centrum Integracji Osób LGBT+ (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na prowadzenie w 2027 r. Centrum Integracji Osób LGBT+ – przestrzeni spotkań, wzajemnego wsparcia i aktywności społecznej, otwartej co najmniej 3 dni i 12 godzin w tygodniu. Planowana dotacja do 100 000 zł; forma wsparcia (dotacja do 97% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 100 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 97% kosztu całkowitego zadania (min. 3% wkładu)",
+      "deadline": "2026-12-17",
+      "start_date": "2026-11-25",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "inne"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-centrum-integracji-osob-lgbt",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "integracja osób zagrożonych wykluczeniem",
+        "prawa człowieka i demokracja"
+      ],
+      "target_groups": [
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 3
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 25.11.2026/4501 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_wp2_183148.txt); oferty do 17.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (97%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 100 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -6904,6 +5932,151 @@
       ]
     },
     {
+      "id": "g_925bccfb31552b2a",
+      "title": "Szczecin: usługi poradnictwa specjalistycznego dla mieszkańców (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na indywidualne poradnictwo specjalistyczne (diagnostyczne, profilaktyczne, doradcze i pogłębione) dla mieszkańców Szczecina, dopasowane do zdiagnozowanych potrzeb, m.in. rodzin i osób z niepełnosprawnościami. Na zadanie przeznaczono 451 000 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "451 000 zł łącznie",
+      "total_budget": 451000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-21",
+      "start_date": "2026-11-27",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=5197E20081764144B40BEA98263BF3BD",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "rodzina i prawa dziecka",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "rodziny",
+        "osoby z niepełnosprawnościami",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/KK/2027/039 (pdf_extracts/2026-12-16/szczecin_sz10_10.txt); forma: powierzenie; oferty do 21.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "451 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_acab669b7f395b65",
+      "title": "Szczecin: „Siła Wieku – program rozwoju seniora” (2027–2028)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na zajęcia aktywizujące dla seniorów wskazanych przez Centrum Usług Społecznych w Szczecinie w trzech zadaniach: trening umysłu, warsztaty artystyczne i gimnastyka. Łącznie przeznaczono 157 872 zł na lata 2027–2028 (po 52 624 zł na zadanie).",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "157 872 zł łącznie na lata 2027–2028 (3 zadania po 52 624 zł, po 26 312 zł rocznie)",
+      "total_budget": 157872,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-21",
+      "start_date": "2026-11-27",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "sport",
+        "kultura"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=69223C9D7B5640AC8ED8271C8689BCCB",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "seniorzy (osoby w wieku emerytalnym)",
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2028",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/PSP/2027/040 (pdf_extracts/2026-12-16/szczecin_sz09_9.txt); forma: powierzenie; oferty do 21.12.2026; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "157 872 zł łącznie na lata 2027–2028 (3 zadania po 52 624 zł, po 26 312 zł rocznie)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
       "id": "g_20aa70680afab347",
       "title": "Tarnów: dożywianie klientów Centrum Usług Społecznych w latach 2027–2028",
       "funder": "Gmina Miasta Tarnowa",
@@ -7241,6 +6414,221 @@
       ],
       "voivodeship_teryt": [
         "12"
+      ]
+    },
+    {
+      "id": "g_c5aa2f3bf768bc21",
+      "title": "Wrocław: Wrocławska Edukacja Musicalowa (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na opracowanie i realizację w 2027 r. programu profesjonalnej edukacji musicalowej dla uczestników z Wrocławia. Planowana dotacja do 330 000 zł; forma wsparcia (dotacja do 98,5% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 330 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 330000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98,5% kosztu całkowitego zadania (min. 1,5% wkładu)",
+      "deadline": "2026-12-21",
+      "start_date": "2026-11-27",
+      "status": "aktywny",
+      "category": [
+        "kultura",
+        "edukacja"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-wroclawska-edukacja-musicalowa",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe",
+        "nauka, edukacja, oświata i wychowanie"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 11.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 27.11.2026/4503 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_wp1_183295.txt); oferty do 21.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 330 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_260c400e9f78a442",
+      "title": "Wrocław: działania aktywizujące mieszkańców osiedla Nowe Żerniki (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na aktywizację mieszkańców, zwłaszcza seniorów, osiedla Nowe Żerniki – m.in. prowadzenie punktu integracyjnego dla seniorów (min. 4 godziny dziennie, 5 dni w tygodniu) oraz zajęcia sportowe, taneczne, rękodzielnicze i inne. Planowana dotacja do 554 000 zł; forma wsparcia (dotacja do 98% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 554 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 554000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98% kosztu całkowitego zadania (min. 2% wkładu)",
+      "deadline": "2026-12-21",
+      "start_date": "2026-11-27",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "inne"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-dzialania-aktywizujace-mieszkancow-na-osiedlu-nowe-zerniki-1",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 5.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 27.11.2026/4505 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w10_183273.txt); oferty do 21.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (98%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 554 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_c7e9cb479ec57458",
+      "title": "Wrocław: „Wszystko gra” – szkolne orkiestry dęte (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na rozwój istniejących wrocławskich szkolnych orkiestr dętych: zajęcia przygotowujące uczniów szkół podstawowych do gry w orkiestrze oraz działania artystyczne i koncertowe. Planowana dotacja do 250 000 zł; dotacja może pokryć do 86,22% kosztów zadania.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 250 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 250000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 86,22% kosztu całkowitego zadania (min. 13,78% wkładu)",
+      "deadline": "2026-12-21",
+      "start_date": "2026-11-27",
+      "status": "aktywny",
+      "category": [
+        "kultura",
+        "edukacja"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-wszystko-gra-szkolne-orkiestry-dete",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 11.01.2027 do 30.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 13.78
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 27.11.2026/4504 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w9_183266.txt); oferty do 21.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 250 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -7998,6 +7386,77 @@
       "locality": [],
       "voivodeship_teryt": [
         "10"
+      ]
+    },
+    {
+      "id": "g_b484ee5ae98f0775",
+      "title": "Wrocław: profilaktyka uzależnienia od narkotyków i redukcja szkód na osiedlu Ołbin (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na działania profilaktyczne i redukcję szkód zdrowotnych i społecznych wśród osób zagrożonych używaniem narkotyków i nowych substancji psychoaktywnych oraz ich rodzin na wrocławskim Ołbinie. Planowana dotacja do 192 000 zł, w tym do 100 000 zł środków inwestycyjnych; forma wsparcia (dotacja do 98,5% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 192 000 zł (w tym do 100 000 zł środków inwestycyjnych)",
+      "total_budget": 192000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98,5% kosztu całkowitego; przy części inwestycyjnej środki własne/z innych źródeł min. 2 000 zł",
+      "deadline": "2026-12-22",
+      "start_date": "2026-11-30",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-profilaktyka-uzaleznienia-od-narkotykow-dla-grup-podwyzszonego-ryzyka-i-dzialania-w-modelu-redukcji-szkod-zdrowotnych-i-spolecznych-na-osiedlu-olbin",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "ochrona i promocja zdrowia"
+      ],
+      "target_groups": [
+        "osoby uzależnione i zagrożone uzależnieniem",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w8_183352.txt); oferty do 22.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 192 000 zł (w tym do 100 000 zł środków inwestycyjnych)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9658,6 +9117,75 @@
       ]
     },
     {
+      "id": "g_1a3aed118b214208",
+      "title": "Jelenia Góra: prowadzenie placówki opiekuńczo-wychowawczej typu rodzinnego (2027–2031)",
+      "funder": "Prezydent Miasta Jeleniej Góry",
+      "source": "Urząd Miasta Jelenia Góra",
+      "source_name": "Urząd Miasta Jelenia Góra",
+      "description": "Konkurs na powierzenie prowadzenia w latach 2027–2031 placówki opiekuńczo-wychowawczej typu rodzinnego w Jeleniej Górze dla 8 (maks. 10) dzieci pozbawionych częściowo lub całkowicie opieki rodziców. Na 2027 r. zaplanowano 816 000 zł; wymagane zezwolenie Wojewody Dolnośląskiego na prowadzenie placówki.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "816 000 zł na 2027 r. (zadanie na lata 2027–2031)",
+      "total_budget": 816000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-02",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.jeleniagora.pl/artykul/143/26516/ogloszenie-o-otwartym-konkursie-ofert-na-realizacje-zadania-publicznego-w-zakresie-pomocy-spolecznej",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2031",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Jelenia Góra (Ogłoszenia Prezydenta, 02.12.2026), ogłoszenie GS.524.9.2026 (PDF, pdf_extracts/2026-12-16/jg_52764.txt) i sprostowanie z 04.12.2026 zmieniające termin składania ofert z 23.12 na 28.12.2026 (jg_52798.txt); adresaci: organizacje pozarządowe prowadzące działalność pożytku publicznego zgodną statutowo z zadaniem; wymagane doświadczenie w podobnych zadaniach",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "816 000 zł na 2027 r. (zadanie na lata 2027–2031)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jelenia Góra",
+          "teryt": "0261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
       "id": "g_dd06f321f8b70e3e",
       "title": "Konin: profilaktyka i rozwiązywanie problemów alkoholowych 2027 – placówki wsparcia dziennego, półkolonie, przeciwdziałanie przemocy",
       "funder": "Miasto Konin",
@@ -10497,6 +10025,78 @@
       ]
     },
     {
+      "id": "g_5711c81675f73ac3",
+      "title": "Organizowanie i prowadzenie punktów poradnictwa rodzinnego na terenie Wrocławia (Wrocław, otwarty konkurs ofert 2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs Prezydenta Wrocławia na organizowanie i prowadzenie punktów specjalistycznego poradnictwa rodzinnego dla mieszkańców Wrocławia, m.in. wspierających komunikację i relacje w rodzinie. Planowana dotacja do 2 600 000 zł w formie wsparcia (dotacja do 98,5% kosztów); po korekcie ogłoszenia oferty przyjmowane są do 28.12.2026.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "kościelne osoby prawne",
+        "spółdzielnie socjalne",
+        "spółki non-profit"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": null,
+      "total_budget": 2600000,
+      "currency": "PLN",
+      "own_contribution": "min. 1.5% kosztu całkowitego (dotacja do 98,50%)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-11-13",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarty-konkurs-ofert/93445/13-11-2026-4451",
+      "collected_at": "2026-11-21",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rodzina i prawa dziecka",
+        "wspieranie rodziny i piecza zastępcza"
+      ],
+      "target_groups": [
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.02.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "źródło: ogłoszenie PDF (BIP UM Wrocławia, załącznik „Ogłoszenie”) – pdftotext 2026-11-21; forma: wsparcie, dotacja maks. 98,50% kosztu całkowitego → min. wkład własny 1.5%; weryfikacja ręczna 2026-12-16: korekta ogłoszenia z 01.12.2026 (pdf_extracts/2026-12-16/wroc_w4_183399.txt): termin składania ofert przesunięty z 07.12.2026 na 28.12.2026 do 12:00, realizacja od 01.02.2027; karta konkursu w BIP potwierdza termin 28.12.2026 (źródło: https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-organizowanie-i-prowadzenie-punktow-poradnictwa-rodzinnego-na-terenie-wroclawia-93445)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": null,
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
       "id": "g_c7ca82179be221df",
       "title": "Otwarte zajęcia rekreacyjno-sportowe dla mieszkańców Bielan – 2027 (Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -10769,6 +10369,77 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_2f2a64eeb65c6fb7",
+      "title": "Szczecin: prowadzenie Centrum Wolontariatu (I półrocze 2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie w pierwszej połowie 2027 r. Centrum Wolontariatu w Szczecinie – punktu informacyjnego, pośrednictwa między wolontariuszami a organizacjami i instytucjami oraz promocji wolontariatu. Na zadanie przeznaczono 92 500 zł; dotacja do 95% kosztów.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "92 500 zł łącznie",
+      "total_budget": 92500,
+      "currency": "PLN",
+      "own_contribution": "dotacja maks. 95% kosztów zadania (wkład finansowy lub osobowy min. 5%)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-04",
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo",
+        "inne"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=837F97DE5B9345BB8DD513C2A4B1E05E",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "wolontariat"
+      ],
+      "target_groups": [
+        "wolontariusze",
+        "organizacje pozarządowe"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 30.06.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/KK/2027/038 (pdf_extracts/2026-12-16/szczecin_sz11_11.txt); forma: wsparcie; oferty do 28.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%)",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "92 500 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -11109,6 +10780,290 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_f63717545077df7c",
+      "title": "Wrocław: działalność społeczna i kulturalna „Otwarta Pracownia Gepperta” w 2027 r.",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na prowadzenie w 2027 r. Otwartej Pracowni Gepperta – badanie i popularyzację historii wrocławskiego środowiska artystycznego (m.in. Eugeniusza Gepperta, Hanny Krzetuskiej-Geppertowej, Grupy Wrocławskiej) przez wystawy, konferencje, wykłady i działania edukacyjne. Planowana dotacja do 185 000 zł; forma wsparcia (dotacja do 98,5% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 185 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 185000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98,5% kosztu całkowitego zadania (min. 1,5% wkładu)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-04",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-prowadzenie-dzialalnosci-spolecznej-i-kulturalnej-otwarta-pracownia-gepperta-w-2027-roku",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.02.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 04.12.2026/4509 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w6_183588.txt); oferty do 28.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 185 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_c9ed1d290146a4af",
+      "title": "Wrocław: prowadzenie profesjonalnego teatru repertuarowego z działaniami edukacyjnymi i społecznymi (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na całoroczne prowadzenie w 2027 r. profesjonalnego teatru repertuarowego w stałej sali, połączone z działaniami edukacyjnymi i społecznymi dla mieszkańców. Planowana dotacja do 460 000 zł; forma wsparcia, dotacja do 90% kosztów zadania.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 460 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 460000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 90% kosztu całkowitego zadania (min. 10% wkładu)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-04",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-prowadzenie-profesjonalnego-teatru-repertuarowego-wraz-z-dzialaniami-edukacyjnymi-i-spolecznymi-we-wroclawiu-w-2027-roku",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w7_183599.txt); oferty do 28.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 460 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_4dd9234b9ea9d7d8",
+      "title": "Wrocław: prowadzenie zajęć z samoobrony i bezpieczeństwa osobistego kobiet (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na warsztaty dla co najmniej 300 mieszkanek Wrocławia z technik samoobrony, bezpiecznego upadania, zachowania w sytuacjach zagrożenia, negocjacji kryzysowych i deeskalacji konfliktu. Planowana dotacja do 180 000 zł; forma wsparcia (dotacja do 98,5% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 180 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 180000,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98,5% kosztu całkowitego zadania (min. 1,5% wkładu)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-12-02",
+      "status": "aktywny",
+      "category": [
+        "edukacja",
+        "inne"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-prowadzenie-zajec-z-samobrony-i-bezpieczenstwa-osobistego-kobiet",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "porządek i bezpieczeństwo publiczne",
+        "równe prawa kobiet i mężczyzn"
+      ],
+      "target_groups": [
+        "kobiety"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 02.12.2026/4507 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w5_183480.txt); oferty do 28.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 180 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
+      "id": "g_de8560e9323826a0",
+      "title": "Wsparcie w procesie zdrowienia osób z doświadczeniem choroby psychicznej oraz ich rodzin / opiekunów (Wrocław, otwarty konkurs ofert 2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs Prezydenta Wrocławia na wsparcie osób z doświadczeniem choroby psychicznej i ich rodzin/opiekunów – m.in. treningi samoobsługi, indywidualne wsparcie psychologiczne, grupowa psychoedukacja i zajęcia integracyjne, jako uzupełnienie świadczeń NFZ. Planowana dotacja do 440 000 zł w formie wsparcia (dotacja do 98,5% kosztów); po korekcie ogłoszenia oferty przyjmowane są do 28.12.2026.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "kościelne osoby prawne",
+        "spółdzielnie socjalne",
+        "spółki non-profit"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": null,
+      "total_budget": 440000,
+      "currency": "PLN",
+      "own_contribution": "min. 1.5% kosztu całkowitego (dotacja do 98,50%)",
+      "deadline": "2026-12-28",
+      "start_date": "2026-11-13",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarty-konkurs-ofert/93406/13-11-2026-4458",
+      "collected_at": "2026-11-21",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 1.5
+      },
+      "extraction_notes": "źródło: ogłoszenie PDF (BIP UM Wrocławia, załącznik „Ogłoszenie”) – pdftotext 2026-11-21; forma: wsparcie, dotacja maks. 98,50% kosztu całkowitego → min. wkład własny 1.5%; weryfikacja ręczna 2026-12-16: korekta ogłoszenia z 03.12.2026 (pdf_extracts/2026-12-16/wroc_w3_183548.txt): termin składania ofert przesunięty z 07.12.2026 na 28.12.2026 do 12:00, realizacja od 18.01.2027; karta konkursu w BIP potwierdza termin 28.12.2026 (źródło: https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-wsparcie-w-procesie-zdrowienia-osob-z-doswiadczeniem-choroby-psychicznej-oraz-ich-rodzin-opiekunow-93406)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": null,
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -12229,6 +12184,148 @@
       ]
     },
     {
+      "id": "g_37dc8a3c45f4c4fb",
+      "title": "Szczecin: pomoc psychospołeczna i prawna dla rodzin z problemem uzależnień i przemocy (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na kompleksowe wsparcie rodzin, w których występują uzależnienia i przemoc domowa – pomoc psychospołeczną, prawną i poradnictwo specjalistyczne obejmujące cały system rodzinny. Na zadanie przeznaczono 460 000 zł; wymagany wkład rzeczowy lub osobowy co najmniej 10% dotacji.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "460 000 zł łącznie",
+      "total_budget": 460000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy o wartości min. 10% kwoty przyznanej dotacji (może być zastąpiony środkami finansowymi)",
+      "deadline": "2026-12-29",
+      "start_date": "2026-12-07",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=37B009913D954529BFA2E38BA5587E12",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "rodzina i prawa dziecka"
+      ],
+      "target_groups": [
+        "rodziny",
+        "osoby uzależnione i zagrożone uzależnieniem",
+        "osoby pokrzywdzone przestępstwem"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.02.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/043 (pdf_extracts/2026-12-16/szczecin_sz08_8.txt); forma: wsparcie; oferty do 29.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "460 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_244ae7dcbeb98c68",
+      "title": "Szczecin: punkty konsultacyjne (sąsiedzkie) na podobszarach rewitalizacji (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie w 2027 r. punktów konsultacyjnych na podobszarach rewitalizacji Szczecina, z programem komunikacji z mieszkańcami w różnym wieku; można złożyć ofertę na jeden lub kilka punktów. Łącznie przeznaczono 200 000 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "200 000 zł łącznie",
+      "total_budget": 200000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-29",
+      "start_date": "2026-12-07",
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=257892156A0049A48B16069F2A60F39F",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rewitalizacja",
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 25.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/044 (pdf_extracts/2026-12-16/szczecin_sz07_7.txt); forma: powierzenie; oferty na wybrane punkty (części zadania) do 29.12.2026 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "200 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
       "id": "g_f0795f9f4ea18621",
       "title": "Słubice: prowadzenie Środowiskowego Domu Samopomocy w 2027 r.",
       "funder": "Burmistrzyni Słubic",
@@ -12618,6 +12715,78 @@
       ]
     },
     {
+      "id": "g_08f122535ab7853e",
+      "title": "Wrocław: Społeczny Fundusz Osiedlowy dla grup mieszkańców przy radach osiedli – pilotaż (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs na przeprowadzenie pilotażu programu Społeczny Fundusz Osiedlowy: operator ogłosi nabór i wesprze merytorycznie oraz organizacyjnie lokalne grupy mieszkańców (zwłaszcza seniorów działających przy radach osiedli) realizujące nieinwestycyjne projekty sąsiedzkie. Planowana dotacja do 2 730 000 zł w formie powierzenia.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 2 730 000 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 2730000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-29",
+      "start_date": "2026-12-07",
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo",
+        "inne"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-spoleczny-fundusz-osiedlowy-dla-grup-mieszkancow-dzialajacych-przy-wroclawskich-radach-osiedli-pilotaz-programu",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych",
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "społeczności lokalne",
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 07.12.2026/4510 z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w2_183657.txt); forma: powierzenie; oferty do 29.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 2 730 000 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
       "id": "g_43ef7daf7af5416a",
       "title": "Łukowa: dowóz i opieka w transporcie dzieci niepełnosprawnych do placówek w Biłgoraju w 2027 r.",
       "funder": "Wójt Gminy Łukowa",
@@ -12748,6 +12917,149 @@
       "locality": [],
       "voivodeship_teryt": [
         "06"
+      ]
+    },
+    {
+      "id": "g_b57e034cc802beb2",
+      "title": "Białystok: prowadzenie Białostockiej Jadłodzielni (2027)",
+      "funder": "Prezydent Miasta Białegostoku",
+      "source": "Urząd Miejski w Białymstoku",
+      "source_name": "Urząd Miejski w Białymstoku",
+      "description": "Konkurs na powierzenie prowadzenia w 2027 r. Białostockiej Jadłodzielni, której celem jest przeciwdziałanie marnowaniu żywności – m.in. opieka nad lokalem, nadzór nad przynoszonymi produktami i promocja zasad korzystania. Na zadanie przeznaczono 60 000 zł.",
+      "voivodeships": [
+        "podlaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "60 000 zł łącznie",
+      "total_budget": 60000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-30",
+      "start_date": "2026-12-09",
+      "status": "aktywny",
+      "category": [
+        "srodowisko",
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-prowadzenie-bialostockiej-jadlodzielni-w-2027-roku.html",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych",
+        "ekologia i ochrona zwierząt"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 11.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miejskiego w Białymstoku, karta konkursu (zarządzenie nr 930/26; data zamknięcia 30.12.2026) z ogłoszeniem (DOC, pdf_extracts/2026-12-16/bialystok_jadlodzielnia.txt); oferty przez generator wniosków, potwierdzenie złożenia w UM w 21. dniu od ogłoszenia do 15:30",
+      "voivodeship": [
+        "podlaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "60 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Białystok",
+          "teryt": "2061011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "20"
+      ]
+    },
+    {
+      "id": "g_0b9230c60b5ee85a",
+      "title": "Białystok: prowadzenie klubu aktywności międzypokoleniowej na osiedlu Starosielce (2027)",
+      "funder": "Prezydent Miasta Białegostoku",
+      "source": "Urząd Miejski w Białymstoku",
+      "source_name": "Urząd Miejski w Białymstoku",
+      "description": "Konkurs na powierzenie prowadzenia w 2027 r. klubu aktywności międzypokoleniowej na osiedlu Starosielce – z cyklicznymi zajęciami i warsztatami, wydarzeniami integracyjnymi i spotkaniami ze specjalistami dla mieszkańców. Na zadanie przeznaczono 180 000 zł; oferent wskazuje lokal, do którego ma tytuł prawny lub wstępną deklarację najmu.",
+      "voivodeships": [
+        "podlaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "180 000 zł łącznie",
+      "total_budget": 180000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2026-12-30",
+      "start_date": "2026-12-09",
+      "status": "aktywny",
+      "category": [
+        "inne",
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.bialystok.pl/postepowania/konkursy/otwarty-konkurs-ofert-na-prowadzenie-klubu-aktywnosci-miedzypokoleniowej-na-osiedlu-starosielce-w-2027-roku.html",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "społeczności lokalne",
+        "seniorzy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miejskiego w Białymstoku, karta konkursu nr 929/26 (data zamknięcia 30.12.2026) z zarządzeniem i ogłoszeniem (DOC, pdf_extracts/2026-12-16/bialystok_starosielce.txt); oferty przez generator wniosków, potwierdzenie złożenia w UM w 21. dniu od ogłoszenia do 15:30",
+      "voivodeship": [
+        "podlaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "180 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Białystok",
+          "teryt": "2061011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "20"
       ]
     },
     {
@@ -15490,6 +15802,76 @@
       ]
     },
     {
+      "id": "g_684ef2d4562b436c",
+      "title": "Jelenia Góra: organizacja imprez sportowych o zasięgu lokalnym, krajowym i międzynarodowym (2027)",
+      "funder": "Prezydent Miasta Jeleniej Góry",
+      "source": "Urząd Miasta Jelenia Góra",
+      "source_name": "Urząd Miasta Jelenia Góra",
+      "description": "Otwarty konkurs Prezydenta Miasta Jeleniej Góry na organizację w 2027 r. imprez sportowych o zasięgu lokalnym, krajowym i międzynarodowym. Pula wynosi 100 000 zł; dotacja może pokryć do 90% kosztów, a każdy oferent składa jedną ofertę.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 2 i 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "100 000 zł łącznie",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": "min. 10% całkowitych kosztów zadania (wkład rzeczowy lub osobowy, może być zastąpiony środkami finansowymi)",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-10",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.jeleniagora.pl/artykul/143/26557/ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadan-publicznych-z-zakresu-wspierania-i-upowszechniania-kultury-fizycznej-w-miescie-jelenia-gora-w-2027-roku",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "sportowcy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Jelenia Góra (Ogłoszenia Prezydenta, 10.12.2026) z ogłoszeniem (PDF, pdf_extracts/2026-12-16/jg_sport_ogl.txt); forma wsparcia; oferty do 04.01.2027 do 15:30 osobiście, pocztą (decyduje data wpływu), przez ePUAP lub e-Doręczenia; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "100 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jelenia Góra",
+          "teryt": "0261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
       "id": "g_8799ea02b7d2e3a0",
       "title": "Konin: regranting 2027 – operator mikrodotacji na rozwój wspólnot i społeczności lokalnych",
       "funder": "Miasto Konin",
@@ -15861,6 +16243,147 @@
       ]
     },
     {
+      "id": "g_b830229792873760",
+      "title": "Szczecin: prowadzenie Centrum Wspierania Organizacji Pozarządowych (I półrocze 2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na powierzenie prowadzenia w pierwszej połowie 2027 r. Centrum Wspierania Organizacji Pozarządowych w Szczecinie – m.in. udostępnianie adresu, biur, sal i sprzętu organizacjom oraz wsparcie ich działalności i inicjatyw mieszkańców. Na zadanie przeznaczono 150 000 zł; wkład własny nie jest wymagany.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "150 000 zł łącznie",
+      "total_budget": 150000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-11",
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=544DBCE631D1403AA7671E1F818817A5",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "wsparcie organizacji pozarządowych"
+      ],
+      "target_groups": [
+        "organizacje pozarządowe"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 30.06.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/PSP/2027/042 (pdf_extracts/2026-12-16/szczecin_sz00_0.txt); forma: powierzenie; oferty do 04.01.2027 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "150 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_15beaf5a76c758c5",
+      "title": "Szczecin: prowadzenie „Inkubatora” dla sektora pozarządowego przy al. Wojska Polskiego 90 (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na powierzenie prowadzenia „Inkubatora” w budynku przy al. Wojska Polskiego 90, wspierającego organizacje w zakresie kultury, edukacji i inicjatyw społecznych oraz współpracę z sektorem kreatywnym. Na zadanie przeznaczono 210 000 zł; wkład finansowy nie jest wymagany, ale może dać dodatkowe punkty.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "210 000 zł łącznie",
+      "total_budget": 210000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-11",
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo",
+        "kultura"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=BE99F0295EC5431FBC1F46E6A53E2FFB",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe",
+        "wsparcie organizacji pozarządowych"
+      ],
+      "target_groups": [
+        "organizacje pozarządowe",
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027 (wg ogłoszenia; tytuł zadania wskazuje I półrocze 2027)",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/PSP/2027/041 (pdf_extracts/2026-12-16/szczecin_sz01_1.txt); forma: powierzenie (wykazany wkład finansowy punktowany dodatkowo); oferty do 04.01.2027 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "210 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
       "id": "g_26f7685f15675bcd",
       "title": "Szkolenie sportowe dzieci i młodzieży w Śródmieściu (2027–2028, Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -15929,6 +16452,76 @@
       ]
     },
     {
+      "id": "g_ad64ae668fc7d29b",
+      "title": "Wrocław: 10. Kongres Wrocławskich Organizacji Pozarządowych (2027)",
+      "funder": "Miasto Wrocław",
+      "source": "Urząd Miejski Wrocławia",
+      "source_name": "Urząd Miejski Wrocławia",
+      "description": "Konkurs Prezydenta Wrocławia na zorganizowanie jubileuszowego, jednodniowego 10. Kongresu Wrocławskich Organizacji Pozarządowych w 2027 r. – wydarzenia wzmacniającego kompetencje NGO, wymianę doświadczeń i współpracę międzysektorową. Planowana dotacja to do 97 500 zł, w formie wsparcia (dotacja do 98% kosztów).",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 97 500 zł (planowana kwota dotacji w 2027 r.)",
+      "total_budget": 97500,
+      "currency": "PLN",
+      "own_contribution": "forma wsparcia: dotacja maks. 98% kosztu całkowitego zadania (min. 2% wkładu)",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-09",
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo"
+      ],
+      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-10-kongres-wroclawskich-organizacji-pozarzadowych",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "wsparcie organizacji pozarządowych",
+        "rozwój wspólnot i społeczności lokalnych"
+      ],
+      "target_groups": [
+        "organizacje pozarządowe"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 15.02.2027 do 31.08.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "BIP UM Wrocławia, karta konkursu 09.12.2026/4511 z ogłoszeniem i korektą ogłoszenia z 10.12.2026 (PDF, pdf_extracts/2026-12-16/wroc_w1_183921.txt); oferty do 04.01.2027 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (98%)",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 97 500 zł (planowana kwota dotacji w 2027 r.)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Wrocław",
+          "teryt": "0264011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
+      ]
+    },
+    {
       "id": "g_02b85b0eb9367a9e",
       "title": "Śródmiejskie wydarzenia sportowo-rekreacyjne (2027–2028, Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -15992,6 +16585,212 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_99b22d6a35d4980d",
+      "title": "Strzelce Opolskie: dotacje na rozwój różnych dyscyplin sportu dla klubów sportowych (2027)",
+      "funder": "Burmistrz Strzelec Opolskich",
+      "source": "Urząd Miejski w Strzelcach Opolskich",
+      "source_name": "Urząd Miejski w Strzelcach Opolskich",
+      "description": "Nabór Burmistrza Strzelec Opolskich na dotacje celowe dla niedziałających dla zysku klubów sportowych z gminy na szkolenia i udział w rozgrywkach w 2027 r. w siatkówce, koszykówce, badmintonie, sportach dalekowschodnich, brydżu, lekkoatletyce, pływaniu, tenisie stołowym i innych dyscyplinach (bez piłki nożnej). Łączna pula to do 327 500 zł; wymagany wkład własny co najmniej 10%.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe działające w innej formie prawnej (ustawa o sporcie)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 327 500 zł łącznie (m.in. siatkówka do 120 000 zł, koszykówka do 117 800 zł, sporty dalekowschodnie do 33 300 zł, badminton do 23 200 zł)",
+      "total_budget": 327500,
+      "currency": "PLN",
+      "own_contribution": "min. 10% wartości zadania (środki własne, z innych źródeł lub wkład osobowy)",
+      "deadline": "2027-01-05",
+      "start_date": "2026-12-14",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://www.strzelceopolskie.pl/main/aktualnosci/nazwa/idn:11640",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy (nie wcześniej niż 23.01.2027) do 30.11.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "Oficjalna strona Urzędu Miejskiego w Strzelcach Opolskich (komunikaty, 14.12.2026) z zarządzeniem nr 282/2026 i ogłoszeniem (skan PDF, OCR: pdf_extracts/2026-12-16/strzelce_282_ogl.txt); tryb uchwały RM nr XX/157/2025 (ustawa o sporcie); wniosek elektronicznie przez generator wniosków, potwierdzenie papierowe lub przez e-Doręczenia do 05.01.2027 do 15:30; dla piłki nożnej zapowiedziano odrębny nabór",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "do 327 500 zł łącznie (m.in. siatkówka do 120 000 zł, koszykówka do 117 800 zł, sporty dalekowschodnie do 33 300 zł, badminton do 23 200 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Strzelce Opolskie",
+          "teryt": "1611053"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
+      "id": "g_0539c85a71567a78",
+      "title": "Szczecin: pomoc lekarsko-weterynaryjna dla kotów wolno żyjących (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na zorganizowanie w 2027 r. pomocy weterynaryjnej (badania, diagnoza, leczenie) dla kotów wolno żyjących pozostających pod opieką społecznych opiekunów kotów w Szczecinie. Na zadanie przeznaczono 150 000 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "150 000 zł łącznie",
+      "total_budget": 150000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2027-01-05",
+      "start_date": "2026-12-14",
+      "status": "aktywny",
+      "category": [
+        "srodowisko"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=AFB670F6B9C0415EA619807F1095389C",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "ekologia i ochrona zwierząt"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 25.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/045 (pdf_extracts/2026-12-16/szczecin_sz02_2.txt); forma: powierzenie; oferty do 05.01.2027 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "150 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_fa9bfaa2db53e2a7",
+      "title": "Szczecin: sterylizacja, kastracja i znakowanie kotów wolno żyjących (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na przeprowadzenie w 2027 r. zabiegów sterylizacji i kastracji oraz czipowania kotów wolno żyjących pod opieką społecznych opiekunów z Kartą Szczecińskiego Społecznego Opiekuna Kotów. Na zadanie przeznaczono 50 000 zł w formie powierzenia.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "50 000 zł łącznie",
+      "total_budget": 50000,
+      "currency": "PLN",
+      "own_contribution": "powierzenie – wkład własny nie jest wymagany",
+      "deadline": "2027-01-05",
+      "start_date": "2026-12-14",
+      "status": "aktywny",
+      "category": [
+        "srodowisko"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=3BEFFD406D3E4F4EA94DFCF0676F337D",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "ekologia i ochrona zwierząt"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 25.01.2027 do 31.12.2027",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/046 (pdf_extracts/2026-12-16/szczecin_sz06_6.txt); forma: powierzenie; oferty do 05.01.2027 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "50 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -16193,6 +16992,77 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_41c42da95647ca99",
+      "title": "Szczecin: prowadzenie Biura Porad Obywatelskich (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na prowadzenie w 2027 r. Biura Porad Obywatelskich w Szczecinie – bezpłatnego poradnictwa obywatelskiego i prawnego, informowania mieszkańców o ich prawach i obowiązkach oraz pomocy w wyborze rozwiązania problemu. Na zadanie przeznaczono 80 000 zł; dotacja do 95% kosztów.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "80 000 zł łącznie",
+      "total_budget": 80000,
+      "currency": "PLN",
+      "own_contribution": "dotacja maks. 95% kosztów zadania (wkład finansowy lub osobowy min. 5%)",
+      "deadline": "2027-01-07",
+      "start_date": "2026-12-15",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "inne"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=0B77F43C63714CBA8197F7CFEDBA603C",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "nieodpłatne poradnictwo obywatelskie",
+        "nieodpłatna pomoc prawna"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 18.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 5
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/KK/2027/047 (pdf_extracts/2026-12-16/szczecin_sz05_5.txt); forma: wsparcie; oferty do 07.01.2027 do 15:00; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%)",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "80 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
@@ -19530,6 +20400,79 @@
       "locality": [],
       "voivodeship_teryt": [
         "28"
+      ]
+    },
+    {
+      "id": "g_36998a57b2117615",
+      "title": "Szczecin: profilaktyka uzależnień behawioralnych w szkołach podstawowych (2027)",
+      "funder": "Prezydent Miasta Szczecin",
+      "source": "Urząd Miasta Szczecin",
+      "source_name": "Urząd Miasta Szczecin",
+      "description": "Konkurs na działania profilaktyczne w szkołach podstawowych dotyczące problemowego korzystania z technologii cyfrowych, skierowane do uczniów, rodziców i opiekunów oraz nauczycieli i wychowawców. Na zadanie przeznaczono 80 000 zł; wymagany wkład rzeczowy lub osobowy co najmniej 10% dotacji.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "80 000 zł łącznie",
+      "total_budget": 80000,
+      "currency": "PLN",
+      "own_contribution": "wkład rzeczowy lub osobowy o wartości min. 10% kwoty przyznanej dotacji (może być zastąpiony środkami finansowymi)",
+      "deadline": "2027-02-05",
+      "start_date": "2026-12-07",
+      "status": "aktywny",
+      "category": [
+        "edukacja",
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.um.szczecin.pl/chapter_11257.asp?soid=D3682A25CC5549CCB3FA16F6BD9D914B",
+      "collected_at": "2026-12-16",
+      "last_checked": "2026-12-16",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny",
+        "nauczyciele i kadra oświaty"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.03 do 30.06 (w ogłoszeniu wpisano rok 2026 – prawdopodobnie omyłka, konkurs dotyczy 2027 r.)",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Szczecin, ogłoszenie konkursu BWOP/WEA/2027/035 (pdf_extracts/2026-12-16/szczecin_sz04_4.txt); forma: wsparcie; oferty do 05.02.2027 do 15:00; termin realizacji w ogłoszeniu podany jako 01.03.2026–30.06.2026; oferty przez generator ofert wskazany w ogłoszeniu wraz z podpisanym potwierdzeniem złożenia; adresaci: podmioty z art. 3 ust. 2 i 3 UoDPPiW",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "80 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Szczecin",
+          "teryt": "3262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
       ]
     },
     {
