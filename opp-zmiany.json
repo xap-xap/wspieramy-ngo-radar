@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-12T06:20:00+01:00",
-  "generated_at": "2026-12-12T06:20:00+01:00",
-  "count": 7,
+  "last_updated": "2026-12-16T06:11:00+01:00",
+  "generated_at": "2026-12-16T06:11:00+01:00",
+  "count": 8,
   "typy": [
     "wykaz",
     "przepis",
@@ -124,6 +124,24 @@
       "straznik": null,
       "newsletter": "NGO bez paniki: „Nowy wykaz OPP na 2027 już jest: sprawdź w 2 minuty, czy Twoja organizacja może liczyć na 1,5%”",
       "dodano": "2026-12-12T06:20:00+01:00"
+    },
+    {
+      "id": "2026-12-15-przepis-rozporzadzenia-wzory-ofert-sprawozdan-zadan-publicznych",
+      "data_publikacji": "2026-12-15",
+      "typ": "przepis",
+      "tytul": "Opublikowano rozporządzenia z nowymi wzorami ofert, umów i sprawozdań z zadań publicznych: obowiązują od 1 lutego 2027",
+      "opis": "W Dzienniku Ustaw ukazały się dwa rozporządzenia Przewodniczącego Komitetu do spraw Pożytku Publicznego z 1 grudnia 2026 r.: w sprawie wzorów ofert, ramowych wzorów umów i wzorów sprawozdań z realizacji zadań publicznych (poz. 1687) oraz w sprawie uproszczonego wzoru oferty i uproszczonego wzoru sprawozdania, stosowanych przy małych grantach (poz. 1674). Oba wchodzą w życie 1 lutego 2027 r. Według komunikatu Komitetu nowe przepisy upraszczają wzory dokumentów i ograniczają załączniki do tych, które wprost wskazano we wzorze oferty lub sprawozdania. Zmiany dotyczą zlecania zadań publicznych, a nie zasad przekazywania 1,5% podatku.",
+      "termin": "2027-02-01",
+      "kogo_dotyczy": "Organizacje pozarządowe, w tym OPP, składające oferty i sprawozdania z realizacji zadań publicznych, oraz samorządy zlecające te zadania",
+      "source_url": "https://www.gov.pl/web/pozytek/rozporzadzenia-z-nowymi-wzorami-ofert-i-sprawozdan-opublikowane-w-dzienniku-ustaw",
+      "ramka": "Od 1 lutego 2027 r. obowiązują nowe wzory ofert, umów i sprawozdań z realizacji zadań publicznych, a także uproszczone wzory dla małych grantów (Dz. U. 2026 poz. 1687 i 1674). Oferty składane wcześniej rozlicza się według dotychczasowych wzorów.",
+      "straznik": {
+        "data": "2027-02-01",
+        "tytul": "Nowe wzory ofert, umów i sprawozdań z zadań publicznych",
+        "przypomnienie": "Od dziś stosuj nowe wzory ofert i sprawozdań z realizacji zadań publicznych, w tym uproszczone wzory dla małych grantów."
+      },
+      "newsletter": "NGO bez paniki: „Nowe wzory ofert i sprawozdań od 1 lutego 2027: co zmienia się w konkursach i małych grantach”",
+      "dodano": "2026-12-16T06:11:00+01:00"
     }
   ]
 }
