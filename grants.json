@@ -1,8 +1,8 @@
 {
   "schema_version": "2.3.0",
-  "last_updated": "2026-12-18T06:01:42+01:00",
-  "generated_at": "2026-12-18T06:01:42+01:00",
-  "count": 310,
+  "last_updated": "2026-12-21T06:05:14+01:00",
+  "generated_at": "2026-12-21T06:05:14+01:00",
+  "count": 288,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,2328 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_1c24a78809df4edc",
-      "title": "14.3 Gotowość cywilna w ramach edukacji dorosłych, Fundusze Europejskie dla Lubuskiego",
-      "funder": "Województwo Lubuskie",
-      "source": "Urząd Marszałkowski Województwa Lubuskiego",
-      "source_name": "Urząd Marszałkowski Województwa Lubuskiego",
-      "description": "Urząd Marszałkowski Województwa Lubuskiego ogłasza nabór wniosków: 14.3 Gotowość cywilna w ramach edukacji dorosłych, Fundusze Europejskie dla Lubuskiego. Wnioski/oferty można składać do 18.12.2026 r. Dostępne środki: pula środków 10 500 000 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "przedsiębiorcy",
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 10500000,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie 100%, wkład własny nie jest wymagany",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-06",
-      "status": "aktywny",
-      "category": [
-        "ochrona_przeciwpozarowa",
-        "edukacja"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/143-gotowosc-cywilna-w-ramach-edukacji-doroslych/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "ratownictwo, ochrona ludności i obrona cywilna"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: termin 06.11–18.12.2026, pula 10 500 000 zł, bez wkładu własnego (podregion gorzowski)",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_32d1f051f87df8df",
-      "title": "4.6 Inwestycje w kulturę i turystykę, Fundusze Europejskie dla Podlaskiego",
-      "funder": "Województwo Podlaskie",
-      "source": "Urząd Marszałkowski Województwa Podlaskiego",
-      "source_name": "Urząd Marszałkowski Województwa Podlaskiego",
-      "description": "Urząd Marszałkowski Województwa Podlaskiego ogłasza nabór wniosków: 4.6 Inwestycje w kulturę i turystykę, Fundusze Europejskie dla Podlaskiego. Wnioski/oferty można składać do 18.12.2026 r. Dostępne środki: pula środków 42 000 000 zł. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "przedsiębiorcy",
-        "JST i instytucje publiczne",
-        "uczelnie i jednostki naukowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 42000000,
-      "currency": "PLN",
-      "own_contribution": "Maks. dofinansowanie 95% wydatków kwalifikowalnych",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-02",
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/46-inwestycje-w-kulture-i-turystyke-5/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "turystyka i krajoznawstwo"
-      ],
-      "target_groups": [],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: termin 02.11–18.12.2026, budżet 42 000 000 zł",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_e67efa60a4ef1a30",
-      "title": "6.13 Usługi społeczne i zdrowotne, Fundusze Europejskie dla Lubuskiego",
-      "funder": "Województwo Lubuskie",
-      "source": "Zarząd Województwa Lubuskiego",
-      "source_name": "Zarząd Województwa Lubuskiego",
-      "description": "Realizacja programu polityki zdrowotnej profilaktyki nadwagi i otyłości wśród dzieci i młodzieży szkolnej w woj. lubuskim; uprawnione m.in. organizacje pozarządowe i podmioty lecznicze.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "przedsiębiorcy",
-        "JST i instytucje publiczne"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 2362815,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie do 95%",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-06",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/613-uslugi-spoleczne-i-zdrowotne-12/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "Termin potwierdzony na funduszeunijne.gov.pl.; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%)",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_fb8f1908ba170363",
-      "title": "8.24 Usługi społeczne i zdrowotne [nabór Nr FEKP.08.24-IZ.00-312/26], Fundusze Europejskie dla Kujaw i Pomorza",
-      "funder": "Województwo Kujawsko-Pomorskie",
-      "source": "Województwo Kujawsko-Pomorskie",
-      "source_name": "Województwo Kujawsko-Pomorskie",
-      "description": "Rozwój usług opiekuńczych przez utworzenie i finansowanie nowych dziennych domów pomocy (DDP). Wnioskodawcą mogą być m.in. organizacje społeczne, pod warunkiem udziału gminy jako lidera lub partnera.",
-      "voivodeships": [
-        "kujawsko-pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "gminy (obowiązkowy udział jako lider lub partner)",
-        "JST",
-        "podmioty lecznicze",
-        "przedsiębiorcy",
-        "związki wyznaniowe"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 13381200,
-      "currency": "PLN",
-      "own_contribution": "Dofinansowanie: 70%",
-      "deadline": "2026-12-18",
-      "start_date": "2026-10-19",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.funduszeunijne.gov.pl/nabory/824-uslugi-spoleczne-i-zdrowotne-nabor-nr-fekp0824-iz00-31226/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Termin (wydłużony do 18.12.2026) potwierdzony na funduszeunijne.gov.pl.; termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21",
-      "voivodeship": [
-        "kujawsko-pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "04"
-      ]
-    },
-    {
-      "id": "g_d2e564464808678e",
-      "title": "Busko-Zdrój: otwarty konkurs ofert nr 1/2027 – środowiskowy dom samopomocy i noclegownia dla mężczyzn",
-      "funder": "Gmina Busko-Zdrój",
-      "source": "Urząd Miasta i Gminy w Busku-Zdroju",
-      "source_name": "Urząd Miasta i Gminy w Busku-Zdroju",
-      "description": "Konkurs Burmistrza Miasta i Gminy Busko-Zdrój na powierzenie w 2027 r. prowadzenia Środowiskowego Domu Samopomocy (typ C i D, min. 35 uczestników; 1 325 080 zł) oraz noclegowni dla bezdomnych mężczyzn (96 000 zł).",
-      "voivodeships": [
-        "swietokrzyskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "ŚDS: 1 325 080 zł; noclegownia: 96 000 zł (2027)",
-      "total_budget": 1421080,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.umig.busko.pl/konkursypw/2027-rok-konkursy/26457-zarzadzenie-burmistrza-miasta-i-gminy-busko-zdroj-w-sprawie-w-sprawie-ogloszenia-otwartego-konkursu-ofert-nr-1-2027-na-realizacje-zadan-publicznych-w-2027-r.html",
-      "collected_at": "2026-12-02",
-      "last_checked": "2026-12-02",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Zarządzenie nr 216/2026 Burmistrza Miasta i Gminy Busko-Zdrój z 27.11.2026, PDF z BIP UMiG (pdftotext, pdf_extracts/2026-12-02/busko216.txt); forma powierzenia; oferty od 27.11 do 18.12.2026; kwota ŚDS zależna od dotacji Wojewody",
-      "voivodeship": [
-        "swietokrzyskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "ŚDS: 1 325 080 zł; noclegownia: 96 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Busko-Zdrój",
-          "teryt": "2601013"
-        }
-      ],
-      "voivodeship_teryt": [
-        "26"
-      ]
-    },
-    {
-      "id": "g_d398ff75c46dbf9a",
-      "title": "Dzielnia – podzielnia i jadłodzielnia przy ul. Berezyńskiej 27B (2027–2029, Warszawa-Praga-Południe)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd Dzielnicy Praga-Południe m.st. Warszawy",
-      "source_name": "Urząd Dzielnicy Praga-Południe m.st. Warszawy",
-      "description": "Prowadzenie w lokalu dzielnicy miejsca wymiany przedmiotów i dzielenia się żywnością w latach 2027–2029, połączone z działaniami społecznymi. Oferty do 18.12.2026, godz. 15:00.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": null,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "srodowisko"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/uchwala-praga-poludnie-4297-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "ekologia i ochrona zwierząt",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "społeczności lokalne"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027–2029",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; uchwała ZD Praga-Południe nr 4297/2026; kwoty dotacji nie odczytano z ogłoszenia (null)",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_0a7feef2869922fd",
-      "title": "FEKP 2.8 Wsparcie służb ratowniczych – zakup sprzętu (nabór FEKP.02.08-IZ.00-316/26)",
-      "funder": "Województwo Kujawsko-Pomorskie",
-      "source": "Urząd Marszałkowski Województwa Kujawsko-Pomorskiego",
-      "source_name": "Urząd Marszałkowski Województwa Kujawsko-Pomorskiego",
-      "description": "Dofinansowanie zakupu specjalistycznego sprzętu i wyposażenia dla służb ratowniczych. Wnioskodawcą jest Oddział Wojewódzki Związku OSP RP; jednostki OSP, oddziały powiatowe ZOSP RP, JST i NGO mogą być partnerami.",
-      "voivodeships": [
-        "kujawsko-pomorskie"
-      ],
-      "recipients": [
-        "osp"
-      ],
-      "other_recipients": [
-        "Oddział Wojewódzki ZOSP RP (wnioskodawca)",
-        "jednostki OSP i JST jako partnerzy"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 21248850,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": "2026-10-26",
-      "status": "aktywny",
-      "category": [
-        "ochrona_przeciwpozarowa"
-      ],
-      "source_url": "https://funduszeue.kujawsko-pomorskie.pl/nabory/dzialanie-2-8-wsparcie-sluzb-ratowniczych-nabor-nr-fekp-02-08-iz-00-316-26/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "ratownictwo, ochrona ludności i obrona cywilna"
-      ],
-      "target_groups": [
-        "strażacy ochotnicy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Termin 18.12.2026 po wydłużeniu (komunikat IZ z 12.11.2026); strona podaje termin zgłaszania błędów WOD2021 do 18.12.2026 10:00.",
-      "voivodeship": [
-        "kujawsko-pomorskie"
-      ],
-      "eligible_entities": [
-        "osp"
-      ],
-      "amount": null,
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "04"
-      ]
-    },
-    {
-      "id": "g_bdae6f3bbc3c301d",
-      "title": "Gliwice: działalność na rzecz osób z niepełnosprawnościami w 2027 r.",
-      "funder": "Prezydent Miasta Gliwice",
-      "source": "Urząd Miejski w Gliwicach",
-      "source_name": "Urząd Miejski w Gliwicach",
-      "description": "Konkurs Prezydenta Miasta Gliwice na usługi wspierające samodzielność i aktywność osób z niepełnosprawnościami, szkolenia i warsztaty, wsparcie ich rodzin oraz obsługę mobilnej komfortki na co najmniej 15 imprezach miejskich w 2027 r. Na zadanie przeznaczono 190 000 zł.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "190 000 zł",
-      "total_budget": 190000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.gliwice.eu/otwarty-konkurs-ofert-na-realizacje-w-2027-r-zadan-publicznych-miasta-gliwice-w-dziedzinie-dzialalnosci-na-rzecz-osob-niepelnosprawnych",
-      "collected_at": "2026-12-14",
-      "last_checked": "2026-12-14",
-      "thematic_areas": [
-        "osoby niepełnosprawne",
-        "rodzina i prawa dziecka"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Urzędu Miejskiego w Gliwicach (Zdrowie i Sprawy Społeczne), PDF ogłoszenia (pdf_extracts/2026-12-14/gl_niep_pdf.txt); oferty do 18.12.2026 przez generator eNGO; bez usług asystenckich i opieki wytchnieniowej",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "190 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gliwice",
-          "teryt": "2466011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_b6c66f691157cae9",
-      "title": "Kluczbork: wsparcie opieki paliatywnej i hospicyjnej w 2027 r.",
-      "funder": "Gmina Kluczbork",
-      "source": "Urząd Miejski w Kluczborku",
-      "source_name": "Urząd Miejski w Kluczborku",
-      "description": "Konkurs na wsparcie działania placówek opieki paliatywnej i hospicyjnej w gminie Kluczbork oraz poprawę komfortu ich usług w 2027 r. Dotacja do 95% kosztów zadania, oferent może złożyć jedną ofertę.",
-      "voivodeships": [
-        "opolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "170 000 zł (kwota prognozowana)",
-      "total_budget": 170000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.kluczbork.eu/plik,24069,ogloszenie-konkursowe-opieka-paliatywna-2027-pdf.pdf",
-      "collected_at": "2026-11-27",
-      "last_checked": "2026-11-27",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "Ogłoszenie Burmistrza Miasta Kluczborka (opieka paliatywna 2027), PDF z BIP UM Kluczbork (pdftotext → pdf_extracts/2026-11-27/kluczbork_24069.txt; termin potwierdzony OCR tesseract pol: 18.12.2026 (piątek) godz. 15:00); forma wsparcia do 95% kosztów; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%)",
-      "voivodeship": [
-        "opolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "170 000 zł (kwota prognozowana)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kluczbork",
-          "teryt": "1604023"
-        }
-      ],
-      "voivodeship_teryt": [
-        "16"
-      ]
-    },
-    {
-      "id": "g_c0a2bbb1c2694ddd",
-      "title": "Lepiej po sąsiedzku 2026 – granty na lokalne inicjatywy (Kaufland)",
-      "funder": "Kaufland Polska",
-      "source": "Kaufland Polska Markety",
-      "source_name": "Kaufland Polska Markety",
-      "description": "Kaufland Polska Markety ogłasza otwarty konkurs ofert: Lepiej po sąsiedzku 2026 – granty na lokalne inicjatywy (Kaufland). Wnioski/oferty można składać do 18.12.2026 r. Dostępne środki: pula środków 2 630 000 zł, maks. 10 000 zł na projekt. Wśród uprawnionych wnioskodawców są organizacje pozarządowe (stowarzyszenia, fundacje).",
-      "voivodeships": [
-        "ogolnopolski"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja",
-        "osp"
-      ],
-      "other_recipients": [
-        "kluby sportowe",
-        "koła gospodyń wiejskich",
-        "instytucje publiczne",
-        "grupy nieformalne pod parasolem organizacji"
-      ],
-      "amount_min": null,
-      "amount_max": 10000,
-      "amount_text": null,
-      "total_budget": 2630000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-02",
-      "status": "aktywny",
-      "category": [
-        "inne",
-        "srodowisko",
-        "kultura",
-        "sport"
-      ],
-      "source_url": "https://lepiejposasiedzku.pl/",
-      "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
-      "thematic_areas": [
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "społeczności lokalne"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": null,
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "OSP oznaczone jako stowarzyszenie (organizacja non-profit); weryfikacja na stronie oryginalnej 2026-11-21: zgłoszenia 02.11–18.12.2026, 10 000 zł na projekt, łącznie 2 630 000 zł",
-      "voivodeship": [
-        "ogolnopolski"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja",
-        "osp"
-      ],
-      "amount": "do 10 000 zł",
-      "scope": "ogolnopolski",
-      "locality": [],
-      "voivodeship_teryt": []
-    },
-    {
-      "id": "g_3cef384390f422a9",
-      "title": "Libiąż: dotacje dla klubów sportowych na rozwój sportu w 2027 r.",
-      "funder": "Burmistrz Libiąża",
-      "source": "Urząd Miejski w Libiążu",
-      "source_name": "Urząd Miejski w Libiążu",
-      "description": "Konkurs na dofinansowanie klubów sportowych działających w gminie Libiąż – szkolenie, udział w rozgrywkach i zawodach. Dotacja może pokryć do 90% kosztów, a zadania mają być zrealizowane w pierwszym półroczu 2027 r.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie"
-      ],
-      "other_recipients": [
-        "kluby sportowe niedziałające w celu osiągnięcia zysku"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "260 000 zł",
-      "total_budget": 260000,
-      "currency": "PLN",
-      "own_contribution": "min. 10% wydatków (dotacja do 90%)",
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://libiaz.pl/2026/11/27/ogloszono-otwarty-konkurs-na-zlecenie-realizacji-zadan-wlasnych-gminy-libiaz-w-zakresie-rozwoju-sportu-na-terenie-gminy-libiaz-w-2027-roku/",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od podpisania umowy do 30.06.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "Strona Urzędu Miejskiego w Libiążu; ogłoszenie Burmistrza Libiąża (uchwała sportowa); wnioskodawcy: kluby sportowe; dotacja do 90% wydatków; wnioski do 18.12.2026; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie"
-      ],
-      "amount": "260 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Libiąż",
-          "teryt": "1203043"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_7d3f4560952e41da",
-      "title": "Pabianice: usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
-      "funder": "Miasto Pabianice",
-      "source": "Miejskie Centrum Pomocy Społecznej w Pabianicach",
-      "source_name": "Miejskie Centrum Pomocy Społecznej w Pabianicach",
-      "description": "Konkurs na powierzenie organizowania i świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania dla mieszkańców Pabianic (bez specjalistycznych usług dla osób z zaburzeniami psychicznymi). Wybrana zostanie jedna oferta.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 2 750 000 zł (2027)",
-      "total_budget": 2750000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.um.pabianice.pl/otwarty-konkurs-ofert/24977/mcps-kd-4320-1-2026",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Zarządzenie nr 22/2026 Dyrektora MCPS w Pabianicach z 26.11.2026 (z upoważnienia Prezydenta), ogłoszenie PDF z BIP UM Pabianice (pdftotext, pdf_extracts/2026-12-01/pabianice_pab44754.txt); forma powierzenia; oferty do 18.12.2026 do godz. 15:00; wybór jednej oferty",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 2 750 000 zł (2027)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Pabianice",
-          "teryt": "1008021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
-    {
-      "id": "g_50120ec1eab70c15",
-      "title": "Powiat Poznański 2027: edukacja – wycieczki edukacyjne, ekologia i szkolny wolontariat",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na wsparcie w 2027 r. zadań edukacyjnych: wycieczek prezentujących atrakcje powiatu, działań integrujących dzieci i młodzież (także z innych krajów), udziału w konkursach, edukacji ekologicznej i szkolnego wolontariatu. Pula wynosi 115 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "115 000 zł łącznie",
-      "total_budget": 115000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład osobowy, rzeczowy lub finansowy min. 20% całkowitych kosztów zadania",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46871,ogloszenie-edukacja.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_edukacja.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "115 000 zł łącznie",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_be9796b9d49cfcb4",
-      "title": "Powiat Poznański 2027: kultura i sztuka – imprezy, filmy, publikacje i inicjatywy lokalne",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na wsparcie w 2027 r. upowszechniania kultury (zwłaszcza wśród dzieci i młodzieży), imprez integrujących społeczność powiatu, produkcji filmowych, publikacji o kulturze powiatu i inicjatyw wspólnot lokalnych. Pula to 625 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "625 000 zł łącznie",
-      "total_budget": 625000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład osobowy, rzeczowy lub finansowy min. 20% całkowitych kosztów zadania",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46872,ogloszenie-kultura-i-sztuka.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_kultura-i-sztuka.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "625 000 zł łącznie",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_aece363de12e83d4",
-      "title": "Powiat Poznański 2027: nawodne patrole ratownictwa wodnego (maj–wrzesień)",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na powierzenie w 2027 r. nawodnych patroli ratownictwa wodnego (łodzie motorowodne i dron) na obszarach wodnych powiatu poza kąpieliskami, od maja do września. Na zadanie przeznaczono do 110 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 110000,
-      "amount_text": "maks. 110 000 zł",
-      "total_budget": 110000,
-      "currency": "PLN",
-      "own_contribution": "powierzenie realizacji zadania",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "ochrona_przeciwpozarowa"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46877,ogloszenie-ratownictwo-ochrona-ludnosci-i-obrona-cywilnej.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "ratownictwo, ochrona ludności i obrona cywilna"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 1.05.2027 do 30.09.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_ratownictwo-ochrona-ludnosci-i-obrona-cywilnej.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "maks. 110 000 zł",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_374a76488405c050",
-      "title": "Powiat Poznański 2027: ochrona i promocja zdrowia – profilaktyka i edukacja zdrowotna",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na 2027 r.: wsparcie promocji zdrowego stylu życia, krwiodawstwa, zdrowia psychicznego, profilaktyki uzależnień i pierwszej pomocy oraz powierzenie programów edukacyjnych dla uczniów (np. „Jestem offline”, do 10–12 tys. zł). Łączna pula to 160 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "160 000 zł łącznie; zadania na powierzenie 10 000–12 000 zł",
-      "total_budget": 160000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład własny min. 20% kosztów; zadania na powierzenie wskazane imiennie w ogłoszeniu",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna",
-        "edukacja"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46876,ogloszenie-ochrona-i-promocja-zdrowia.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "dzieci i młodzież",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027; powierzenie – terminy w ogłoszeniu",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_ochrona-i-promocja-zdrowia.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "160 000 zł łącznie; zadania na powierzenie 10 000–12 000 zł",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_d6f007e1667420f4",
-      "title": "Powiat Poznański 2027: pomoc społeczna – seniorzy, przeciwdziałanie przemocy, niepełnosprawność",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na 2027 r. w pomocy społecznej: przeciwdziałanie przemocy, aktywność seniorów, wolontariat, integracja międzypokoleniowa, wsparcie osób z zaburzeniami psychicznymi i z niepełnosprawnościami, a także zadania na powierzenie (m.in. „Zlot Talentów”, Olimpiada Senioralna, programy dla osób doznających i stosujących przemoc). Łączna pula to 560 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "560 000 zł łącznie; zadania na powierzenie m.in. od 18 000 do 60 000 zł",
-      "total_budget": 560000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład własny min. 20% kosztów; zadania na powierzenie wskazane imiennie w ogłoszeniu",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46875,ogloszenie-pomoc-spoleczna.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027; powierzenie – terminy w ogłoszeniu",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_pomoc-spoleczna.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "560 000 zł łącznie; zadania na powierzenie m.in. od 18 000 do 60 000 zł",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_1b36ff992f15308e",
-      "title": "Powiat Poznański 2027: sport – imprezy powiatowe i Mistrzostwa szkół (kultura fizyczna)",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na 2027 r.: wsparcie upowszechniania sportu wśród dzieci i młodzieży, imprez sportowo-rekreacyjnych o zasięgu powiatowym, udziału młodzieży w zawodach i publikacji o sporcie oraz powierzenie organizacji Mistrzostw szkół powiatu (do 202 000 zł). Łączna pula to 915 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "915 000 zł łącznie; powierzenie „Mistrzostwa szkół powiatu poznańskiego” – maks. 202 000 zł",
-      "total_budget": 915000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład własny min. 20% kosztów; zadania na powierzenie wskazane imiennie w ogłoszeniu",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46873,ogloszenie-kultura-fizyczna.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_kultura-fizyczna.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "915 000 zł łącznie; powierzenie „Mistrzostwa szkół powiatu poznańskiego” – maks. 202 000 zł",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_79b478bcf0cedce4",
-      "title": "Powiat Poznański 2027: turystyka i krajoznawstwo – szlaki, imprezy i promocja atrakcji",
-      "funder": "Powiat Poznański",
-      "source": "Starostwo Powiatowe w Poznaniu",
-      "source_name": "Starostwo Powiatowe w Poznaniu",
-      "description": "Konkurs Zarządu Powiatu w Poznaniu na wsparcie w 2027 r. promocji turystyki i rekreacji, imprez turystycznych o zasięgu powiatowym, odnowy małej infrastruktury i oznakowania szlaków, publikacji oraz innowacyjnej promocji atrakcji powiatu. Pula wynosi 225 000 zł.",
-      "voivodeships": [
-        "wielkopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "225 000 zł łącznie",
-      "total_budget": 225000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: wkład osobowy, rzeczowy lub finansowy min. 20% całkowitych kosztów zadania",
-      "deadline": "2026-12-18",
-      "start_date": "2026-11-27",
-      "status": "aktywny",
-      "category": [
-        "inne"
-      ],
-      "source_url": "https://www.bip.powiat.poznan.pl/plik,46874,ogloszenie-turystyka.pdf",
-      "collected_at": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "thematic_areas": [
-        "turystyka i krajoznawstwo"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "dzieci i młodzież",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "ferie: 12–28.02.2027; pozostałe zadania: 1.03–10.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "BIP Powiatu Poznańskiego; ogłoszenie Zarządu Powiatu w Poznaniu (PDF, pdf_extracts/2026-12-17/pp_turystyka.txt), zbiorcza informacja na powiat.poznan.pl z 26.11.2026; oferty elektronicznie przez generator ofert od 27.11 do 18.12.2026 do 12:00, podpisany wydruk do 23.12.2026; wyniki 28.01.2027; zadania na rzecz mieszkańców powiatu poznańskiego",
-      "voivodeship": [
-        "wielkopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "225 000 zł łącznie",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "poznański",
-          "teryt": "3021"
-        }
-      ],
-      "voivodeship_teryt": [
-        "30"
-      ]
-    },
-    {
-      "id": "g_005ff78b0245efa3",
-      "title": "Przedsięwzięcia kulturalno-artystyczne dla mieszkańców Wilanowa – 2027 (Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "source_name": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "description": "Dotacja na przeglądy, festiwale, koncerty, wystawy, gry terenowe i warsztaty aktywizujące mieszkańców Wilanowa w dziedzinie kultury i dziedzictwa. Pula 35 000 zł. Oferty do 18.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 35000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/uchwala-wilanow-538-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; uchwała ZD Wilanów nr 538/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_b90b17690935f2e9",
-      "title": "Radom: współzawodnictwo sportowe szkół „Radomska Olimpiada Młodzieży” 2027",
-      "funder": "Gmina Miasta Radomia",
-      "source": "Urząd Miejski w Radomiu",
-      "source_name": "Urząd Miejski w Radomiu",
-      "description": "Konkurs na powierzenie organizacji w 2027 r. międzyszkolnych zawodów sportowych w ramach Radomskiej Olimpiady Młodzieży w wielu dyscyplinach. Dotacja pokrywa m.in. obsługę sędziowską, medyczną i nagrody.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "320 000 zł",
-      "total_budget": 320000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport",
-        "edukacja"
-      ],
-      "source_url": "https://bip.radom.pl/ra/wspolpraca-z-ngo/konkursy/79545,Ogloszenie-otwartego-konkursu-ofert-na-powierzenie-realizacji-zadania-publiczneg.html",
-      "collected_at": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "15.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miejskiego w Radomiu; konkurs KZP/BSp/23, ogłoszenie z 26.11.2026 (PDF, pdf_extracts/2026-12-04/radom_137247.txt); powierzenie; termin 18.12.2026 (oferta w generatorze ofert + wersja papierowa)",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "320 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Radom",
-          "teryt": "1463011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_d977cd3bf58ff07b",
-      "title": "Szkolenie i współzawodnictwo sportowe dzieci i młodzieży z Wilanowa – 2027 (Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "source_name": "Urząd Dzielnicy Wilanów m.st. Warszawy",
-      "description": "Dotacje na całoroczne treningi i udział w zawodach dla dzieci i młodzieży, głównie z Wilanowa. Pula 150 000 zł, do 25 000 zł na ofertę; realizacja 11.01–31.12.2027. Oferty do 18.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 25000,
-      "amount_text": null,
-      "total_budget": 150000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/uchwala-wilanow-537-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "11.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; uchwała ZD Wilanów nr 537/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 25 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_c85ca1df1b2f5ee9",
-      "title": "Sztum (MGOPS): pomoc społeczna 2027 – ŚDS w Czerninie, rodzinny dom pomocy, schronienie, usługi opiekuńcze, Klub Senior+",
-      "funder": "Dyrektor Miejsko-Gminnego Ośrodka Pomocy Społecznej w Sztumie",
-      "source": "Miejsko-Gminny Ośrodek Pomocy Społecznej w Sztumie",
-      "source_name": "Miejsko-Gminny Ośrodek Pomocy Społecznej w Sztumie",
-      "description": "Ośrodek pomocy społecznej zleca siedem zadań na 2027 r.: prowadzenie ŚDS w Czerninie, Rodzinnego Domu Pomocy w Postolinie, dziennego ośrodka wsparcia dla seniorów i Klubu Senior+ „Amator”, schronienie dla bezdomnych oraz usługi opiekuńcze i specjalistyczne usługi opiekuńcze.",
-      "voivodeships": [
-        "pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "łącznie 2 722 677,60 zł (7 zadań, od 145 000 zł do 920 877,60 zł)",
-      "total_budget": 2722677.6,
-      "currency": "PLN",
-      "own_contribution": "przy wsparciu – wkład rzeczowy lub osobowy",
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://sztum.pl/files/file_add/download/1614_zalacznik-do-zarzadzenia-nr-021362026-z-dnia-26112026.pdf",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami",
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Strona Miasta i Gminy Sztum; zarządzenie nr 021.36.2026 Dyrektora MGOPS w Sztumie z 26.11.2026 i załącznik – ogłoszenie (PDF, pdf_extracts/2026-12-08/szt1.txt, szt2.txt); powierzenie lub wsparcie zależnie od zadania; oferty do 18.12.2026",
-      "voivodeship": [
-        "pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "łącznie 2 722 677,60 zł (7 zadań, od 145 000 zł do 920 877,60 zł)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Sztum",
-          "teryt": "2216053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "22"
-      ]
-    },
-    {
-      "id": "g_edc31799d7352516",
-      "title": "Warmińsko-mazurskie: kultura fizyczna 2027 – sport dzieci i młodzieży szkolnej, sport wiejski, szkolenie młodzików i juniorów, sport osób z niepełnosprawnościami, finały OOM (termin 18.12.2026)",
-      "funder": "Województwo Warmińsko-Mazurskie",
-      "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
-      "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
-      "description": "Konkurs Zarządu Województwa Warmińsko-Mazurskiego na zadania z zakresu kultury fizycznej w 2027 r. W tej turze (zadania 1.1, 1.3, 2.1, 2.2, 3.3) wspierane są m.in. współzawodnictwo sportowe dzieci i młodzieży szkolnej, sport w środowisku wiejskim i małych miast, wojewódzkie szkolenie uzdolnionych zawodników, udział reprezentantów województwa we współzawodnictwie oraz organizacja finałów Ogólnopolskiej Olimpiady Młodzieży. Wymagany wkład własny min. 10%.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "zad. 1.1: 320 000 zł; 1.3: 540 000 zł; 2.1: 900 000 zł; 2.2: 500 000 zł; 3.3: 500 000 zł (pula całego konkursu 4 530 000 zł)",
-      "total_budget": 2760000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.warmia.mazury.pl/informacja/4514/ogloszenie-otwartych-konkursow-ofert-na-realizacje-w-roku-2027-zadan-publicznych-samorzadu-wojewodztwa-warminsko-mazurskiego-przez-organizacje-pozarzadowe-oraz-podmioty-wymienione-w-art.-3-ust.-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.html",
-      "collected_at": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy",
-        "mieszkańcy obszarów wiejskich"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "w 2027 r. (do 31.12.2027)",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "BIP UMWWM, uchwała nr 54/866/26/VII ZWWM z 23.11.2026, zał. 1 – ogłoszenie PDF (pdftotext, pdf_extracts/2026-11-30/warminsko-mazurskie_uchw_54_866_26_zal1.txt); oferty w generatorze elektronicznym; terminy indywidualne dla zadań (załącznik do ogłoszenia): 18.12.2026 dla zadań 1.1, 1.3, 2.1, 2.2, 3.3; potwierdzenie do 21.12.2026; wkład własny min. 10% całkowitej wartości zadania (warunek formalny)",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "zad. 1.1: 320 000 zł; 1.3: 540 000 zł; 2.1: 900 000 zł; 2.2: 500 000 zł; 3.3: 500 000 zł (pula całego konkursu 4 530 000 zł)",
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_62c4ad63df562c15",
-      "title": "Warszawska Akademia Młodych Liderów 2027–2028",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd m.st. Warszawy",
-      "source_name": "Urząd m.st. Warszawy",
-      "description": "Dotacja na przygotowanie dwóch kolejnych edycji programu dla młodych liderów (13–26 lat) działających w Warszawie, wraz ze współpracą z absolwentami. Kwota 340 000 zł; realizacja 2027–2028. Oferty do 18.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 340000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/zarzadzenie-1801-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "dzieci i młodzież",
-        "nauka, edukacja, oświata i wychowanie",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027–2028",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; zarządzenie Prezydenta m.st. Warszawy nr 1801/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
-    {
-      "id": "g_26550eb4a2d0cc0a",
-      "title": "Wasilków: usługi opiekuńcze w miejscu zamieszkania w 2027 r.",
-      "funder": "Gmina Wasilków",
-      "source": "Urząd Miejski w Wasilkowie",
-      "source_name": "Urząd Miejski w Wasilkowie",
-      "description": "Powierzenie świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania mieszkańców Gminy Wasilków (do 7 608 godzin): pomoc w codziennych potrzebach, opieka higieniczna i pielęgnacja.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "350 000 zł",
-      "total_budget": 350000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.wasilkow.pl/organizacje_pozarzdowe/aktualne_konkursy/ogloszenie-o-otwartym-konkursie-ofert.html",
-      "collected_at": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od zawarcia umowy do 31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miejskiego w Wasilkowie; zarządzenie nr 411.2026 z ogłoszeniem (PDF, pdf_extracts/2026-12-07/was2.txt); powierzenie; termin 18.12.2026",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "350 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wasilków",
-          "teryt": "2002133"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_9a35dea601bf9520",
-      "title": "Wasilków: zajęcia i wydarzenia sportowo-rekreacyjne połączone z profilaktyką uzależnień w 2027 r.",
-      "funder": "Gmina Wasilków",
-      "source": "Urząd Miejski w Wasilkowie",
-      "source_name": "Urząd Miejski w Wasilkowie",
-      "description": "Dotacje na organizację zajęć i wydarzeń sportowo-rekreacyjnych lub udział w nich, połączonych z gminnym programem profilaktyki problemów alkoholowych w Gminie Wasilków. Wymagany wkład rzeczowy lub osobowy min. 10% wnioskowanej dotacji.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "490 000 zł",
-      "total_budget": 490000,
-      "currency": "PLN",
-      "own_contribution": "wkład rzeczowy lub osobowy min. 10% wnioskowanej kwoty dotacji",
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.wasilkow.pl/organizacje_pozarzdowe/aktualne_konkursy/ogloszenie-o-otwartym-konkursie-ofert-na-realizacje-zadania-publicznego-z-zakresu.html",
-      "collected_at": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "przeciwdziałanie uzależnieniom i patologiom"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od zawarcia umowy do 31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "BIP Urzędu Miejskiego w Wasilkowie; zarządzenie nr 410.2026 z ogłoszeniem (PDF, pdf_extracts/2026-12-07/was1.txt); wsparcie; termin 18.12.2026; min. wkład 10% liczony od wnioskowanej dotacji",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "490 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wasilków",
-          "teryt": "2002133"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_706409931400e38b",
-      "title": "Wieliczka: klub samopomocy dla 30 seniorów w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs na powierzenie prowadzenia w 2027 r. ośrodka wsparcia – klubu samopomocy dla 30 osób w podeszłym wieku z gminy Wieliczka, w lokalu oferenta.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "130 000 zł",
-      "total_budget": 130000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975863,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 216/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz216_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "130 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_1d92a8308a1ef55d",
-      "title": "Wieliczka: placówka wsparcia dziennego w formie opiekuńczej dla 35 wychowanków w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs na wsparcie uruchomienia i prowadzenia w lokalu oferenta placówki wsparcia dziennego w formie opiekuńczej dla 35 dzieci i młodzieży z gminy Wieliczka w 2027 r.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 290 000 zł",
-      "total_budget": 290000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna",
-        "edukacja"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975876,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 218/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz218_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma wsparcia (wkład własny osobowy lub rzeczowy, możliwy do zastąpienia finansowym; minimalny poziom nieokreślony)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 290 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_f1fa1c33b7d1e1fa",
-      "title": "Wieliczka: prowadzenie Centrum Opiekuńczo-Mieszkalnego w Węgrzcach Wielkich w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs na powierzenie prowadzenia w 2027 r. Centrum Opiekuńczo-Mieszkalnego w Węgrzcach Wielkich – zadanie z zakresu pomocy społecznej i działalności na rzecz osób z niepełnosprawnościami.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "planowana dotacja 1 800 000 zł",
-      "total_budget": 1800000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975882,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 220/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz220_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia; jeden podmiot może złożyć jedną ofertę",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "planowana dotacja 1 800 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_d621a2bc449ccb93",
-      "title": "Wieliczka: prowadzenie dwóch mieszkań wspomaganych (6 i 5 miejsc) w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs Burmistrza Miasta i Gminy Wieliczka na powierzenie prowadzenia w 2027 r., w lokalu oferenta, dwóch mieszkań wspomaganych dla 6 i 5 osób z niepełnosprawnościami, w podeszłym wieku lub przewlekle chorych z terenu gminy.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "404 976 zł",
-      "total_budget": 404976,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975857,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-na-po.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 215/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz215_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "404 976 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_28202ce94580bb88",
-      "title": "Wieliczka: rehabilitacja i pielęgnacja osób w miejscu zamieszkania i w lokalu oferenta w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs na wsparcie działalności charytatywnej polegającej na pomocy w rehabilitacji i pielęgnacji mieszkańców gminy Wieliczka w ich domach oraz w lokalu oferenta w 2027 r. Forma wsparcia – z wkładem własnym oferenta.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "200 000 zł",
-      "total_budget": 200000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975874,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "działalność charytatywna",
-        "ochrona i promocja zdrowia",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami",
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 217/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz217_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma wsparcia (wkład własny rzeczowy/osobowy; minimalny poziom nieokreślony)",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "200 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_ce49ac15f90a6730",
-      "title": "Wieliczka: usługi opiekuńcze w miejscu zamieszkania dla klientów MGOPS w 2027 r.",
-      "funder": "Gmina Wieliczka",
-      "source": "Urząd Miasta i Gminy w Wieliczce",
-      "source_name": "Urząd Miasta i Gminy w Wieliczce",
-      "description": "Konkurs na powierzenie organizowania i świadczenia w 2027 r. usług opiekuńczych w miejscu zamieszkania dla klientów Miejsko-Gminnego Ośrodka Pomocy Społecznej w Wieliczce.",
-      "voivodeships": [
-        "malopolskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "1 305 000 zł",
-      "total_budget": 1305000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.malopolska.pl/umigwieliczka,a,2975880,zarzadzenie-burmistrza-mig-wieliczka-w-sprawie-ogloszenia-i-przeprowadzenia-otwartego-konkursu-ofert.html",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta i Gminy w Wieliczce, zarządzenie nr 219/2026 Burmistrza MiG Wieliczka (opublikowane 26.11.2026), ogłoszenie PDF (pdftotext, pdf_extracts/2026-12-01/wieliczka_zarz219_2026.txt); oferty w formie papierowej do 18.12.2026 do godz. 14:00 (decyduje data wpływu); forma powierzenia",
-      "voivodeship": [
-        "malopolskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "1 305 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wieliczka",
-          "teryt": "1219053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "12"
-      ]
-    },
-    {
-      "id": "g_b683859015f58bef",
-      "title": "„Włącznik – instytucje otwarte na młodzież” 2027–2028 (Warszawa)",
-      "funder": "Miasto Stołeczne Warszawa",
-      "source": "Urząd m.st. Warszawy",
-      "source_name": "Urząd m.st. Warszawy",
-      "description": "Dotacja na program, który pomaga warszawskim instytucjom otwierać się na młodzież i angażować ją w swoje działania. Kwota 240 000 zł; realizacja 1.02.2027–31.12.2028. Oferty do 18.12.2026.",
-      "voivodeships": [
-        "mazowieckie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": null,
-      "total_budget": 240000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-18",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://um.warszawa.pl/waw/ngo/-/zarzadzenie-1796-2026",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "dzieci i młodzież",
-        "rozwój wspólnot i społeczności lokalnych"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "01.02.2027–31.12.2028",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "strona konkursu na um.warszawa.pl/waw/ngo + ogłoszenie konkursowe DOCX (python-docx) 2026-11-22; zarządzenie Prezydenta m.st. Warszawy nr 1796/2026",
-      "voivodeship": [
-        "mazowieckie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": null,
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Warszawa",
-          "teryt": "1465011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "14"
-      ]
-    },
     {
       "id": "g_f3653b6ddeac5f9f",
       "title": "Brody: prowadzenie placówki wsparcia dziennego w 2027 r.",
@@ -15972,6 +13650,275 @@
       ]
     },
     {
+      "id": "g_6447d3ffab4c86a5",
+      "title": "Reńska Wieś: działalność na rzecz mniejszości narodowych i etnicznych oraz języka regionalnego w 2027 r.",
+      "funder": "Wójt Gminy Reńska Wieś",
+      "source": "Urząd Gminy Reńska Wieś",
+      "source_name": "Urząd Gminy Reńska Wieś",
+      "description": "Konkurs Wójta Gminy Reńska Wieś na wspieranie działalności na rzecz mniejszości narodowych i etnicznych oraz języka regionalnego w 2027 r. Pula wynosi 10 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "10 000 zł",
+      "total_budget": 10000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-06",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://renskawies.pl/wp-content/uploads/2026/12/Konkurs-mniejszość-narodowa.pdf",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "mniejszości narodowe i etniczne"
+      ],
+      "target_groups": [
+        "społeczności lokalne"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Reńska Wieś (wpis z 17.12.2026 „Otwarte konkursy ofert”), ogłoszenie w PDF (skan, OCR pol); oferty w sekretariacie urzędu do 6.01.2027; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "10 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Reńska Wieś",
+          "teryt": "1603062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
+      "id": "g_e87dfdbe75030d6c",
+      "title": "Reńska Wieś: ochrona i promocja zdrowia w 2027 r.",
+      "funder": "Wójt Gminy Reńska Wieś",
+      "source": "Urząd Gminy Reńska Wieś",
+      "source_name": "Urząd Gminy Reńska Wieś",
+      "description": "Konkurs Wójta Gminy Reńska Wieś na zadanie z zakresu ochrony i promocji zdrowia w 2027 r., realizowane dla mieszkańców gminy. Na dotację przeznaczono 150 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "150 000 zł",
+      "total_budget": 150000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-06",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://renskawies.pl/wp-content/uploads/2026/12/Konkurs-CARITAS.pdf",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Reńska Wieś (wpis z 17.12.2026 „Otwarte konkursy ofert”), ogłoszenie w PDF (skan, OCR pol); oferty w sekretariacie urzędu do 6.01.2027; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "150 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Reńska Wieś",
+          "teryt": "1603062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
+      "id": "g_b94695fd7f270c93",
+      "title": "Reńska Wieś: upowszechnianie kultury fizycznej w środowisku wiejskim w 2027 r.",
+      "funder": "Wójt Gminy Reńska Wieś",
+      "source": "Urząd Gminy Reńska Wieś",
+      "source_name": "Urząd Gminy Reńska Wieś",
+      "description": "Konkurs Wójta Gminy Reńska Wieś na upowszechnianie kultury fizycznej na wsi, zwłaszcza wśród dzieci i młodzieży, w 2027 r. Na dotacje przeznaczono 250 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "250 000 zł",
+      "total_budget": 250000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-06",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://renskawies.pl/wp-content/uploads/2026/12/Konkurs-sport.pdf",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "mieszkańcy obszarów wiejskich"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Reńska Wieś (wpis z 17.12.2026 „Otwarte konkursy ofert”), ogłoszenie w PDF (skan, OCR pol); oferty w sekretariacie urzędu do 6.01.2027; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "250 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Reńska Wieś",
+          "teryt": "1603062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
+      "id": "g_fdcc374dd932215d",
+      "title": "Reńska Wieś: wspieranie lokalnych amatorskich zespołów artystycznych w 2027 r.",
+      "funder": "Wójt Gminy Reńska Wieś",
+      "source": "Urząd Gminy Reńska Wieś",
+      "source_name": "Urząd Gminy Reńska Wieś",
+      "description": "Konkurs Wójta Gminy Reńska Wieś na wspieranie działalności lokalnych amatorskich zespołów artystycznych w 2027 r. Pula wynosi 25 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "25 000 zł",
+      "total_budget": 25000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-06",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://renskawies.pl/wp-content/uploads/2026/12/Konkurs-zespoły.pdf",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "twórcy i artyści",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Reńska Wieś (wpis z 17.12.2026 „Otwarte konkursy ofert”), ogłoszenie w PDF (skan, OCR pol); oferty w sekretariacie urzędu do 6.01.2027; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "25 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Reńska Wieś",
+          "teryt": "1603062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
       "id": "g_8be264712914ebcd",
       "title": "Akademia Rozwoju Żłobków – krajowy system wspierania rozwoju opieki wczesnodziecięcej w Polsce 2027–2029",
       "funder": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
@@ -16175,6 +14122,73 @@
       ],
       "voivodeship_teryt": [
         "30"
+      ]
+    },
+    {
+      "id": "g_f7240b0cf472501d",
+      "title": "Lniano: wspieranie i upowszechnianie kultury fizycznej w 2027 r. (konkurs nr 1/2026)",
+      "funder": "Wójt Gminy Lniano",
+      "source": "Urząd Gminy Lniano",
+      "source_name": "Urząd Gminy Lniano",
+      "description": "Otwarty konkurs ofert nr 1/2026 Wójta Gminy Lniano na zadania z zakresu upowszechniania kultury fizycznej realizowane w 2027 r. Na dotacje przeznaczono do 163 000 zł.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "do 163 000 zł",
+      "total_budget": 163000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-07",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://lniano.pl/wiadomosci/156054/otwarty-konkurs-ofert-nr12026--na-realizacjje-zadan-publicznych-",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Lniano, zarządzenie nr 85/2026 z 17.12.2026 (PDF); rozdz. 5: termin składania ofert 7.01.2027 do godz. 15:00 (w § 2 zarządzenia omyłkowo „7 stycznia 2026”); kwota do 163 000 zł",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 163 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Lniano",
+          "teryt": "0414052"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
       ]
     },
     {
@@ -16863,6 +14877,73 @@
       ]
     },
     {
+      "id": "g_e22e175ae3fda984",
+      "title": "Białobrzegi: wspieranie i upowszechnianie kultury fizycznej w 2027 r.",
+      "funder": "Burmistrz Miasta i Gminy Białobrzegi",
+      "source": "Urząd Miasta i Gminy w Białobrzegach",
+      "source_name": "Urząd Miasta i Gminy w Białobrzegach",
+      "description": "Otwarty konkurs ofert Burmistrza Miasta i Gminy Białobrzegi na wsparcie szkolenia sportowego i udziału w rozgrywkach klubów z terenu gminy w 2027 r. Pula dotacji wynosi 335 000 zł, a oferty składa się w formie papierowej w urzędzie.",
+      "voivodeships": [
+        "mazowieckie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "335 000 zł łącznie",
+      "total_budget": 335000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-08",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.bialobrzegi.pl/bia/wspolpraca-z-ngo/konkursy/40239,Otwarty-konkurs-ofert-na-realizacje-w-roku-2027-zadania-publicznego-w-zakresie-w.html",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP UMiG Białobrzegi, zarządzenie nr 135/2026 z 17.12.2026 (PDF, tekst); termin składania ofert do 8.01.2027 godz. 15:30 w sekretariacie urzędu; kwota 335 000 zł; wkład własny – nie odczytano wymogu",
+      "voivodeship": [
+        "mazowieckie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "335 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Białobrzegi",
+          "teryt": "1401013"
+        }
+      ],
+      "voivodeship_teryt": [
+        "14"
+      ]
+    },
+    {
       "id": "g_cae53fde07dfd831",
       "title": "FEWM.07.04-IZ.00-001/26 Zdrowie w pracy",
       "funder": "Województwo Warmińsko-Mazurskie",
@@ -17069,6 +15150,143 @@
       ],
       "voivodeship_teryt": [
         "22"
+      ]
+    },
+    {
+      "id": "g_fbd81fa3d67e5b88",
+      "title": "Murów: ochrona i promocja zdrowia oraz pomoc społeczna w 2027 r. (opieka domowa nad chorymi i niepełnosprawnymi)",
+      "funder": "Wójt Gminy Murów",
+      "source": "Urząd Gminy Murów",
+      "source_name": "Urząd Gminy Murów",
+      "description": "Konkurs Wójta Gminy Murów na pielęgnację i opiekę domową nad osobami chorymi, niepełnosprawnymi, starszymi i samotnymi w 2027 r. Na zadanie przeznaczono 230 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "230 000 zł",
+      "total_budget": 230000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-08",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://murow.pl/7883/zarzadzenie-wojta-w-sprawie-ogloszenia-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-na-terenie-gminy-murow-w-sferze-ochrony-i-promocji-zdrowia-w-tym-dzialalnosci-leczniczej-oraz-pomocy-spolecznej-w-2027-roku.html",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia",
+        "pomoc społeczna",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "seniorzy",
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Murów, zarządzenie z 17.12.2026 z załącznikiem (ogłoszenie, PDF); oferty do 8.01.2027 godz. 14:15; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "230 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Murów",
+          "teryt": "1609062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
+      ]
+    },
+    {
+      "id": "g_3a89fbe1a9eeafcd",
+      "title": "Murów: zajęcia sportowe i współzawodnictwo dzieci, młodzieży i dorosłych w 2027 r.",
+      "funder": "Wójt Gminy Murów",
+      "source": "Urząd Gminy Murów",
+      "source_name": "Urząd Gminy Murów",
+      "description": "Konkurs Wójta Gminy Murów na prowadzenie zajęć sportowych i udział w rozgrywkach dla dzieci, młodzieży i dorosłych w 2027 r. Pula dotacji wynosi 95 000 zł.",
+      "voivodeships": [
+        "opolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "95 000 zł",
+      "total_budget": 95000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-08",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://murow.pl/7885/zarzadzenie-wojta-w-sprawie-ogloszenia-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-na-terenie-gminy-murow-w-sferze-w-sferze-wspierania-i-upowszechniania-kultury-fizycznej-w-2027-roku.html",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Murów, zarządzenie z 17.12.2026 z załącznikiem (ogłoszenie, PDF); oferty w urzędzie lub pocztą (data wpływu) do 8.01.2027 godz. 14:15; realizacja do 31.12.2027",
+      "voivodeship": [
+        "opolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "95 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Murów",
+          "teryt": "1609062"
+        }
+      ],
+      "voivodeship_teryt": [
+        "16"
       ]
     },
     {
@@ -18088,6 +16306,73 @@
       ]
     },
     {
+      "id": "g_2cb34ee086f4bffc",
+      "title": "Zakrzówek: „Asystent osobisty osoby z niepełnosprawnością” – edycja 2027",
+      "funder": "Wójt Gminy Zakrzówek",
+      "source": "Urząd Gminy Zakrzówek",
+      "source_name": "Urząd Gminy Zakrzówek",
+      "description": "Otwarty konkurs Gminy Zakrzówek na realizację usług asystencji osobistej dla osób z niepełnosprawnościami w 2027 r. Pula 318 645 zł ma objąć wsparciem 17 osób.",
+      "voivodeships": [
+        "lubelskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "318 645 zł",
+      "total_budget": 318645,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://zakrzowek.pl/aktualnosci/ogloszenie-otwartego-konkursu-asystent-osobisty-osoby-z-niepelnosprawnoscia-edycja-2027/",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "osoby niepełnosprawne",
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Zakrzówek, aktualność z 18.12.2026; termin składania ofert 11.01.2027 godz. 15:30; 318 645 zł, 17 uczestników",
+      "voivodeship": [
+        "lubelskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "318 645 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Zakrzówek",
+          "teryt": "0607102"
+        }
+      ],
+      "voivodeship_teryt": [
+        "06"
+      ]
+    },
+    {
       "id": "g_044d6c410227d11f",
       "title": "15.2 Zwiększenie odporności i gotowości cywilnej w szkołach (typ B), Fundusze Europejskie dla Małopolski",
       "funder": "Województwo Małopolskie",
@@ -18300,6 +16585,76 @@
       ],
       "voivodeship_teryt": [
         "22"
+      ]
+    },
+    {
+      "id": "g_5b7692e5982604be",
+      "title": "Jasło: zadania z zakresu pomocy społecznej w 2027 r. (osoby niepełnosprawne, rodziny najuboższe, pomoc żywnościowa)",
+      "funder": "Burmistrz Miasta Jasła",
+      "source": "Urząd Miasta Jasła",
+      "source_name": "Urząd Miasta Jasła",
+      "description": "Konkurs Burmistrza Miasta Jasła na trzy zadania z pomocy społecznej w 2027 r.: działania na rzecz osób z niepełnosprawnościami (80 000 zł), pomoc rodzinom najuboższym (30 000 zł) oraz dystrybucję pomocy żywnościowej (20 000 zł). Oferty składa się wyłącznie elektronicznie.",
+      "voivodeships": [
+        "podkarpackie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "130 000 zł łącznie (cz. 1 – 80 000 zł, cz. 2 – 30 000 zł, cz. 3 – 20 000 zł)",
+      "total_budget": 130000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-13",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://um.jaslo.pl/pl/ogloszenie-o-otwartym-konkursie-ofert-na-realizacje-zadan-wlasnych-miasta-jasla-z-zakresu-pomocy-spolecznej-w-2027-roku/",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "osoby niepełnosprawne",
+        "działalność charytatywna"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "rodziny",
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona UM Jasła, ogłoszenie WP.8122.6.2026 z 17.12.2026 (PDF); oferty wyłącznie elektronicznie w systemie wskazanym w ogłoszeniu do 13.01.2027 godz. 23:59; części 1–3: 80 000 / 30 000 / 20 000 zł",
+      "voivodeship": [
+        "podkarpackie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "130 000 zł łącznie (cz. 1 – 80 000 zł, cz. 2 – 30 000 zł, cz. 3 – 20 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Jasło",
+          "teryt": "1805011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "18"
       ]
     },
     {
@@ -18562,6 +16917,74 @@
         "fundacja"
       ],
       "amount": "350 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Łęczyca",
+          "teryt": "1004011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "10"
+      ]
+    },
+    {
+      "id": "g_2f8620a439594cab",
+      "title": "Łęczyca: wspieranie rodziny i systemu pieczy zastępczej w 2027 r. (placówka wsparcia dziennego)",
+      "funder": "Burmistrz Miasta Łęczyca",
+      "source": "Urząd Miejski w Łęczycy",
+      "source_name": "Urząd Miejski w Łęczycy",
+      "description": "Konkurs Burmistrza Miasta Łęczyca na prowadzenie placówki wsparcia dziennego w formie opiekuńczej w ramach wspierania rodziny i pieczy zastępczej. Dotacja wynosi 35 000 zł, a zadanie trwa do 31 maja 2027 r.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "35 000 zł",
+      "total_budget": 35000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://leczyca.info.pl/ogloszenie-otwartego-konkursu-ofert-z-zakresu-wspierania-rodziny-i-systemu-pieczy-zastepczej-2/",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "wspieranie rodziny i piecza zastępcza",
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 31.05.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Miasta Łęczyca, zarządzenie nr 0050.120.218.2026 z 17.12.2026 (PDF); termin składania ofert do 15.01.2027 włącznie; 35 000 zł; realizacja od podpisania umowy do 31.05.2027",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "35 000 zł",
       "scope": "gminny",
       "locality": [
         {
@@ -19040,6 +17463,76 @@
       "locality": [],
       "voivodeship_teryt": [
         "26"
+      ]
+    },
+    {
+      "id": "g_56f354e03793e6e0",
+      "title": "Gniewino: otwarty konkurs ofert na zadania publiczne w 2027 r. (sport, osoby z niepełnosprawnościami i in.)",
+      "funder": "Wójt Gminy Gniewino",
+      "source": "Urząd Gminy Gniewino",
+      "source_name": "Urząd Gminy Gniewino",
+      "description": "Konkurs Wójta Gminy Gniewino na realizację w 2027 r. zadań pożytku publicznego w kilku obszarach, m.in. upowszechniania kultury fizycznej i sportu oraz działalności na rzecz osób z niepełnosprawnościami. Łączna pula to 700 000 zł, z czego 490 000 zł przypada na sport.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "700 000 zł łącznie (m.in. sport 490 000 zł, osoby z niepełnosprawnościami 20 000 zł)",
+      "total_budget": 700000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-22",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport",
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.gniewino.pl/artykul/zarzadzenie-nr-140-2026-w-sprawie-ogloszenia-otwartego-konkursu-ofert-na-realizacje-zadan-publi-1",
+      "collected_at": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "thematic_areas": [
+        "kultura fizyczna i sport",
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "osoby z niepełnosprawnościami",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 1.01.2027 do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Gminy Gniewino, zarządzenie nr 140/2026 z 17.12.2026 (skan PDF „wersja poprawna”, OCR pol); termin składania ofert w urzędzie do 22.01.2027 godz. 14:00; realizacja 1.01–31.12.2027; pula 700 000 zł (sport 490 000 zł, ON 20 000 zł – pozostałe obszary nie w pełni odczytane w OCR)",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "700 000 zł łącznie (m.in. sport 490 000 zł, osoby z niepełnosprawnościami 20 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Gniewino",
+          "teryt": "2215052"
+        }
+      ],
+      "voivodeship_teryt": [
+        "22"
       ]
     },
     {
