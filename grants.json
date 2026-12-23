@@ -1,8 +1,8 @@
 {
   "schema_version": "2.3.0",
-  "last_updated": "2026-12-22T05:55:41+01:00",
-  "generated_at": "2026-12-22T05:55:41+01:00",
-  "count": 267,
+  "last_updated": "2026-12-23T05:48:46+01:00",
+  "generated_at": "2026-12-23T05:48:46+01:00",
+  "count": 256,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -378,1323 +378,6 @@
     }
   ],
   "grants": [
-    {
-      "id": "g_502e1fc1f9385e28",
-      "title": "Białe Błota (GOPS): schronienie z wyżywieniem dla osób w kryzysie bezdomności w 2027 r.",
-      "funder": "Kierownik Gminnego Ośrodka Pomocy Społecznej w Białych Błotach",
-      "source": "Gminny Ośrodek Pomocy Społecznej w Białych Błotach",
-      "source_name": "Gminny Ośrodek Pomocy Społecznej w Białych Błotach",
-      "description": "Ośrodek pomocy społecznej szuka organizacji, która w 2027 r. zapewni schronienie i wyżywienie osobom bezdomnym z gminy Białe Błota.",
-      "voivodeships": [
-        "kujawsko-pomorskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "414 275 zł",
-      "total_budget": 414275,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.bialeblota.pl/artykul/21/14692/kierownik-gminnego-osrodka-pomocy-spolecznej-w-bialych-blotach-oglaszaotwarty-konkurs-ofert-na-realizacje-zadania-publicznego-zzakresu-pomocy-spolecznej-pn-udzielenie-schronienia-wraz-zwyzywieniem-osobom-bezdomnym",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna"
-      ],
-      "target_groups": [
-        "osoby w kryzysie bezdomności"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Gminy Białe Błota; ogłoszenie Kierownika GOPS i zarządzenie nr 30/2026 z 27.11.2026 (PDF, pdf_extracts/2026-12-08/bbl1.txt); oferty do 22.12.2026 godz. 8:00",
-      "voivodeship": [
-        "kujawsko-pomorskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "414 275 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Białe Błota",
-          "teryt": "0403012"
-        }
-      ],
-      "voivodeship_teryt": [
-        "04"
-      ]
-    },
-    {
-      "id": "g_9e1cebdd49e95480",
-      "title": "Gmina Łomża: ekologia, ochrona zwierząt i ochrona dziedzictwa przyrodniczego w 2027 r.",
-      "funder": "Wójt Gminy Łomża",
-      "source": "Urząd Gminy Łomża",
-      "source_name": "Urząd Gminy Łomża",
-      "description": "Otwarty konkurs ofert Wójta Gminy Łomża na wsparcie w 2027 r. zadań z zakresu ekologii i ochrony zwierząt, w tym sterylizacji i adopcji zwierząt, opieki nad bezdomnymi zwierzętami, edukacji ekologicznej oraz ochrony bioróżnorodności i siedlisk. Łączna pula wynosi 260 000 zł, a dotacja może pokryć do 90% kosztów zadania (wymagany wkład własny min. 10%, możliwy w formie rzeczowej lub osobowej).",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "260 000 zł łącznie (2027 r.)",
-      "total_budget": 260000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: dotacja do 90% kosztów; wymagany wkład własny min. 10% (rzeczowy/osobowy, można zastąpić środkami finansowymi)",
-      "deadline": "2026-12-22",
-      "start_date": "2026-12-01",
-      "status": "aktywny",
-      "category": [
-        "srodowisko"
-      ],
-      "source_url": "https://gminalomza.pl/wiadomosc/otwarty-konkurs-ofert-1",
-      "collected_at": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "thematic_areas": [
-        "ekologia i ochrona zwierząt"
-      ],
-      "target_groups": [
-        "społeczności lokalne",
-        "mieszkańcy obszarów wiejskich",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 1.01.2027 do 31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "Oficjalna strona i BIP Gminy Łomża, Zarządzenie nr 281/26 z 1.12.2026 (PDF download.php?id=20631, pdf_extracts/2026-12-18/lomza_gm.txt); pula 260 000 zł; wsparcie do 90%, wkład własny min. 10% (rzeczowy/osobowy lub zastąpiony finansowym); termin składania ofert do 22.12.2026 godz. 15:45; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "260 000 zł łącznie (2027 r.)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łomża",
-          "teryt": "2007022"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_8233e51ce53892c6",
-      "title": "Gorzyce: rehabilitacja ambulatoryjna i domowa dla mieszkańców gminy w 2027 r.",
-      "funder": "Wójt Gminy Gorzyce",
-      "source": "Urząd Gminy Gorzyce",
-      "source_name": "Urząd Gminy Gorzyce",
-      "description": "Konkurs na wsparcie zadania z ochrony zdrowia: zabiegi rehabilitacyjne w gabinecie oraz instruktaż rehabilitacyjny w domach osób, które nie mogą same dotrzeć na zabiegi. Wymagany wkład własny co najmniej 10% wartości dotacji.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 130 000 zł",
-      "total_budget": 130000,
-      "currency": "PLN",
-      "own_contribution": "min. 10% wartości dotacji (rzeczowy lub osobowy)",
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "inne"
-      ],
-      "source_url": "https://bip.gorzyce.pl/download/Ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadan-publicznych-w-dziedzinie-ochrony-i-promocji-zdrowia-w-2027-r,11723.pdf",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 10
-      },
-      "extraction_notes": "BIP Gminy Gorzyce (powiat wodzisławski, 44-350 Gorzyce); ogłoszenie Wójta Gminy Gorzyce (PDF, pdf_extracts/2026-12-08/gor1.txt); wsparcie, wkład min. 10% wartości dotacji; oferty do 22.12.2026 godz. 11:00",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 130 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Gorzyce",
-          "teryt": "2415062"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_ede1a750184fe694",
-      "title": "Kętrzyn: prowadzenie świetlic środowiskowych, opiekuńczo-wychowawczych i socjoterapeutycznych w 2027 r.",
-      "funder": "Miasto Kętrzyn",
-      "source": "Urząd Miasta Kętrzyna",
-      "source_name": "Urząd Miasta Kętrzyna",
-      "description": "Konkurs na prowadzenie w 2027 r. świetlic działających jako placówki wsparcia dziennego dla dzieci i młodzieży z Kętrzyna, z zajęciami profilaktycznymi, socjoterapeutycznymi, pomocą w nauce i wsparciem rodzin. Oferty składa się w wersji papierowej w Urzędzie Miasta Kętrzyna.",
-      "voivodeships": [
-        "warminsko-mazurskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "220 000 zł",
-      "total_budget": 220000,
-      "currency": "PLN",
-      "own_contribution": "wsparcie: min. 20% wkładu własnego (dotacja do 80% kosztów); powierzenie: bez wkładu własnego",
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.miastoketrzyn.pl/organizacje-pozarzadowe/otwarte-konkursy-ofert/c086ce13",
-      "collected_at": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "dzieci i młodzież",
-        "wspieranie rodziny i piecza zastępcza"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "BIP Miasta Kętrzyn; Zarządzenie nr 240/2026 Burmistrza Miasta Kętrzyna z 1.12.2026 z ogłoszeniem (PDF, pdf_extracts/2026-12-04/x01.txt); termin: 22.12.2026 godz. 9:00 (data wpływu); forma wsparcia (min. 20% wkładu) albo powierzenia",
-      "voivodeship": [
-        "warminsko-mazurskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "220 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Kętrzyn",
-          "teryt": "2808011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "28"
-      ]
-    },
-    {
-      "id": "g_d2e56841528bc471",
-      "title": "Lublin: „Dzielnice kultury – Młodzież inspiruje dzielnice 2027”",
-      "funder": "Miasto Lublin",
-      "source": "Urząd Miasta Lublin",
-      "source_name": "Urząd Miasta Lublin",
-      "description": "Konkurs na powierzenie zadań kulturalnych w dzielnicach Lublina w 2027 r., inicjowanych z udziałem młodzieży. Forma powierzenia – bez finansowego wkładu własnego.",
-      "voivodeships": [
-        "lubelskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "100 000 zł do rozdysponowania",
-      "total_budget": 100000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://bip.lublin.eu/urzad-miasta-lublin/ogloszenia/konkursy/2026/mlodziez-inspiruje-dzielnice-2027_ogloszenie-konkursowe,412,28952,2.html",
-      "collected_at": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "społeczności lokalne"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Urzędu Miasta Lublin; ogłoszenie z 1.12.2026 (PDF, pdf_extracts/2026-12-04/lub33_1.txt); powierzenie; termin 22.12.2026 godz. 15:30",
-      "voivodeship": [
-        "lubelskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "100 000 zł do rozdysponowania",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Lublin",
-          "teryt": "0663011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "06"
-      ]
-    },
-    {
-      "id": "g_3449c2911cd65022",
-      "title": "Michałowo: prowadzenie Pracowni Filmu, Dźwięku i Fotografii w 2027 r.",
-      "funder": "Gmina Michałowo",
-      "source": "Urząd Miejski w Michałowie",
-      "source_name": "Urząd Miejski w Michałowie",
-      "description": "Konkurs na organizację, zarządzanie i promocję Pracowni Filmu, Dźwięku i Fotografii w Michałowie w 2027 r. Zostanie wybrana jedna oferta obejmująca cały zakres zadania.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 150000,
-      "amount_text": "do 150 000 zł",
-      "total_budget": 150000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://michalowo.eu/otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-z-zakresu-kultury-i-sztuki-organizacja-zarzadzanie-i-promocja-pracowni-filmu-dzwieku-i-fotografii-w-michalowie-w-2027/",
-      "collected_at": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Strona Gminy Michałowo; ogłoszenie Burmistrza Michałowa z 30.11.2026 (treść HTML, pdf_extracts/2026-12-07/mic1.txt); termin 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 150 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Michałowo",
-          "teryt": "2002073"
-        }
-      ],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
-      "id": "g_5d69a5398b0138fe",
-      "title": "Oleszyce: prowadzenie Środowiskowego Domu Samopomocy w Oleszycach w 2027 r.",
-      "funder": "Burmistrz Miasta i Gminy Oleszyce",
-      "source": "Urząd Miasta i Gminy Oleszyce",
-      "source_name": "Urząd Miasta i Gminy Oleszyce",
-      "description": "Konkurs na powierzenie prowadzenia Środowiskowego Domu Samopomocy w Oleszycach przez cały 2027 rok. Dom ma działać co najmniej 5 dni w tygodniu po 8 godzin; dotacja nie może przekroczyć środków przekazanych na ten cel przez Wojewodę.",
-      "voivodeships": [
-        "podkarpackie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "1 100 133 zł brutto",
-      "total_budget": 1100133,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://oleszyce.pl/?c=mdAktualnosci-cmPokazTresc-1-1969",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.01.2027–31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Gminy Oleszyce; zarządzenie nr 108/2026 Burmistrza Miasta i Gminy Oleszyce z 27.11.2026 z ogłoszeniem (PDF, pdf_extracts/2026-12-08/ole1.txt); powierzenie; oferty do 22.12.2026 godz. 15:00 (data wpływu)",
-      "voivodeship": [
-        "podkarpackie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "1 100 133 zł brutto",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Oleszyce",
-          "teryt": "1809063"
-        }
-      ],
-      "voivodeship_teryt": [
-        "18"
-      ]
-    },
-    {
-      "id": "g_0f20c16c09ebd32e",
-      "title": "Powiat Krośnieński: poradnictwo specjalistyczne i prowadzenie Ośrodka Interwencji Kryzysowej w 2027 r.",
-      "funder": "Zarząd Powiatu Krośnieńskiego",
-      "source": "Starostwo Powiatowe w Krośnie Odrzańskim",
-      "source_name": "Starostwo Powiatowe w Krośnie Odrzańskim",
-      "description": "Konkurs Zarządu Powiatu Krośnieńskiego na powierzenie realizacji w 2027 r. zadania z zakresu pomocy społecznej obejmującego poradnictwo specjalistyczne oraz prowadzenie Ośrodka Interwencji Kryzysowej dla mieszkańców powiatu. Na zadanie zaplanowano 100 000 zł (z wyłączeniem najmu pomieszczeń i kosztów eksploatacyjnych), bez wymaganego wkładu własnego.",
-      "voivodeships": [
-        "lubuskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "100 000 zł (2027 r.)",
-      "total_budget": 100000,
-      "currency": "PLN",
-      "own_contribution": "powierzenie realizacji zadania – wkład własny nie jest wymagany",
-      "deadline": "2026-12-22",
-      "start_date": "2026-12-01",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://powiatkrosnienski.pl/ogloszenie-otwartego-konkursu-ofert-na-powierzenie-zadania-publicznego-z-zakresu-pomocy-spolecznej-poradnictwo-specjalistyczne-i-prowadzenie-osrodka-interwencji-kryzysowej-na-terenie-powiatu-2/",
-      "collected_at": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "wspieranie rodziny i piecza zastępcza"
-      ],
-      "target_groups": [
-        "rodziny",
-        "osoby zagrożone wykluczeniem społecznym",
-        "osoby pokrzywdzone przestępstwem"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 1.01.2027 do 31.12.2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Oficjalna strona Powiatu Krośnieńskiego, Uchwała nr 511/2026 z 1.12.2026 (pdf_extracts/2026-12-18/krosno_odrz_oik_0.txt); forma powierzenia; pula 100 000 zł; oferty papierowo w Starostwie Powiatowym w Krośnie Odrzańskim do 22.12.2026 godz. 15:00",
-      "voivodeship": [
-        "lubuskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "100 000 zł (2027 r.)",
-      "scope": "powiatowy",
-      "locality": [
-        {
-          "type": "powiat",
-          "name": "krośnieński",
-          "teryt": "0802"
-        }
-      ],
-      "voivodeship_teryt": [
-        "08"
-      ]
-    },
-    {
-      "id": "g_212ee29ab7e7c387",
-      "title": "Pszczyna: dowóz dzieci z niepełnosprawnościami do Dziennego Ośrodka Rehabilitacyjno-Wychowawczego w Piasku w 2027 r. (Dotacje I)",
-      "funder": "Burmistrz Pszczyny",
-      "source": "Urząd Miejski w Pszczynie",
-      "source_name": "Urząd Miejski w Pszczynie",
-      "description": "Konkurs Burmistrza Pszczyny (Dotacje I) na powierzenie w 2027 r. dowozu dzieci z niepełnosprawnościami z gminy do Dziennego Ośrodka Rehabilitacyjno-Wychowawczego w Piasku w ramach obowiązku szkolnego. Na zadanie przeznaczono 222 900 zł.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "222 900 zł",
-      "total_budget": 222900,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "edukacja"
-      ],
-      "source_url": "https://bip.pszczyna.pl/bipkod/43710147",
-      "collected_at": "2026-12-14",
-      "last_checked": "2026-12-14",
-      "thematic_areas": [
-        "nauka, edukacja, oświata i wychowanie",
-        "osoby niepełnosprawne",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "BIP Gminy Pszczyna (Współpraca z organizacjami pozarządowymi – konkursy), wpis z 1.12.2026 z PDF zarządzenia nr SG.0050.1405.2026 i ogłoszenia (skan, pdf_extracts/2026-12-14/psz_d1.txt); powierzenie; termin składania ofert wpisany odręcznie w skanie: „22 grudnia 2026” (odczyt wzrokowy), oferty w BOK Urzędu Miejskiego, elektronicznie lub pocztą (decyduje data wpływu); wybór ofert do 30 dni po terminie",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "222 900 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Pszczyna",
-          "teryt": "2410053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_f544afa17c273a3b",
-      "title": "Pszczyna: kultura i ochrona dziedzictwa – wsparcie zadań w 2027 r. (Dotacje II)",
-      "funder": "Burmistrz Pszczyny",
-      "source": "Urząd Miejski w Pszczynie",
-      "source_name": "Urząd Miejski w Pszczynie",
-      "description": "Konkurs Burmistrza Pszczyny (Dotacje II) na wsparcie w 2027 r. prowadzenia Muzeum Prasy Śląskiej, skansenu Zagrody Wsi Pszczyńskiej, Muzeum Dziejów Militarnych Śląska oraz muzycznej edukacji dzieci i młodzieży. Łącznie 360 000 zł; dotacja do 80% kosztów, wkład osobowy lub rzeczowy min. 20%.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 120000,
-      "amount_text": "360 000 zł łącznie (120 000, 35 000, 110 000 i 95 000 zł na poszczególne zadania)",
-      "total_budget": 360000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "kultura"
-      ],
-      "source_url": "https://bip.pszczyna.pl/bipkod/43710147",
-      "collected_at": "2026-12-14",
-      "last_checked": "2026-12-14",
-      "thematic_areas": [
-        "kultura, sztuka, dziedzictwo narodowe",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "ogół mieszkańców",
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od podpisania umowy do 31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "BIP Gminy Pszczyna, wpis z 1.12.2026 z PDF zarządzenia nr SG.0050.1406.2026 i ogłoszenia (skan, pdf_extracts/2026-12-14/psz_d2.txt); wsparcie; dotacja max 80% kosztów, wkład osobowy lub rzeczowy min. 20% (może być zastąpiony środkami finansowymi); termin wpisany odręcznie w skanie: „22.XII.2026” (odczyt wzrokowy); oferty w BOK Urzędu Miejskiego, elektronicznie lub pocztą; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (80%)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "360 000 zł łącznie (120 000, 35 000, 110 000 i 95 000 zł na poszczególne zadania)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Pszczyna",
-          "teryt": "2410053"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_f8695b1fd4289e61",
-      "title": "Rzeczyca: wspieranie i upowszechnianie kultury fizycznej i sportu w 2027 r.",
-      "funder": "Gmina Rzeczyca",
-      "source": "Urząd Gminy w Rzeczycy",
-      "source_name": "Urząd Gminy w Rzeczycy",
-      "description": "Dotacje na zajęcia sportowe i pozalekcyjne (piłka nożna, lekkoatletyka), zawody, obozy i imprezy turystyczne oraz treningi i udział w rozgrywkach dla dzieci, młodzieży i dorosłych z Gminy Rzeczyca.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "140 000 zł (60 000 zł + 80 000 zł)",
-      "total_budget": 140000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://rzeczyca.pl/aktualnosci/wojt-gminy-rzeczyca-oglasza-otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-w-zakresie-wspierania-i-upowszechniania-kultury-fizycznej-i-sportu-na-2027-rok.html",
-      "collected_at": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "thematic_areas": [
-        "kultura fizyczna i sport",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież",
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od podpisania umowy do 31.12.2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Strona Gminy Rzeczyca; ogłoszenie – zał. do zarządzenia nr 105/2026 z 1.12.2026 (PDF, pdf_extracts/2026-12-07/rze1a.txt); wsparcie lub powierzenie; termin 22.12.2026 godz. 10:00 (data wpływu)",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "140 000 zł (60 000 zł + 80 000 zł)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Rzeczyca",
-          "teryt": "1016082"
-        }
-      ],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
-    {
-      "id": "g_7cfc9702f6d089b4",
-      "title": "Województwo Łódzkie: „Wydarzenia sportowe w Łódzkiem” 2027 – trzeci otwarty konkurs ofert",
-      "funder": "Województwo Łódzkie",
-      "source": "Urząd Marszałkowski Województwa Łódzkiego",
-      "source_name": "Urząd Marszałkowski Województwa Łódzkiego",
-      "description": "Konkurs Zarządu Województwa Łódzkiego na organizację w lutym–maju 2027 r. zawodów sportowych i sportowo-rekreacyjnych o zasięgu wojewódzkim (do 10 000 zł), ogólnopolskim (do 30 000 zł) lub międzynarodowym (do 50 000 zł), z udziałem co najmniej 50 zawodników. Dotacja do 80% kosztów, wymagany wkład własny min. 20%.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 50000,
-      "amount_text": "do 10 000 / 30 000 / 50 000 zł wg zasięgu zawodów; pula 400 000 zł",
-      "total_budget": 400000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.lodzkie.pl/ogloszenia/konkursy/otwarte-konkursy-ofert/item/18118-ogłoszenie-trzeciego-otwartego-konkursu-ofert-na-realizację-zadania-publicznego-województwa-łódzkiego-z-zakresu-kultury-fizycznej-w-2027-r-pn-„wydarzenia-sportowe-w-łódzkiem”",
-      "collected_at": "2026-12-03",
-      "last_checked": "2026-12-03",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "1.02.2027–31.05.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 20
-      },
-      "extraction_notes": "BIP Urzędu Marszałkowskiego Województwa Łódzkiego; uchwała ZWŁ nr 1479/26 z 1.12.2026, ogłoszenie w załączniku (PDF, pdf_extracts/2026-12-03/lodz18118_1.txt); termin składania ofert 22.12.2026 (oferty przez elektroniczny generator ofert wskazany w ogłoszeniu); wkład własny niefinansowy min. 20% (może być zastąpiony finansowym); min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (80%)",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 10 000 / 30 000 / 50 000 zł wg zasięgu zawodów; pula 400 000 zł",
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
-    {
-      "id": "g_b484ee5ae98f0775",
-      "title": "Wrocław: profilaktyka uzależnienia od narkotyków i redukcja szkód na osiedlu Ołbin (2027)",
-      "funder": "Miasto Wrocław",
-      "source": "Urząd Miejski Wrocławia",
-      "source_name": "Urząd Miejski Wrocławia",
-      "description": "Konkurs na działania profilaktyczne i redukcję szkód zdrowotnych i społecznych wśród osób zagrożonych używaniem narkotyków i nowych substancji psychoaktywnych oraz ich rodzin na wrocławskim Ołbinie. Planowana dotacja do 192 000 zł, w tym do 100 000 zł środków inwestycyjnych; forma wsparcia (dotacja do 98,5% kosztów).",
-      "voivodeships": [
-        "dolnoslaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym (m.in. kościelne osoby prawne, spółdzielnie socjalne, spółki non-profit)"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "do 192 000 zł (w tym do 100 000 zł środków inwestycyjnych)",
-      "total_budget": 192000,
-      "currency": "PLN",
-      "own_contribution": "forma wsparcia: dotacja maks. 98,5% kosztu całkowitego; przy części inwestycyjnej środki własne/z innych źródeł min. 2 000 zł",
-      "deadline": "2026-12-22",
-      "start_date": "2026-11-30",
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://bip.um.wroc.pl/otwarte-konkursy-ofert/co-profilaktyka-uzaleznienia-od-narkotykow-dla-grup-podwyzszonego-ryzyka-i-dzialania-w-modelu-redukcji-szkod-zdrowotnych-i-spolecznych-na-osiedlu-olbin",
-      "collected_at": "2026-12-16",
-      "last_checked": "2026-12-16",
-      "thematic_areas": [
-        "przeciwdziałanie uzależnieniom i patologiom",
-        "ochrona i promocja zdrowia"
-      ],
-      "target_groups": [
-        "osoby uzależnione i zagrożone uzależnieniem",
-        "rodziny"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "od 18.01.2027 do 31.12.2027",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 1.5
-      },
-      "extraction_notes": "BIP UM Wrocławia, karta konkursu z ogłoszeniem (PDF, pdf_extracts/2026-12-16/wroc_w8_183352.txt); oferty do 22.12.2026 do 12:00; oferta przez generator ofert UM Wrocławia, a następnie wersja papierowa w Wydziale Partycypacji Społecznej UM Wrocławia; adresaci: organizacje pozarządowe i podmioty z art. 3 ust. 2 i 3 UoDPPiW",
-      "voivodeship": [
-        "dolnoslaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 192 000 zł (w tym do 100 000 zł środków inwestycyjnych)",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Wrocław",
-          "teryt": "0264011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "02"
-      ]
-    },
-    {
-      "id": "g_e43b15d4ffe4b15e",
-      "title": "Łaziska Górne: dofinansowanie sportu seniorskiego – udział klubów we współzawodnictwie w 2027 r.",
-      "funder": "Burmistrz Miasta Łaziska Górne",
-      "source": "Urząd Miejski w Łaziskach Górnych",
-      "source_name": "Urząd Miejski w Łaziskach Górnych",
-      "description": "Konkurs na dofinansowanie klubów sportowych z Łazisk Górnych, których drużyny lub zawodnicy w kategorii senior startują we współzawodnictwie organizowanym przez polskie związki sportowe.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie"
-      ],
-      "other_recipients": [
-        "kluby sportowe niedziałające w celu osiągnięcia zysku"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "1 250 000 zł",
-      "total_budget": 1250000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://www.laziska.pl/dla-mieszkancow/komunikaty-urzedowe/konkursy-ofertowe/wpis/zarzadzenie-w-sprawie-ogloszenia-konkursu-na-dofinansowanie-projektow-w-zakresie-sprzyjania-rozwojowi-sportu-w-miescie-laziska-gorne-w-okresie-od-1012027r-do-31122027r",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": null,
-      "min_own_contribution": null,
-      "extraction_notes": "Strona Miasta Łaziska Górne; zarządzenie Burmistrza z 1.12.2026 – konkurs wg uchwały sportowej (PDF, pdf_extracts/2026-12-08/laS.txt); wnioskodawcy: kluby sportowe należące do polskiego związku sportowego; wnioski do 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie"
-      ],
-      "amount": "1 250 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łaziska Górne",
-          "teryt": "2408011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_2eb435343d5441e4",
-      "title": "Łaziska Górne: „Aktywizacja osób 50+” w 2027 r.",
-      "funder": "Burmistrz Miasta Łaziska Górne",
-      "source": "Urząd Miejski w Łaziskach Górnych",
-      "source_name": "Urząd Miejski w Łaziskach Górnych",
-      "description": "Konkurs na powierzenie zadania z pomocy społecznej, w którym organizacja prowadzi zajęcia integracyjne i aktywizujące dla mieszkańców Łazisk Górnych po 50. roku życia.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "60 000 zł",
-      "total_budget": 60000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.laziska.pl/dla-mieszkancow/komunikaty-urzedowe/konkursy-ofertowe/wpis/zarzadzenie-w-sprawie-ogloszenia-ii-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-w-roku-2027",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Miasta Łaziska Górne; II otwarty konkurs ofert – zarządzenie Burmistrza z 1.12.2026 (PDF, pdf_extracts/2026-12-08/laII.txt); powierzenie; oferty do 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "60 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łaziska Górne",
-          "teryt": "2408011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_9c2a054a1d4d21cd",
-      "title": "Łaziska Górne: „Chwila dla Seniora” – wizyty opiekuna z posiłkiem u osób samotnych w 2027 r.",
-      "funder": "Burmistrz Miasta Łaziska Górne",
-      "source": "Urząd Miejski w Łaziskach Górnych",
-      "source_name": "Urząd Miejski w Łaziskach Górnych",
-      "description": "Konkurs na powierzenie usługi cotygodniowych wizyt opiekuna lub asystenta u samotnych, starszych i niesamodzielnych mieszkańców, połączonych z dostarczeniem ciepłego posiłku i wspólnym spędzaniem czasu.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "120 000 zł",
-      "total_budget": 120000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.laziska.pl/dla-mieszkancow/komunikaty-urzedowe/konkursy-ofertowe/wpis/zarzadzenie-w-sprawie-ogloszenia-iii-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-w-roku-2027",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "seniorzy (osoby w wieku emerytalnym)"
-      ],
-      "target_groups": [
-        "seniorzy",
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Miasta Łaziska Górne; III otwarty konkurs ofert – zarządzenie Burmistrza z 1.12.2026 (PDF, pdf_extracts/2026-12-08/laIII.txt); powierzenie; oferty do 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "120 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łaziska Górne",
-          "teryt": "2408011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_29570cf748035b4a",
-      "title": "Łaziska Górne: „Rehabilitacja domowa” dla dorosłych osób niesamodzielnych w 2027 r.",
-      "funder": "Burmistrz Miasta Łaziska Górne",
-      "source": "Urząd Miejski w Łaziskach Górnych",
-      "source_name": "Urząd Miejski w Łaziskach Górnych",
-      "description": "Konkurs na powierzenie usługi rehabilitacji w domu dla dorosłych mieszkańców z niepełnosprawnościami lub niesamodzielnych, którzy mają trudność z dotarciem na zabiegi.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "200 000 zł",
-      "total_budget": 200000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.laziska.pl/dla-mieszkancow/komunikaty-urzedowe/konkursy-ofertowe/wpis/zarzadzenie-w-sprawie-ogloszenia-iv-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-w-roku-2027",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "pomoc społeczna",
-        "osoby niepełnosprawne"
-      ],
-      "target_groups": [
-        "osoby z niepełnosprawnościami"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Miasta Łaziska Górne; IV otwarty konkurs ofert – zarządzenie Burmistrza z 1.12.2026 (PDF, pdf_extracts/2026-12-08/laIV.txt); powierzenie; oferty do 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "200 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łaziska Górne",
-          "teryt": "2408011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_cbd9ed795db8cd02",
-      "title": "Łaziska Górne: „Łaziski Klub Młodzieżowy” – placówka wsparcia dziennego dla młodzieży w 2027 r.",
-      "funder": "Burmistrz Miasta Łaziska Górne",
-      "source": "Urząd Miejski w Łaziskach Górnych",
-      "source_name": "Urząd Miejski w Łaziskach Górnych",
-      "description": "Konkurs na powierzenie prowadzenia klubu dla ok. 15 nastolatków w wieku 13–18 lat jako placówki wsparcia dziennego: warsztaty, spotkania, wycieczki i wydarzenia.",
-      "voivodeships": [
-        "slaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "120 000 zł",
-      "total_budget": 120000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "pomoc_spoleczna"
-      ],
-      "source_url": "https://www.laziska.pl/dla-mieszkancow/komunikaty-urzedowe/konkursy-ofertowe/wpis/zarzadzenie-w-sprawie-ogloszenia-v-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-w-roku-2027",
-      "collected_at": "2026-12-08",
-      "last_checked": "2026-12-08",
-      "thematic_areas": [
-        "wspieranie rodziny i piecza zastępcza",
-        "dzieci i młodzież"
-      ],
-      "target_groups": [
-        "dzieci i młodzież"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "2027",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "Strona Miasta Łaziska Górne; V otwarty konkurs ofert – zarządzenie Burmistrza z 1.12.2026 (PDF, pdf_extracts/2026-12-08/laV.txt); powierzenie; oferty do 22.12.2026 (data wpływu)",
-      "voivodeship": [
-        "slaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "120 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łaziska Górne",
-          "teryt": "2408011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "24"
-      ]
-    },
-    {
-      "id": "g_54598ae34de54744",
-      "title": "Łódź: organizacja imprez sportowo-rekreacyjnych w okresie styczeń–lipiec 2027 r.",
-      "funder": "Miasto Łódź",
-      "source": "Urząd Miasta Łodzi",
-      "source_name": "Urząd Miasta Łodzi",
-      "description": "Konkurs Prezydenta Miasta Łodzi na wsparcie organizacji w Łodzi imprez sportowo-rekreacyjnych o charakterze lokalnym, krajowym lub międzynarodowym, odbywających się od stycznia do lipca 2027 r. Dotacja może pokryć do 95% kosztów, wymagany wkład własny co najmniej 5%.",
-      "voivodeships": [
-        "lodzkie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": null,
-      "amount_text": "pula do 2 250 000 zł",
-      "total_budget": 2250000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-22",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "sport"
-      ],
-      "source_url": "https://bip.uml.lodz.pl/urzad-miasta/ogloszenia-i-zawiadomienia/ogloszenia-urzedu-miasta-lodzi/ogloszenie/otwarty-konkurs-ofert-w-formie-wsparcia-realizacji-zadania-publicznego-wspieranie-i-upowszechnianie-kultury-fizycznej-w-zakresie-organizacji-imprez-sportowo-rekreacyjnych-14-id187084/2026/11/30/",
-      "collected_at": "2026-12-01",
-      "last_checked": "2026-12-01",
-      "thematic_areas": [
-        "kultura fizyczna i sport"
-      ],
-      "target_groups": [
-        "sportowcy",
-        "ogół mieszkańców"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "styczeń–lipiec 2027 r.",
-      "own_contribution_required": true,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 5
-      },
-      "extraction_notes": "Zarządzenie nr 2615/2026 Prezydenta Miasta Łodzi, ogłoszenie PDF z BIP UMŁ (pdftotext, pdf_extracts/2026-12-01/lodz_sport_imprezy_2615.txt); forma wsparcia; oferty w Generatorze Wniosków do 22.12.2026; dotacja max 95% kosztu, wkład własny min. 5% (rzeczowy/osobowy lub finansowy)",
-      "voivodeship": [
-        "lodzkie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "pula do 2 250 000 zł",
-      "scope": "gminny",
-      "locality": [
-        {
-          "type": "gmina",
-          "name": "Łódź",
-          "teryt": "1061011"
-        }
-      ],
-      "voivodeship_teryt": [
-        "10"
-      ]
-    },
     {
       "id": "g_f8ab17923e0671bb",
       "title": "Białystok: Budżet Obywatelski 2027 – wystawa „Żołnierze Wyklęci” na Rynku Kościuszki",
@@ -5821,6 +4504,74 @@
       ]
     },
     {
+      "id": "g_4a948922540c4e7a",
+      "title": "Koszalin: prowadzenie ośrodka wsparcia, w tym domu dla matek z małoletnimi dziećmi i kobiet w ciąży w 2027 r.",
+      "funder": "Prezydent Miasta Koszalina",
+      "source": "Urząd Miejski w Koszalinie",
+      "source_name": "Urząd Miejski w Koszalinie",
+      "description": "Konkurs na prowadzenie w 2027 r. ośrodka wsparcia dla matek z małoletnimi dziećmi i kobiet w ciąży (do 365 osobodni). Na zadanie przeznaczono 33 600 zł; oferty przyjmuje Centrum Usług Społecznych w Koszalinie.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "33 600 zł łącznie",
+      "total_budget": 33600,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-29",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.koszalin.pl/attachments/download/77533",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "wspieranie rodziny i piecza zastępcza"
+      ],
+      "target_groups": [
+        "kobiety",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP UM Koszalin (PDF, tekst); termin składania ofert 29.12.2026 do godz. 8:00 w CUS Koszalin; wyciąg pdf_extracts/2026-12-23/kosz_77533.txt",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "33 600 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Koszalin",
+          "teryt": "3261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
       "id": "g_7c6ed75ba6798494",
       "title": "Kruszwica: rozwój sportu – dotacje dla klubów sportowych w 2027 r.",
       "funder": "Burmistrz Kruszwicy",
@@ -5886,6 +4637,79 @@
       ],
       "voivodeship_teryt": [
         "04"
+      ]
+    },
+    {
+      "id": "g_4d086fc7c704008d",
+      "title": "Legnica: uzależnienia, zdrowie, niepełnosprawność, pomoc społeczna i piecza zastępcza w 2027 r.",
+      "funder": "Prezydent Miasta Legnicy",
+      "source": "Urząd Miasta Legnicy",
+      "source_name": "Urząd Miasta Legnicy",
+      "description": "Prezydent Miasta Legnicy ogłasza konkurs dla organizacji pozarządowych w pięciu zadaniach: profilaktyka uzależnień, ochrona zdrowia, działania na rzecz osób z niepełnosprawnościami, pomoc społeczna oraz wspieranie rodziny i pieczy zastępczej. Łącznie przeznaczono 5 348 328 zł.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "5 348 328 zł łącznie (5 zadań)",
+      "total_budget": 5348328,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-29",
+      "start_date": "2026-12-08",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "http://www.um.bip.legnica.eu/uml/organizacje-pozarzadowe/konkursy-ofert-w-urzedz/ogloszenia/39588,Ogloszenie-otwartego-konkursu-ofert-dla-organizacji-pozarzadowych-na-realizacje-.html",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom",
+        "ochrona i promocja zdrowia",
+        "osoby niepełnosprawne",
+        "pomoc społeczna",
+        "wspieranie rodziny i piecza zastępcza"
+      ],
+      "target_groups": [
+        "osoby uzależnione i zagrożone uzależnieniem",
+        "osoby z niepełnosprawnościami",
+        "rodziny",
+        "osoby zagrożone wykluczeniem społecznym"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP UM Legnica, ogłoszenie z 08.12.2026 + PDF ogłoszenia; kwoty: 350 000, 15 000, 15 000, 1 415 328, 3 553 000 zł; oferty do 29.12.2026 do 16:00; wyciąg pdf_extracts/2026-12-23/legnica.txt",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "5 348 328 zł łącznie (5 zadań)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Legnica",
+          "teryt": "0262011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -14174,6 +12998,221 @@
       ]
     },
     {
+      "id": "g_f20051b0433eb228",
+      "title": "Koszalin: otwarty konkurs ofert na zadania pożytku publicznego w 2027 r. (10 zakresów)",
+      "funder": "Prezydent Miasta Koszalina",
+      "source": "Urząd Miejski w Koszalinie",
+      "source_name": "Urząd Miejski w Koszalinie",
+      "description": "Prezydent Miasta Koszalina ogłasza konkurs dla organizacji pozarządowych w dziesięciu obszarach, m.in. pomocy społecznej, kultury, edukacji, zdrowia, turystyki, wolontariatu i aktywizacji zawodowej. Łączna pula na 2027 r. to 1 050 500 zł.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 050 500 zł łącznie (10 zakresów)",
+      "total_budget": 1050500,
+      "currency": "PLN",
+      "own_contribution": "Wymagany wkład rzeczowy lub osobowy (może być zastąpiony środkami finansowymi)",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "kultura",
+        "edukacja"
+      ],
+      "source_url": "https://bip.koszalin.pl/attachments/download/77779",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "pomoc społeczna",
+        "kultura, sztuka, dziedzictwo narodowe",
+        "kombatanci i osoby represjonowane",
+        "nauka, edukacja, oświata i wychowanie",
+        "ochrona i promocja zdrowia",
+        "wolontariat",
+        "ratownictwo, ochrona ludności i obrona cywilna",
+        "turystyka i krajoznawstwo",
+        "rozwój wspólnot i społeczności lokalnych",
+        "aktywizacja zawodowa"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "osoby zagrożone wykluczeniem społecznym",
+        "wolontariusze"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP UM Koszalin, ogłoszenie z 18.12.2026 (PDF, tekst); oferty 18.12.2026–11.01.2027; kwoty zakresów: 80 000, 363 000, 30 000, 36 000, 100 000, 10 000, 15 000, 36 500, 30 000, 350 000 zł; wyciąg pdf_extracts/2026-12-23/kosz_77779.txt",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 050 500 zł łącznie (10 zakresów)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Koszalin",
+          "teryt": "3261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_73e74bcef7d39aad",
+      "title": "Koszalin: rozwój sportu 2027 – szkolenie i udział w Lidze Centralnej Piłki Ręcznej Kobiet",
+      "funder": "Prezydent Miasta Koszalina",
+      "source": "Urząd Miejski w Koszalinie",
+      "source_name": "Urząd Miejski w Koszalinie",
+      "description": "Konkurs na wsparcie klubu sportowego prowadzącego szkolenie i udział drużyny w rozgrywkach Ligi Centralnej Piłki Ręcznej Kobiet w pierwszym półroczu 2027 r. Dotacja wynosi 100 000 zł i nie może przekroczyć 75% kosztów zadania.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe (także spółki non-profit)"
+      ],
+      "amount_min": null,
+      "amount_max": 100000,
+      "amount_text": "100 000 zł łącznie",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": "Dofinansowanie maks. 75% kosztów całkowitych",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.koszalin.pl/attachments/download/77791",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "kobiety"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "01.01–30.06.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 25
+      },
+      "extraction_notes": "BIP UM Koszalin (PDF, tekst); uchwała o rozwoju sportu; oferty 21.12.2026–11.01.2027; realizacja 01.01–30.06.2027; wyciąg pdf_extracts/2026-12-23/kosz_77791.txt; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (75%)",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "100 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Koszalin",
+          "teryt": "3261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
+      "id": "g_5df24824b24f4548",
+      "title": "Koszalin: wspieranie i upowszechnianie kultury fizycznej w 2027 r.",
+      "funder": "Prezydent Miasta Koszalina",
+      "source": "Urząd Miejski w Koszalinie",
+      "source_name": "Urząd Miejski w Koszalinie",
+      "description": "Konkurs Prezydenta Miasta Koszalina na zadania z zakresu kultury fizycznej realizowane w 2027 r. przez organizacje pozarządowe i podmioty uprawnione. Na zadania przeznaczono 2,2 mln zł.",
+      "voivodeships": [
+        "zachodniopomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2 200 000 zł łącznie",
+      "total_budget": 2200000,
+      "currency": "PLN",
+      "own_contribution": "Wymagany wkład rzeczowy lub osobowy (może być zastąpiony środkami finansowymi)",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.koszalin.pl/attachments/download/77780",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP UM Koszalin, ogłoszenie z 18.12.2026 (PDF, tekst); oferty 18.12.2026–11.01.2027; wyciąg pdf_extracts/2026-12-23/kosz_77780.txt",
+      "voivodeship": [
+        "zachodniopomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2 200 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Koszalin",
+          "teryt": "3261011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "32"
+      ]
+    },
+    {
       "id": "g_a31d746dc4e15309",
       "title": "Lublin: „Miasto kultury w 2027 roku” – konkurs na zadania kulturalne",
       "funder": "Miasto Lublin",
@@ -14309,6 +13348,141 @@
       ],
       "voivodeship_teryt": [
         "06"
+      ]
+    },
+    {
+      "id": "g_4c7a1aee0c03011c",
+      "title": "Ostrowiec Świętokrzyski: rozwój sportu w 2027 r.",
+      "funder": "Prezydent Miasta Ostrowca Świętokrzyskiego",
+      "source": "Urząd Miasta Ostrowca Świętokrzyskiego",
+      "source_name": "Urząd Miasta Ostrowca Świętokrzyskiego",
+      "description": "Prezydent Miasta Ostrowca Świętokrzyskiego zaprasza kluby sportowe działające non-profit do składania wniosków o dotacje na rozwój sportu w 2027 r. Pula wynosi 1 720 000 zł, a klub musi zapewnić co najmniej 10% wkładu finansowego z innych źródeł.",
+      "voivodeships": [
+        "swietokrzyskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe niezaliczane do sektora finansów publicznych"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 720 000 zł łącznie",
+      "total_budget": 1720000,
+      "currency": "PLN",
+      "own_contribution": "Wkład finansowy z innych źródeł min. 10% kosztów",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-22",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.um.ostrowiec.pl/otwarty-konkurs-ofert/33474/zarzadzenie-nr-vi-595-2026",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UM Ostrowiec Św., zarządzenie nr VI/595/2026 z 22.12.2026 (PDF, tekst); termin 11.01.2027 do 15:30; wyciąg pdf_extracts/2026-12-23/ostr_1.txt",
+      "voivodeship": [
+        "swietokrzyskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "1 720 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Ostrowiec Świętokrzyski",
+          "teryt": "2607011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "26"
+      ]
+    },
+    {
+      "id": "g_2b1f80c8db6c94b6",
+      "title": "Ostrowiec Świętokrzyski: rozwój sportu w 2027 r. – sporty ligowe",
+      "funder": "Prezydent Miasta Ostrowca Świętokrzyskiego",
+      "source": "Urząd Miasta Ostrowca Świętokrzyskiego",
+      "source_name": "Urząd Miasta Ostrowca Świętokrzyskiego",
+      "description": "Konkurs dla klubów sportowych na przygotowanie i udział drużyn w rozgrywkach ligowych w 2027 r. Przeznaczono 1 910 000 zł; wymagany jest wkład finansowy z innych źródeł min. 10% kosztów.",
+      "voivodeships": [
+        "swietokrzyskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe niezaliczane do sektora finansów publicznych"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 910 000 zł łącznie",
+      "total_budget": 1910000,
+      "currency": "PLN",
+      "own_contribution": "Wkład finansowy z innych źródeł min. 10% kosztów",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-22",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.um.ostrowiec.pl/otwarty-konkurs-ofert/33476/zarzadzenie-nr-vi-594-2026",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP UM Ostrowiec Św., zarządzenie nr VI/594/2026 z 22.12.2026 (PDF, tekst); termin 11.01.2027 do 15:30; wyciąg pdf_extracts/2026-12-23/ostr_2.txt",
+      "voivodeship": [
+        "swietokrzyskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "1 910 000 zł łącznie",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Ostrowiec Świętokrzyski",
+          "teryt": "2607011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "26"
       ]
     },
     {
@@ -15269,6 +14443,73 @@
       "locality": [],
       "voivodeship_teryt": [
         "28"
+      ]
+    },
+    {
+      "id": "g_79b0ff303a5241df",
+      "title": "Zielona Góra: kultura, sztuka, ochrona dóbr kultury i dziedzictwa narodowego w 2027 r.",
+      "funder": "Prezydent Miasta Zielona Góra",
+      "source": "Urząd Miasta Zielona Góra",
+      "source_name": "Urząd Miasta Zielona Góra",
+      "description": "Prezydent Miasta Zielona Góra zaprasza organizacje do składania ofert na festiwale, wydarzenia kulturalne, edukację artystyczną i ochronę dziedzictwa (m.in. parków i pałaców) w 2027 r. Pula wynosi 1,4 mln zł, a jedna oferta może dotyczyć od 5 000 do 75 000 zł dotacji.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": 5000,
+      "amount_max": 75000,
+      "amount_text": "1 400 000 zł łącznie; 5 000–75 000 zł na ofertę",
+      "total_budget": 1400000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu wymagany wkład rzeczowy lub osobowy (może być zastąpiony środkami finansowymi)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-15",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://www.zielona-gora.pl/wp-content/uploads/2026/12/ogloszenie-KULTURA-2027.pdf",
+      "collected_at": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "Załącznik do zarządzenia nr 1348.2026 Prezydenta Miasta Zielona Góra z 15.12.2026 (PDF, tekst); termin składania ofert do 15.01.2027; maks. 2 oferty na oferenta; wyciąg pdf_extracts/2026-12-23/zg_kultura.txt",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 400 000 zł łącznie; 5 000–75 000 zł na ofertę",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Zielona Góra",
+          "teryt": "0862011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "08"
       ]
     },
     {
