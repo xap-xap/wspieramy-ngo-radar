@@ -1,8 +1,8 @@
 {
   "schema_version": "2.3.0",
-  "last_updated": "2026-12-24T06:05:03+01:00",
-  "generated_at": "2026-12-24T06:05:03+01:00",
-  "count": 266,
+  "last_updated": "2026-12-25T06:08:32+01:00",
+  "generated_at": "2026-12-25T06:08:32+01:00",
+  "count": 290,
   "voivodeships": [
     {
       "code": "dolnoslaskie",
@@ -7649,69 +7649,6 @@
       "voivodeship_teryt": []
     },
     {
-      "id": "g_2d7ff001f764fce5",
-      "title": "Granty na wzmocnienie organizacji społecznych z Podlaskiego – II nabór (do 100 tys. zł)",
-      "funder": "Województwo Podlaskie",
-      "source": "Urząd Marszałkowski Województwa Podlaskiego",
-      "source_name": "Urząd Marszałkowski Województwa Podlaskiego",
-      "description": "Granty do 100 tys. zł, bez wkładu własnego, na rozwój samej organizacji: zarządzanie i procedury, finanse, rzecznictwo, jakość usług, współpracę międzysektorową i nowe metody pracy. Dla organizacji z jednostką w województwie podlaskim, działających w obszarach włączenia społecznego, adaptacyjności, edukacji lub zdrowia. Projekt do 18 miesięcy; jeden grant na organizację. Wnioski elektronicznie do 31.12.2026 r., potem podpisany wydruk do urzędu.",
-      "voivodeships": [
-        "podlaskie"
-      ],
-      "recipients": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "other_recipients": [
-        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
-      ],
-      "amount_min": null,
-      "amount_max": 100000,
-      "amount_text": "do 100 000 zł na organizację; pula blisko 2 mln zł",
-      "total_budget": 2000000,
-      "currency": "PLN",
-      "own_contribution": null,
-      "deadline": "2026-12-31",
-      "start_date": null,
-      "status": "aktywny",
-      "category": [
-        "rozwoj_ngo"
-      ],
-      "source_url": "https://www.podlaskie.eu/fundusze-eu/nabor-wnioskow-o-powierzenie-grantow-dla-organizacji-spoleczenstwa-obywatelskiego-z-terenu-wojewodztwa-podlaskiego-1.html",
-      "collected_at": "2026-11-22",
-      "last_checked": "2026-11-22",
-      "thematic_areas": [
-        "wsparcie organizacji pozarządowych"
-      ],
-      "target_groups": [
-        "organizacje pozarządowe"
-      ],
-      "min_experience_years": null,
-      "min_years_of_activity": null,
-      "min_revenue": null,
-      "requires_opp": false,
-      "max_project_duration": "do 18 miesięcy",
-      "own_contribution_required": false,
-      "min_own_contribution": {
-        "type": "percent",
-        "value": 0
-      },
-      "extraction_notes": "portal województwa podlaskiego 2026-11-22; termin przedłużony do 31.12.2026 (uchwała zmieniająca z 13.10.2026); pula „blisko 2 mln zł” wg strony",
-      "voivodeship": [
-        "podlaskie"
-      ],
-      "eligible_entities": [
-        "stowarzyszenie",
-        "fundacja"
-      ],
-      "amount": "do 100 000 zł na organizację; pula blisko 2 mln zł",
-      "scope": "wojewodzki",
-      "locality": [],
-      "voivodeship_teryt": [
-        "20"
-      ]
-    },
-    {
       "id": "g_51750d80d320a9a3",
       "title": "Jędrzejów: wspieranie kultury fizycznej i sportu w 2027 r.",
       "funder": "Burmistrz Miasta Jędrzejowa",
@@ -8409,6 +8346,66 @@
       ],
       "voivodeship_teryt": [
         "16"
+      ]
+    },
+    {
+      "id": "g_1f9a9f3f11fd02e5",
+      "title": "Województwo Dolnośląskie: „Badania Ruchu Turystycznego na Dolnym Śląsku w 2027 roku”",
+      "funder": "Województwo Dolnośląskie",
+      "source": "Urząd Marszałkowski Województwa Dolnośląskiego",
+      "source_name": "Urząd Marszałkowski Województwa Dolnośląskiego",
+      "description": "Zarząd Województwa Dolnośląskiego ogłasza konkurs na realizację w 2027 r. zadania publicznego z zakresu turystyki i krajoznawstwa pn. „Badania Ruchu Turystycznego na Dolnym Śląsku w 2027 roku”. Na zadanie przeznaczono 100 000 zł, a realizacja przewidziana jest od 1 lutego do końca 2027 r.",
+      "voivodeships": [
+        "dolnoslaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "100 000 zł",
+      "total_budget": 100000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2026-12-31",
+      "start_date": "2026-12-10",
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://umwd.dolnyslask.pl/turystyka/otwarte-konkursy-ofert/ogloszenia-konkursowe/konkursy-2027/",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "turystyka i krajoznawstwo"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona UMWD (dział Turystyka, konkursy 2027), uchwała nr 5449/VI/26 z 07.12.2026; oferty od 10.12.2026 do 31.12.2026 do 15:30; załączniki PDF ogłoszenia zwracają 404, dane z treści strony; wyciąg pdf_extracts/2026-12-25/dolnoslaskie_turystyka_badania.txt",
+      "voivodeship": [
+        "dolnoslaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "100 000 zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "02"
       ]
     },
     {
@@ -9178,6 +9175,74 @@
       ]
     },
     {
+      "id": "g_65adcf747bb61d8f",
+      "title": "Mrocza: rozwój sportu – dotacje dla klubów sportowych w 2027 r.",
+      "funder": "Burmistrz Miasta i Gminy Mrocza",
+      "source": "Urząd Miasta i Gminy w Mroczy",
+      "source_name": "Urząd Miasta i Gminy w Mroczy",
+      "description": "Burmistrz Miasta i Gminy Mrocza ogłasza otwarty konkurs ofert nr 1 na realizację w 2027 r. zadań z zakresu rozwoju sportu przez kluby sportowe działające na terenie gminy: udział w rozgrywkach ligowych, obozy sportowe i programy szkolenia sportowego. Na konkurs przeznaczono 280 000 zł, a dotacja może wynieść do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe działające na terenie Gminy Mrocza, niedziałające w celu osiągnięcia zysku"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "280 000 zł",
+      "total_budget": 280000,
+      "currency": "PLN",
+      "own_contribution": "Dotacja do 90% planowanych kosztów realizacji zadania",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://mrocza.pl/aktualnosci/otwarty-konkurs-ofert-na-realizacje-zadan-z-zakresu-rozwoju-sportu-na-terenie-gminy-mrocza-w-2027-r.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "Strona UMiG Mrocza, zarządzenie nr 0050.223.2026 z 18.12.2026 z załącznikiem-ogłoszeniem (PDF, tekst); oferty do 04.01.2027 do 15:00; wyciąg pdf_extracts/2026-12-25/mrocza.txt; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (90%)",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "280 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Mrocza",
+          "teryt": "0410023"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
       "id": "g_0364aa275e1749ff",
       "title": "Profilaktyka alkoholizmu, narkomanii i przemocy domowej w Śródmieściu (2027–2028, Warszawa)",
       "funder": "Miasto Stołeczne Warszawa",
@@ -9684,6 +9749,70 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_6044cd680dc779f8",
+      "title": "Województwo Śląskie: Ogólnopolska Olimpiada Młodzieży w sportach zimowych 2027",
+      "funder": "Województwo Śląskie",
+      "source": "Urząd Marszałkowski Województwa Śląskiego",
+      "source_name": "Urząd Marszałkowski Województwa Śląskiego",
+      "description": "Zarząd Województwa Śląskiego ogłasza konkurs na zadanie publiczne w dziedzinie kultury fizycznej pn. „Ogólnopolska Olimpiada Młodzieży w sportach zimowych”, realizowane od podpisania umowy do końca czerwca 2027 r. Na zadanie przeznaczono 1 410 000 zł; zlecenie w formie wsparcia, wymagany jest finansowy wkład własny.",
+      "voivodeships": [
+        "slaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym",
+        "stowarzyszenia jednostek samorządu terytorialnego",
+        "spółdzielnie socjalne",
+        "kluby sportowe będące spółkami non-profit"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "1 410 000 zł",
+      "total_budget": 1410000,
+      "currency": "PLN",
+      "own_contribution": "Wsparcie; wymagany wkład własny finansowy bez określonej minimalnej wartości (praca wolontariuszy nie może stanowić całego wkładu)",
+      "deadline": "2027-01-04",
+      "start_date": "2026-12-11",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.slaskie.pl/ogloszenia_i_aktualnosci/konkursy/konkursy_2/zarzad-wojewodztwa-slaskiego-oglasza-konkurs-a-ogloszenie-otwartego-konkursu-ofert-na-zadanie-publiczne-wojewodztwa-slaskiego-w-dziedzinie-kultury-fizycznej-pn-ogolnopolska-olimpiada-mlodziezy-w-sportach-zimowych.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 30.06.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Samorządu Województwa Śląskiego, uchwała nr 2713/205/VII/2026 z 10.12.2026 z załącznikiem-ogłoszeniem (DOCX); oferty do 04.01.2027 do 15:30; wyciąg pdf_extracts/2026-12-25/slaskie_oom_zimowe.txt",
+      "voivodeship": [
+        "slaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 410 000 zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -11948,6 +12077,75 @@
       ]
     },
     {
+      "id": "g_d1c481da529a4382",
+      "title": "Ryjewo: kultura fizyczna i sport w 2027 r.",
+      "funder": "Wójt Gminy Ryjewo",
+      "source": "Urząd Gminy Ryjewo",
+      "source_name": "Urząd Gminy Ryjewo",
+      "description": "Wójt Gminy Ryjewo ogłasza konkurs na zadania publiczne w 2027 r. w zakresie kultury fizycznej i sportu, m.in. prowadzenie sekcji piłki ręcznej, piłki nożnej, tenisa stołowego i siatkówki, zawody i imprezy rekreacyjne, także dla osób z niepełnosprawnościami. Planowana pula to 256 000 zł.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "256 000 zł",
+      "total_budget": 256000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-08",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://ryjewo.pl/aktualnosci/ogloszenie-w-sprawie-otwartego-konkursu-ofert-na-realizacje-zadan-pozytku-publicznego-oraz-otwartego-naboru-kandydatow-na-czlonkow-komisji-konkursowej-w-zakresie-kultura-fizyczna-i-sport.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "osoby z niepełnosprawnościami",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona UG Ryjewo, zarządzenie nr 110/26 z 17.12.2026 z ogłoszeniem (PDF, tekst); oferty do 08.01.2027 do 14:00; wyciąg pdf_extracts/2026-12-25/ryjewo.txt",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "256 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Ryjewo",
+          "teryt": "2207052"
+        }
+      ],
+      "voivodeship_teryt": [
+        "22"
+      ]
+    },
+    {
       "id": "g_fcd7d843d2873d03",
       "title": "Tarnowskie Góry: utrzymanie i funkcjonowanie gminnej bazy sportowej w 2027 r.",
       "funder": "Burmistrz Miasta Tarnowskie Góry",
@@ -12446,7 +12644,7 @@
       "funder": "Województwo Warmińsko-Mazurskie",
       "source": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
       "source_name": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego",
-      "description": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego planuje nabór w działaniu 12.1 Rewitalizacja obszarów miejskich (FEWM.12.01-IZ.00-001/26) na przebudowę i remont budynków oraz zagospodarowanie przestrzeni publicznych na obszarach z gminnych programów rewitalizacji. Wnioski będzie można składać od 1.12.2026 do 11.01.2027 r. (termin wydłużony); pula 24 840 914 zł, a wśród uprawnionych są organizacje pozarządowe.",
+      "description": "Urząd Marszałkowski Województwa Warmińsko-Mazurskiego prowadzi nabór w działaniu 12.1 Rewitalizacja obszarów miejskich (FEWM.12.01-IZ.00-001/26) na przebudowę i remont budynków oraz zagospodarowanie przestrzeni publicznych na obszarach z gminnych programów rewitalizacji. Wnioski można składać od 1.12.2026 do 11.01.2027 r. (termin wydłużony); pula 24 840 914 zł, a wśród uprawnionych są organizacje pozarządowe.",
       "voivodeships": [
         "warminsko-mazurskie"
       ],
@@ -12465,13 +12663,13 @@
       "own_contribution": "Dofinansowanie 85%",
       "deadline": "2027-01-11",
       "start_date": "2026-12-01",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "inne"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/121-rewitalizacja-obszarow-miejskich-2/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "rewitalizacja"
       ],
@@ -12483,7 +12681,7 @@
       "max_project_duration": null,
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: nabór planowany 01.12–15.12.2026, pula 24 840 914 zł; weryfikacja ręczna 2026-11-26: komunikat z 23.11.2026 – termin składania wniosków wydłużony z 15.12.2026 do 11.01.2027, rozstrzygnięcie wrzesień 2027; nabór nadal oznaczony jako planowany (start 1.12.2026) (źródło: https://www.funduszeunijne.gov.pl/nabory/121-rewitalizacja-obszarow-miejskich-2/)",
+      "extraction_notes": "weryfikacja na stronie oryginalnej 2026-11-21: nabór planowany 01.12–15.12.2026, pula 24 840 914 zł; 2026-12-25: strona funduszeunijne.gov.pl oznacza nabór jako AKTUALNY, od 01.12.2026 do 11.01.2027; status zmieniony na aktywny; weryfikacja ręczna 2026-12-25: 2026-12-25: strona naboru oznacza go jako AKTUALNY, od 01.12.2026 do 11.01.2027; status zmieniony z do_weryfikacji na aktywny. Wcześniej: komunikat z 23.11.2026 – termin wydłużony z 15.12.2026 do 11.01.2027. (źródło: https://www.funduszeunijne.gov.pl/nabory/121-rewitalizacja-obszarow-miejskich-2/)",
       "voivodeship": [
         "warminsko-mazurskie"
       ],
@@ -13127,6 +13325,134 @@
       ]
     },
     {
+      "id": "g_0e7666a96d17ae80",
+      "title": "Pomorskie: „Rozwój kultury 2027” – zadania z dotacją nieprzekraczającą 40 tys. zł",
+      "funder": "Województwo Pomorskie",
+      "source": "Urząd Marszałkowski Województwa Pomorskiego",
+      "source_name": "Urząd Marszałkowski Województwa Pomorskiego",
+      "description": "Zarząd Województwa Pomorskiego ogłasza konkurs na zadania z zakresu rozwoju kultury i sztuki oraz ochrony dóbr kultury i dziedzictwa narodowego w 2027 r., w którym dotacja na zadanie wynosi do 40 000 zł. Na konkurs przeznaczono 1 300 000 zł, a oferent musi zapewnić wkład własny co najmniej 2%.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 40000,
+      "amount_text": "1 300 000 zł",
+      "total_budget": 1300000,
+      "currency": "PLN",
+      "own_contribution": "Wkład własny finansowy, osobowy lub rzeczowy co najmniej 2% kosztów",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://pomorskie.eu/wp-content/uploads/2026/12/Uchwala-Nr-1663.249.26-wraz-z-zalacznikami.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "Strona pomorskie.eu (Urząd Marszałkowski Województwa Pomorskiego), „Nabór w otwartych konkursach ofert na rok 2027” z 17.12.2026; uchwała nr 1663/249/26 z załącznikami (PDF, skan, OCR); oferty do 11.01.2027 do 15:45; wyciągi pdf_extracts/2026-12-25/pomorskie_kultura_1663.txt",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 300 000 zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "22"
+      ]
+    },
+    {
+      "id": "g_5a3b345e2f73a435",
+      "title": "Pomorskie: „Rozwój kultury 2027” – zadania z dotacją od 40 tys. zł",
+      "funder": "Województwo Pomorskie",
+      "source": "Urząd Marszałkowski Województwa Pomorskiego",
+      "source_name": "Urząd Marszałkowski Województwa Pomorskiego",
+      "description": "Zarząd Województwa Pomorskiego ogłasza konkurs na zadania z zakresu rozwoju kultury i sztuki oraz ochrony dóbr kultury i dziedzictwa narodowego w 2027 r., w którym dotacja na zadanie wynosi od 40 000 zł do 70 000 zł. Na konkurs przeznaczono 1 900 000 zł, a oferent musi zapewnić wkład własny co najmniej 2%.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": 40000,
+      "amount_max": null,
+      "amount_text": "1 900 000 zł",
+      "total_budget": 1900000,
+      "currency": "PLN",
+      "own_contribution": "Wkład własny finansowy, osobowy lub rzeczowy co najmniej 2% kosztów",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://pomorskie.eu/wp-content/uploads/2026/12/Uchwala-Nr-1664.249.26-wraz-z-zalacznikami.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "Strona pomorskie.eu (Urząd Marszałkowski Województwa Pomorskiego), „Nabór w otwartych konkursach ofert na rok 2027” z 17.12.2026; uchwała nr 1664/249/26 z załącznikami (PDF, skan, OCR); oferty do 11.01.2027 do 15:45; wyciągi pdf_extracts/2026-12-25/pomorskie_kultura_1664.txt",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "1 900 000 zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "22"
+      ]
+    },
+    {
       "id": "g_45371ed53c258b0d",
       "title": "Rabka-Zdrój: kultura, sztuka i ochrona dziedzictwa – wsparcie zadań w 2027 r.",
       "funder": "Burmistrz Rabki-Zdroju",
@@ -13318,6 +13644,71 @@
       ]
     },
     {
+      "id": "g_6518e4d2ae5158d5",
+      "title": "Województwo Pomorskie: „Pomorskie dla kultury” – pilotażowy program aktywizacji kulturalnej małych ośrodków miejskich i wsi 2027",
+      "funder": "Województwo Pomorskie",
+      "source": "Urząd Marszałkowski Województwa Pomorskiego",
+      "source_name": "Urząd Marszałkowski Województwa Pomorskiego",
+      "description": "Zarząd Województwa Pomorskiego ogłasza pilotażowy konkurs na działania aktywizujące kulturalnie mieszkańców małych ośrodków miejskich i wsi w 2027 r. Na konkurs przeznaczono 200 000 zł, maksymalne dofinansowanie projektu to 25 000 zł, a oferent musi zapewnić wkład własny co najmniej 2%.",
+      "voivodeships": [
+        "pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 25000,
+      "amount_text": "200 000 zł",
+      "total_budget": 200000,
+      "currency": "PLN",
+      "own_contribution": "Wkład własny finansowy, osobowy lub rzeczowy co najmniej 2% kosztów",
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://pomorskie.eu/wp-content/uploads/2026/12/Uchwala-Nr-1662.249.26-wraz-z-zalacznikami.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "twórcy i artyści",
+        "mieszkańcy obszarów wiejskich"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.01.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 2
+      },
+      "extraction_notes": "Strona pomorskie.eu (Urząd Marszałkowski Województwa Pomorskiego), „Nabór w otwartych konkursach ofert na rok 2027” z 17.12.2026; uchwała nr 1662/249/26 z załącznikami (PDF, skan, OCR); oferty do 11.01.2027 do 15:45; wyciągi pdf_extracts/2026-12-25/pomorskie_kultura_1662.txt",
+      "voivodeship": [
+        "pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "200 000 zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "22"
+      ]
+    },
+    {
       "id": "g_2cb34ee086f4bffc",
       "title": "Zakrzówek: „Asystent osobisty osoby z niepełnosprawnością” – edycja 2027",
       "funder": "Wójt Gminy Zakrzówek",
@@ -13385,6 +13776,73 @@
       ]
     },
     {
+      "id": "g_52d0f34d70382e75",
+      "title": "Zwierzyn: prowadzenie Dziennego Domu Seniora+ i klubów seniora w 2027 r.",
+      "funder": "Wójt Gminy Zwierzyn",
+      "source": "Urząd Gminy Zwierzyn",
+      "source_name": "Urząd Gminy Zwierzyn",
+      "description": "Wójt Gminy Zwierzyn ogłasza konkurs na powierzenie w 2027 r. zadania z zakresu działalności na rzecz osób w wieku emerytalnym: prowadzenie Dziennego Domu Seniora+ w Gościmcu, Klubu Senior+ w Zwierzynie i Klubu Seniora w Przysiece dla co najmniej 40–50 osób 60+. Po zmianie ogłoszenia planowana kwota wynosi 480 000 zł, a termin składania ofert przesunięto na 11.01.2027.",
+      "voivodeships": [
+        "lubuskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "480 000 zł",
+      "total_budget": 480000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-11",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://zwierzyn.pl/aktualnosci/konkurs-ofert-.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "seniorzy (osoby w wieku emerytalnym)",
+        "pomoc społeczna"
+      ],
+      "target_groups": [
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 12.01.2027 do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Gminy Zwierzyn, zarządzenie nr WG.0050.102.2026 z 17.12.2026 z ogłoszeniem (PDF) oraz zmiana nr WG.0050.103.2026 z 21.12.2026 (kwota 480 000 zł, termin ofert 11.01.2027 godz. 15:30); wyciągi pdf_extracts/2026-12-25/zwierzyn_ogloszenie.txt i zwierzyn_zmiana.txt",
+      "voivodeship": [
+        "lubuskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "480 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Zwierzyn",
+          "teryt": "0806052"
+        }
+      ],
+      "voivodeship_teryt": [
+        "08"
+      ]
+    },
+    {
       "id": "g_044d6c410227d11f",
       "title": "15.2 Zwiększenie odporności i gotowości cywilnej w szkołach (typ B), Fundusze Europejskie dla Małopolski",
       "funder": "Województwo Małopolskie",
@@ -13411,14 +13869,14 @@
       "own_contribution": "Dofinansowanie: 100%",
       "deadline": "2027-01-12",
       "start_date": "2026-10-29",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "ochrona_przeciwpozarowa",
         "edukacja"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/zwiekszenie-odpornosci-i-gotowosci-cywilnej-w-szkolach/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "nauka, edukacja, oświata i wychowanie",
         "ratownictwo, ochrona ludności i obrona cywilna"
@@ -13436,7 +13894,7 @@
         "type": "percent",
         "value": 0
       },
-      "extraction_notes": "termin 2027-01-12 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
+      "extraction_notes": "termin 2027-01-12 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21); 2026-12-25: strona funduszeunijne.gov.pl oznacza nabór jako AKTUALNY, od 29.10.2026 do 12.01.2027; status zmieniony na aktywny",
       "voivodeship": [
         "malopolskie"
       ],
@@ -13585,6 +14043,223 @@
       ],
       "voivodeship_teryt": [
         "14"
+      ]
+    },
+    {
+      "id": "g_43b126328b858518",
+      "title": "Skoczów: edukacja, osoby z niepełnosprawnościami i rodzina w 2027 r.",
+      "funder": "Burmistrz Miasta Skoczowa",
+      "source": "Urząd Miejski w Skoczowie",
+      "source_name": "Urząd Miejski w Skoczowie",
+      "description": "Burmistrz Miasta Skoczowa ogłasza konkurs na zadania publiczne w 2027 r. w zakresie nauki, edukacji, oświaty i wychowania (15 000 zł), działalności na rzecz osób z niepełnosprawnościami (60 000 zł) oraz działalności na rzecz rodziny, macierzyństwa i rodzicielstwa (10 000 zł). Wkład własny oferenta musi wynieść co najmniej 10%.",
+      "voivodeships": [
+        "slaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "85 000 zł łącznie (15 000 + 60 000 + 10 000 zł)",
+      "total_budget": 85000,
+      "currency": "PLN",
+      "own_contribution": "Wsparcie; dofinansowanie do 90% kosztów, wkład własny co najmniej 10%",
+      "deadline": "2027-01-12",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "edukacja",
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://bip.skoczow.pl/otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-gminy-skoczow-na-rok-2027-z-zakresu-nauki-edukacji-oswiaty-i-wychowania-dzialalnosci-na-rzecz-osob-z-niepelnosprawnosciami-dzialalnosci-na-rzecz-rodziny-macierzynstwa-rodzicielstwa-upowszechniania-i",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "nauka, edukacja, oświata i wychowanie",
+        "osoby niepełnosprawne",
+        "rodzina i prawa dziecka"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "osoby z niepełnosprawnościami",
+        "rodziny"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miejskiego w Skoczowie, konkurs 9 – zarządzenie z 21.12.2026 z ogłoszeniem (PDF, tekst); oferty do 12.01.2027 do 15:00; wyciąg pdf_extracts/2026-12-25/skoczow_konkurs9.txt",
+      "voivodeship": [
+        "slaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "85 000 zł łącznie (15 000 + 60 000 + 10 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Skoczów",
+          "teryt": "2403103"
+        }
+      ],
+      "voivodeship_teryt": [
+        "24"
+      ]
+    },
+    {
+      "id": "g_67baa30d3c39e8c5",
+      "title": "Skoczów: kultura fizyczna w 2027 r.",
+      "funder": "Burmistrz Miasta Skoczowa",
+      "source": "Urząd Miejski w Skoczowie",
+      "source_name": "Urząd Miejski w Skoczowie",
+      "description": "Burmistrz Miasta Skoczowa ogłasza konkurs na zadania publiczne w 2027 r. z zakresu kultury fizycznej: organizowanie zajęć, zawodów i imprez sportowo-rekreacyjnych oraz udział w rozgrywkach i turniejach. Na zadania przeznaczono 70 000 zł, a wkład własny oferenta musi wynieść co najmniej 10%.",
+      "voivodeships": [
+        "slaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "70 000 zł",
+      "total_budget": 70000,
+      "currency": "PLN",
+      "own_contribution": "Wsparcie; dofinansowanie do 90% kosztów, wkład własny co najmniej 10%",
+      "deadline": "2027-01-12",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.skoczow.pl/otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-gminy-skoczow-na-rok-2027-z-zakresu-kultury-fizycznej",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miejskiego w Skoczowie, konkurs 8 – zarządzenie z 21.12.2026 z ogłoszeniem (PDF, tekst); oferty do 12.01.2027 do 15:00; wyciąg pdf_extracts/2026-12-25/skoczow_konkurs8.txt",
+      "voivodeship": [
+        "slaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "70 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Skoczów",
+          "teryt": "2403103"
+        }
+      ],
+      "voivodeship_teryt": [
+        "24"
+      ]
+    },
+    {
+      "id": "g_ddbd07ae190499a5",
+      "title": "Skoczów: turystyka i krajoznawstwo, ochrona i promocja zdrowia oraz ratownictwo w 2027 r.",
+      "funder": "Burmistrz Miasta Skoczowa",
+      "source": "Urząd Miejski w Skoczowie",
+      "source_name": "Urząd Miejski w Skoczowie",
+      "description": "Burmistrz Miasta Skoczowa ogłasza konkurs na zadania publiczne w 2027 r. w zakresie turystyki i krajoznawstwa (15 000 zł), ochrony i promocji zdrowia (25 000 zł) oraz ratownictwa, ochrony ludności i obrony cywilnej (35 000 zł). Zlecenie w formie wsparcia, a wkład własny oferenta musi wynieść co najmniej 10%.",
+      "voivodeships": [
+        "slaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "75 000 zł łącznie (15 000 + 25 000 + 35 000 zł)",
+      "total_budget": 75000,
+      "currency": "PLN",
+      "own_contribution": "Wsparcie; dofinansowanie do 90% kosztów, wkład własny co najmniej 10%",
+      "deadline": "2027-01-12",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "inne",
+        "ochrona_przeciwpozarowa"
+      ],
+      "source_url": "https://bip.skoczow.pl/otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-gminy-skoczow-na-rok-2027-z-zakresu-turystyki-i-krajoznawstwa-ochrony-i-promocji-zdrowia-ratownictwa-ochrony-ludnosci-i-obrony-cywilnej",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "turystyka i krajoznawstwo",
+        "ochrona i promocja zdrowia",
+        "ratownictwo, ochrona ludności i obrona cywilna"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miejskiego w Skoczowie, konkurs 7 – zarządzenie z 21.12.2026 z ogłoszeniem (PDF, tekst); oferty do 12.01.2027 do 15:00; wyciąg pdf_extracts/2026-12-25/skoczow_konkurs7.txt",
+      "voivodeship": [
+        "slaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "75 000 zł łącznie (15 000 + 25 000 + 35 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Skoczów",
+          "teryt": "2403103"
+        }
+      ],
+      "voivodeship_teryt": [
+        "24"
       ]
     },
     {
@@ -14077,6 +14752,90 @@
       ]
     },
     {
+      "id": "g_a249a7aa8658ba0f",
+      "title": "Komorniki: wsparcie zadań publicznych w 2027 r. (niepełnosprawność, seniorzy, edukacja, kultura, ekologia, rodzina, ratownictwo)",
+      "funder": "Wójt Gminy Komorniki",
+      "source": "Urząd Gminy Komorniki",
+      "source_name": "Urząd Gminy Komorniki",
+      "description": "Wójt Gminy Komorniki ogłasza konkurs na wsparcie zadań publicznych w 2027 r. w ośmiu zakresach, m.in. działania na rzecz osób z niepełnosprawnościami (130 000 zł), wsparcie seniorów, edukację, kulturę, ekologię, dzieci i młodzież, wsparcie rodzin oraz ratownictwo. Łączna pula to 360 000 zł, a wkład własny oferenta musi wynieść co najmniej 20%.",
+      "voivodeships": [
+        "wielkopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "360 000 zł łącznie (130 000 + 30 000 + 45 000 + 35 000 + 15 000 + 45 000 + 20 000 + 40 000 zł)",
+      "total_budget": 360000,
+      "currency": "PLN",
+      "own_contribution": "Wkład własny co najmniej 20% kosztu całkowitego zadania; dotacja do 80%",
+      "deadline": "2027-01-14",
+      "start_date": "2026-12-17",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna",
+        "edukacja",
+        "kultura",
+        "srodowisko",
+        "ochrona_przeciwpozarowa"
+      ],
+      "source_url": "https://bip2.komorniki.pl/-zarzadzenie-nr-5362026-wojta-gminy-komorniki-z-dnia-17-grudnia-2026-r-w-sprawie-ogloszenia-otwartych-konkursow-ofert-na-wsparcie-realizacji-zadan-publicznych-na-terenie-gminy-komorniki-w-2027-r-przez-organizacje-pozarzadowe-i-inne-podmioty-wymienion.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "osoby niepełnosprawne",
+        "seniorzy (osoby w wieku emerytalnym)",
+        "nauka, edukacja, oświata i wychowanie",
+        "kultura, sztuka, dziedzictwo narodowe",
+        "ekologia i ochrona zwierząt",
+        "dzieci i młodzież",
+        "rodzina i prawa dziecka",
+        "ratownictwo, ochrona ludności i obrona cywilna"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami",
+        "seniorzy",
+        "dzieci i młodzież",
+        "rodziny",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 31.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 20
+      },
+      "extraction_notes": "BIP Gminy Komorniki, zarządzenie nr 536/2026 z 17.12.2026 z ogłoszeniem (PDF, tekst); oferty elektronicznie do 14.01.2027 do 15:15, potwierdzenie papierowe w ciągu 5 dni roboczych; wyciąg pdf_extracts/2026-12-25/komorniki.txt",
+      "voivodeship": [
+        "wielkopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "360 000 zł łącznie (130 000 + 30 000 + 45 000 + 35 000 + 15 000 + 45 000 + 20 000 + 40 000 zł)",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Komorniki",
+          "teryt": "3021072"
+        }
+      ],
+      "voivodeship_teryt": [
+        "30"
+      ]
+    },
+    {
       "id": "g_146d6ab12aba2803",
       "title": "Kęty: zespoły folklorystyczne przy Kołach Gospodyń Wiejskich w 2027 r.",
       "funder": "Burmistrz Gminy Kęty",
@@ -14227,6 +14986,562 @@
       ]
     },
     {
+      "id": "g_e26b1d16850c8fbe",
+      "title": "Chełmża: otwarty konkurs ofert nr 1/2027 – ochrona i promocja zdrowia",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 1/2027 na zadania w zakresie ochrony i promocji zdrowia w 2027 r.: propagowanie zdrowego stylu życia, profilaktykę chorób nowotworowych, honorowe krwiodawstwo oraz edukację zdrowotną dzieci i młodzieży. Na zadania przeznaczono 20 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "20 000 zł",
+      "total_budget": 20000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39527,ochrona-i-promocja-zdrowia.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "ochrona i promocja zdrowia"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 1/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39527.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "20 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_83e39c7359bbeb0e",
+      "title": "Chełmża: otwarty konkurs ofert nr 2/2027 – działalność na rzecz osób niepełnosprawnych",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 2/2027 na zadania z zakresu działalności na rzecz osób z niepełnosprawnościami w 2027 r. Na realizację zadań zaplanowano 30 000 zł, a dotacja może pokryć do 90% kosztów zadania.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "30 000 zł",
+      "total_budget": 30000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39528,dzialalnosci-na-rzecz-osob-niepelnosprawnych.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "osoby niepełnosprawne"
+      ],
+      "target_groups": [
+        "osoby z niepełnosprawnościami"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 2/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39528.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "30 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_a7bc6c978cb7a8b0",
+      "title": "Chełmża: otwarty konkurs ofert nr 3/2027 – działalność na rzecz dzieci i młodzieży, w tym wypoczynek",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 3/2027 na zadania z zakresu działalności na rzecz dzieci i młodzieży, w tym pracy z młodzieżą oraz wypoczynku dzieci i młodzieży, w 2027 r. Na zadania przeznaczono 2 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "2 000 zł",
+      "total_budget": 2000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "inne"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39529,dzialalnosci-na-rzecz-dzieci-i-mlodziezy-w-tym-pracy-z-mlodzieza-oraz-wypoczynku-dzieci-i-mlodziezy.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "dzieci i młodzież"
+      ],
+      "target_groups": [
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 3/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39529.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "2 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_96e334305b26dfe9",
+      "title": "Chełmża: otwarty konkurs ofert nr 4/2027 – kultura, sztuka i dziedzictwo narodowe",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 4/2027 na zadania z zakresu kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego w 2027 r. Na zadania przeznaczono 95 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "95 000 zł",
+      "total_budget": 95000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39530,kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura, sztuka, dziedzictwo narodowe"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 4/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39530.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "95 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_a077ac75149d7cf5",
+      "title": "Chełmża: otwarty konkurs ofert nr 5/2027 – wspieranie i upowszechnianie kultury fizycznej",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 5/2027 na zadania z zakresu wspierania i upowszechniania kultury fizycznej w 2027 r. Na zadania przeznaczono 260 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "260 000 zł",
+      "total_budget": 260000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39531,wspieranie-i-upowszechnianie-kultury-fizycznej.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 5/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39531.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "260 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_1ab302838793ec8e",
+      "title": "Chełmża: otwarty konkurs ofert nr 6/2027 – ratownictwo, ochrona ludności i obrona cywilna",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 6/2027 na zadania z zakresu ratownictwa, ochrony ludności i obrony cywilnej w 2027 r. Na zadania przeznaczono 13 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "13 000 zł",
+      "total_budget": 13000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "ochrona_przeciwpozarowa"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39532,ratownictwo-ochrona-ludnosci-i-obrona-cywilna.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "ratownictwo, ochrona ludności i obrona cywilna"
+      ],
+      "target_groups": [
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 6/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39532.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "13 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_81ceddc891c100be",
+      "title": "Chełmża: otwarty konkurs ofert nr 7/2027 – działalność na rzecz osób w wieku emerytalnym",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 7/2027 na zadania z zakresu działalności na rzecz osób w wieku emerytalnym w 2027 r. Na zadania przeznaczono 5 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "5 000 zł",
+      "total_budget": 5000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39533,dzialalnosc-na-rzecz-osob-w-wieku-emerytalnym.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "seniorzy (osoby w wieku emerytalnym)"
+      ],
+      "target_groups": [
+        "seniorzy"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 7/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39533.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "5 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
+      "id": "g_0829626f104aacc9",
+      "title": "Chełmża: otwarty konkurs ofert nr 8/2027 – przeciwdziałanie uzależnieniom i patologiom społecznym",
+      "funder": "Burmistrz Miasta Chełmży",
+      "source": "Urząd Miasta Chełmży",
+      "source_name": "Urząd Miasta Chełmży",
+      "description": "Burmistrz Miasta Chełmży ogłasza konkurs nr 8/2027 na zadania z zakresu przeciwdziałania uzależnieniom i patologiom społecznym w 2027 r., m.in. zajęcia i imprezy sportowo-rekreacyjne dla dzieci i młodzieży oraz kampanie i warsztaty profilaktyczne. Na zadania przeznaczono 251 000 zł, a dotacja może pokryć do 90% kosztów.",
+      "voivodeships": [
+        "kujawsko-pomorskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "251 000 zł",
+      "total_budget": 251000,
+      "currency": "PLN",
+      "own_contribution": "Przy wsparciu dotacja do 90% kosztów; wkład własny co najmniej 10% (osobowy, rzeczowy lub finansowy)",
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "pomoc_spoleczna"
+      ],
+      "source_url": "https://www.bip.chelmza.pl/plik,39534,przeciwdzialanie-uzaleznieniom-i-patologiom-spolecznym.pdf",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "przeciwdziałanie uzależnieniom i patologiom"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "osoby uzależnione i zagrożone uzależnieniem"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 01.02.2027 do 20.12.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Urzędu Miasta Chełmży, strona „Ogłoszenie otwartego konkursu ofert na wykonanie zadań publicznych związanych z realizacją zadań Gminy Miasta Chełmży w roku 2027” (publikacja 21.12.2026); ogłoszenie konkursu nr 8/2027 (PDF, tekst); oferty elektronicznie do 15.01.2027 do 23:59:59; wyciąg pdf_extracts/2026-12-25/chelmza_39534.txt",
+      "voivodeship": [
+        "kujawsko-pomorskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "251 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Chełmża",
+          "teryt": "0415011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "04"
+      ]
+    },
+    {
       "id": "g_bfaa7fb50e0be169",
       "title": "FEdP 18.3: rozwój kompetencji z zakresu gotowości cywilnej, przemysłu obronnego, dual-use i cyberbezpieczeństwa",
       "funder": "Wojewódzki Urząd Pracy w Białymstoku",
@@ -14364,6 +15679,74 @@
       ],
       "voivodeship_teryt": [
         "12"
+      ]
+    },
+    {
+      "id": "g_10536b3b51a08662",
+      "title": "Osjaków: kultura fizyczna w 2027 r. – piłka nożna (treningi, rozgrywki juniorów i seniorów)",
+      "funder": "Burmistrz Miasta i Gminy Osjaków",
+      "source": "Urząd Miasta i Gminy Osjaków",
+      "source_name": "Urząd Miasta i Gminy Osjaków",
+      "description": "Burmistrz Miasta i Gminy Osjaków ogłasza konkurs na realizację w 2027 r. zadania z zakresu wspierania i upowszechniania kultury fizycznej, obejmującego treningi piłki nożnej, udział w rozgrywkach juniorów i seniorów oraz poprawę bazy sportowej. Na zadanie przeznaczono 94 000 zł, a zlecenie następuje w formie powierzenia.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "94 000 zł",
+      "total_budget": 94000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-15",
+      "start_date": "2026-12-22",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.osjakow.pl/kategorie/64-konkursy-na-realizacje-zadan-publicznych/artykuly/1021-ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadania-publicznego-w-zakresie-wspierania-i-upowszechniania-kultury-fizycznej-w-2027-roku?lang=PL",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "dzieci i młodzież",
+        "sportowcy",
+        "ogół mieszkańców"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od podpisania umowy do 31.12.2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "BIP Gminy Osjaków, artykuł z ogłoszeniem; zarządzenie nr 259/2026 z 22.12.2026 i załącznik nr 1 (PDF, tekst); oferty do 15.01.2027 do 11:00; wyciąg pdf_extracts/2026-12-25/osjakow.txt. Strona osjakow.pl zwraca 403.",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "94 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Osjaków",
+          "teryt": "1017053"
+        }
+      ],
+      "voivodeship_teryt": [
+        "10"
       ]
     },
     {
@@ -15002,6 +16385,74 @@
           "type": "gmina",
           "name": "Łęczyca",
           "teryt": "1004011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "10"
+      ]
+    },
+    {
+      "id": "g_64e29dec60744480",
+      "title": "Żychlin: rozwój sportu – dotacje dla klubów sportowych w 2027 r.",
+      "funder": "Burmistrz Gminy Żychlin",
+      "source": "Urząd Gminy w Żychlinie",
+      "source_name": "Urząd Gminy w Żychlinie",
+      "description": "Burmistrz Gminy Żychlin ogłasza otwarty nabór wniosków o dotacje celowe dla klubów sportowych na rozwój sportu w 2027 r. (realizacja od 2 stycznia do 31 sierpnia). Wsparcie ma poprawić warunki uprawiania sportu, wyniki zawodników i dostęp mieszkańców do sportu. Na dotacje przeznaczono 260 000 zł, a wkład własny klubu musi wynieść co najmniej 10%.",
+      "voivodeships": [
+        "lodzkie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe niezaliczane do sektora finansów publicznych i niedziałające w celu osiągnięcia zysku"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "260 000 zł",
+      "total_budget": 260000,
+      "currency": "PLN",
+      "own_contribution": "Wkład własny wnioskodawcy nie niższy niż 10% całkowitych kosztów",
+      "deadline": "2027-01-15",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://bip.gminazychlin.pl/artykul/388/9136/ogloszenie-o-otwartym-naborze-wnioskow-o-udzielenie-dotacji-celowej-na-wspieranie-dzialan-z-zakresu-rozwoju-sportu-na-terenie-gminy-zychlin-w-2027-roku",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "od 02.01.2027 do 31.08.2027",
+      "own_contribution_required": true,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 10
+      },
+      "extraction_notes": "BIP Gminy Żychlin, ogłoszenie o naborze na podstawie ustawy o sporcie (PDF, tekst); wnioski do 15.01.2027; wyciąg pdf_extracts/2026-12-25/zychlin.txt",
+      "voivodeship": [
+        "lodzkie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": "260 000 zł",
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Żychlin",
+          "teryt": "1002113"
         }
       ],
       "voivodeship_teryt": [
@@ -15769,6 +17220,71 @@
       ]
     },
     {
+      "id": "g_588f6f6602b58c31",
+      "title": "Sulmierzyce: dotacje dla klubów sportowych na rozwój sportu w 2027 r.",
+      "funder": "Burmistrz Sulmierzyc",
+      "source": "Urząd Miejski w Sulmierzycach",
+      "source_name": "Urząd Miejski w Sulmierzycach",
+      "description": "Burmistrz Sulmierzyc ogłasza nabór wniosków o dotacje dla klubów sportowych i uczniowskich klubów sportowych działających na terenie miasta Sulmierzyce na rok 2027, na podstawie uchwały w sprawie warunków i trybu finansowania rozwoju sportu. Wnioski można składać do 20 stycznia 2027 r.",
+      "voivodeships": [
+        "wielkopolskie"
+      ],
+      "recipients": [
+        "stowarzyszenie"
+      ],
+      "other_recipients": [
+        "kluby sportowe i uczniowskie kluby sportowe działające na terenie miasta Sulmierzyce"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": null,
+      "total_budget": null,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-20",
+      "start_date": "2026-12-21",
+      "status": "aktywny",
+      "category": [
+        "sport"
+      ],
+      "source_url": "https://sulmierzyce.pl/aktualnosci/dotacje-dla-klubow-sportowych-nabor-wnioskow.html",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "kultura fizyczna i sport"
+      ],
+      "target_groups": [
+        "sportowcy",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Miasta Sulmierzyce (wielkopolskie), ogłoszenie z 21.12.2026 na podstawie art. 27 ust. 2 ustawy o sporcie i uchwały nr XX/140/2020; wnioski do 20.01.2027; kwota niepodana w ogłoszeniu; wyciąg pdf_extracts/2026-12-25/sulmierzyce.txt",
+      "voivodeship": [
+        "wielkopolskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie"
+      ],
+      "amount": null,
+      "scope": "gminny",
+      "locality": [
+        {
+          "type": "gmina",
+          "name": "Sulmierzyce",
+          "teryt": "3012011"
+        }
+      ],
+      "voivodeship_teryt": [
+        "30"
+      ]
+    },
+    {
       "id": "g_31ef57112041b660",
       "title": "9.6 Podnoszenie potencjału partnerów społecznych i organizacji społeczeństwa obywatelskiego FESW.09.06-IZ.00-002/26, Fundusze Europejskie dla Świętokrzyskiego",
       "funder": "Województwo Świętokrzyskie",
@@ -15791,13 +17307,13 @@
       "own_contribution": "Maks. dofinansowanie 95% wydatków kwalifikowalnych",
       "deadline": "2027-01-22",
       "start_date": "2026-11-24",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "rozwoj_ngo"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/96-podnoszenie-potencjalu-partnerow-spolecznych-i-organizacji-spoleczenstwa-obywatelskiego-fesw0906-iz00-00226/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "integracja osób zagrożonych wykluczeniem",
         "wsparcie organizacji pozarządowych"
@@ -15815,7 +17331,7 @@
         "type": "percent",
         "value": 5
       },
-      "extraction_notes": "Ogłoszenie potwierdzone na funduszeunijne.gov.pl (20.11.2026); nabór startuje 24.11.2026 (status PLANOWANY).; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21",
+      "extraction_notes": "Ogłoszenie potwierdzone na funduszeunijne.gov.pl (20.11.2026); nabór startuje 24.11.2026 (status PLANOWANY).; min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin i pula potwierdzone na funduszeunijne.gov.pl (ogłoszenie IZ/IP), 2026-11-21; 2026-12-25: strona funduszeunijne.gov.pl oznacza nabór jako AKTUALNY, od 24.11.2026 do 22.01.2027; status zmieniony na aktywny",
       "voivodeship": [
         "swietokrzyskie"
       ],
@@ -17002,6 +18518,69 @@
       ]
     },
     {
+      "id": "g_2d7ff001f764fce5",
+      "title": "Granty na wzmocnienie organizacji społecznych z Podlaskiego – II nabór (do 100 tys. zł)",
+      "funder": "Województwo Podlaskie",
+      "source": "Urząd Marszałkowski Województwa Podlaskiego",
+      "source_name": "Urząd Marszałkowski Województwa Podlaskiego",
+      "description": "Granty do 100 tys. zł, bez wkładu własnego, na rozwój samej organizacji: zarządzanie i procedury, finanse, rzecznictwo, jakość usług, współpracę międzysektorową i nowe metody pracy. Dla organizacji z jednostką w województwie podlaskim, działających w obszarach włączenia społecznego, adaptacyjności, edukacji lub zdrowia. Projekt do 18 miesięcy; jeden grant na organizację. Termin składania wniosków wydłużono do 29.01.2027 r.; po złożeniu elektronicznym wymagany jest podpisany wydruk.",
+      "voivodeships": [
+        "podlaskie"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": 100000,
+      "amount_text": "do 100 000 zł na organizację; pula blisko 2 mln zł",
+      "total_budget": 2000000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-01-29",
+      "start_date": null,
+      "status": "aktywny",
+      "category": [
+        "rozwoj_ngo"
+      ],
+      "source_url": "https://www.podlaskie.eu/fundusze-eu/nabor-wnioskow-o-powierzenie-grantow-dla-organizacji-spoleczenstwa-obywatelskiego-z-terenu-wojewodztwa-podlaskiego-1.html",
+      "collected_at": "2026-11-22",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "wsparcie organizacji pozarządowych"
+      ],
+      "target_groups": [
+        "organizacje pozarządowe"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "do 18 miesięcy",
+      "own_contribution_required": false,
+      "min_own_contribution": {
+        "type": "percent",
+        "value": 0
+      },
+      "extraction_notes": "portal województwa podlaskiego 2026-11-22; termin przedłużony do 31.12.2026 (uchwała zmieniająca z 13.10.2026); pula „blisko 2 mln zł” wg strony; 2026-12-25: strona podlaskie.eu (komunikat z 23.12.2026) – termin składania wniosków wydłużony do 29.01.2027 r.",
+      "voivodeship": [
+        "podlaskie"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "do 100 000 zł na organizację; pula blisko 2 mln zł",
+      "scope": "wojewodzki",
+      "locality": [],
+      "voivodeship_teryt": [
+        "20"
+      ]
+    },
+    {
       "id": "g_3a0f66fa373e9138",
       "title": "LGD „Tygiel Doliny Bugu”: usługi opiekuńcze i asystenckie – nabór 16/2026/EFS+",
       "funder": "Stowarzyszenie „Lokalna Grupa Działania – Tygiel Doliny Bugu”",
@@ -17709,6 +19288,66 @@
       ]
     },
     {
+      "id": "g_d48832ee7c966de8",
+      "title": "UdSKiOR: tradycja narodowa, pielęgnowanie polskości i pamięć o walce o niepodległość 2027",
+      "funder": "Urząd do Spraw Kombatantów i Osób Represjonowanych",
+      "source": "Urząd do Spraw Kombatantów i Osób Represjonowanych",
+      "source_name": "Urząd do Spraw Kombatantów i Osób Represjonowanych",
+      "description": "Urząd do Spraw Kombatantów i Osób Represjonowanych ogłasza konkurs na 2027 r. na zadania z zakresu podtrzymywania tradycji narodowej i pielęgnowania polskości: uroczystości i przedsięwzięcia kultywujące tradycje walk o niepodległość oraz trwałe upamiętnianie miejsc i osób związanych z walką i represjami. Na konkurs przeznaczono 900 000 zł.",
+      "voivodeships": [
+        "ogolnopolski"
+      ],
+      "recipients": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "other_recipients": [
+        "podmioty z art. 3 ust. 3 ustawy o pożytku publicznym"
+      ],
+      "amount_min": null,
+      "amount_max": null,
+      "amount_text": "900 000 zł",
+      "total_budget": 900000,
+      "currency": "PLN",
+      "own_contribution": null,
+      "deadline": "2027-02-03",
+      "start_date": "2026-12-18",
+      "status": "aktywny",
+      "category": [
+        "kultura"
+      ],
+      "source_url": "https://www.kombatanci.gov.pl/index.php/pl/urz%C4%85d/dotacje/rok-bie%C5%BC%C4%85cy/4878-ogloszenie-otwartego-konkursu-ofert-na-2027-rok-na-powierzenie-lub-wsparcie-wykonywania-rzadowego-zadania-w-zakresie-podtrzymywania-tradycji-narodowej-pielegnowania-polskosci-oraz-rozwoju-swiadomosci-narodowej-obywatelskiej-i-kulturowej",
+      "collected_at": "2026-12-25",
+      "last_checked": "2026-12-25",
+      "thematic_areas": [
+        "tradycja narodowa i świadomość obywatelska",
+        "kombatanci i osoby represjonowane"
+      ],
+      "target_groups": [
+        "ogół mieszkańców",
+        "dzieci i młodzież"
+      ],
+      "min_experience_years": null,
+      "min_years_of_activity": null,
+      "min_revenue": null,
+      "requires_opp": false,
+      "max_project_duration": "2027",
+      "own_contribution_required": null,
+      "min_own_contribution": null,
+      "extraction_notes": "Strona Urzędu do Spraw Kombatantów i Osób Represjonowanych, ogłoszenie opublikowane 18.12.2026; oferty elektronicznie do 03.02.2027 do 23:59, podpisane potwierdzenie w ciągu 3 dni roboczych; wyciąg pdf_extracts/2026-12-25/udskior_kombatanci.txt",
+      "voivodeship": [
+        "ogolnopolski"
+      ],
+      "eligible_entities": [
+        "stowarzyszenie",
+        "fundacja"
+      ],
+      "amount": "900 000 zł",
+      "scope": "ogolnopolski",
+      "locality": [],
+      "voivodeship_teryt": []
+    },
+    {
       "id": "g_36998a57b2117615",
       "title": "Szczecin: profilaktyka uzależnień behawioralnych w szkołach podstawowych (2027)",
       "funder": "Prezydent Miasta Szczecin",
@@ -18054,13 +19693,13 @@
       "own_contribution": null,
       "deadline": "2027-02-18",
       "start_date": "2027-02-18",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "inne"
       ],
       "source_url": "https://www.frse.org.pl/aktualnosci/eks-2027-przewodnik-po-programie-terminy-informacje-o-naborach",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "wolontariat"
       ],
@@ -18074,7 +19713,7 @@
       "max_project_duration": null,
       "own_contribution_required": null,
       "min_own_contribution": null,
-      "extraction_notes": "przyjęto najbliższy.; termin 2027-02-18 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
+      "extraction_notes": "przyjęto najbliższy.; termin 2027-02-18 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21); 2026-12-25: FRSE informuje, że Komisja Europejska opublikowała zaproszenie do składania wniosków EKS 2027; pierwszy termin 18.02.2027, godz. 12:00; status zmieniony na aktywny",
       "voivodeship": [
         "ogolnopolski"
       ],
@@ -18179,13 +19818,13 @@
       "own_contribution": "Dofinansowanie: 85%",
       "deadline": "2027-02-26",
       "start_date": "2026-11-20",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "kultura"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/dzialanie-612-wsparcie-instytucji-kultury-nabor-nr-fekp0612-iz00-32526/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "kultura, sztuka, dziedzictwo narodowe"
       ],
@@ -18200,7 +19839,7 @@
         "type": "percent",
         "value": 15
       },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (85%); termin 2027-02-26 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
+      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (85%); termin 2027-02-26 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21); 2026-12-25: strona funduszeunijne.gov.pl oznacza nabór jako AKTUALNY, od 20.11.2026 do 26.02.2027; status zmieniony na aktywny",
       "voivodeship": [
         "kujawsko-pomorskie"
       ],
@@ -18542,13 +20181,13 @@
       "own_contribution": "Dofinansowanie: 95%",
       "deadline": "2028-12-31",
       "start_date": "2024-09-16",
-      "status": "do_weryfikacji",
+      "status": "aktywny",
       "category": [
         "edukacja"
       ],
       "source_url": "https://www.funduszeunijne.gov.pl/nabory/rozwoj-zdolnosci-uczniow-poza-edukacja-formalna-nabor-nr-fepk0801-iz00-00124/",
       "collected_at": "2026-11-21",
-      "last_checked": "2026-11-21",
+      "last_checked": "2026-12-25",
       "thematic_areas": [
         "nauka, edukacja, oświata i wychowanie"
       ],
@@ -18565,7 +20204,7 @@
         "type": "percent",
         "value": 5
       },
-      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin 2028-12-31 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21)",
+      "extraction_notes": "min_own_contribution wyliczony jako 100% - maks. poziom dofinansowania (95%); termin 2028-12-31 potwierdzony automatycznie w treści oryginalnego ogłoszenia (2026-11-21); 2026-12-25: strona funduszeunijne.gov.pl oznacza nabór jako AKTUALNY, od 16.09.2024 do 31.12.2028; status zmieniony na aktywny",
       "voivodeship": [
         "podkarpackie"
       ],
